@@ -1,0 +1,27 @@
+name: Actualizar feeds PubMed
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Arreglar feeds
+        run: python3 arreglar_feeds.py feeds.opml "https://bernardobelloorti.github.io/pubmed-fulltext"
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Actualizar feeds"
+          git push
