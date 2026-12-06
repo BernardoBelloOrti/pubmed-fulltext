@@ -1,0 +1,1067 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>"mbio"[journal] or "plos pathog"[journal] or "annu rev microbi...</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;utm_source=Other&amp;utm_medium=rss&amp;ff=20261206125610&amp;v=2.20.2</link>
+    <description>"mbio"[journal] or "plos pathog"[journal] or "annu rev microbi...: Latest results from PubMed</description>
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;utm_source=Other&amp;utm_medium=rss&amp;ff=20261206125610&amp;v=2.20.2" rel="self" />
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>PubMed RSS feeds (2.20.2)</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 17:56:10 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+    <ttl>120</ttl>
+    <item>
+      <title>Mucoricin binding to β-glucan sites on germinating Mucorales spores disrupts neutrophil clustering to promote pathogenicity</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43139032/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Host Microbe&lt;/b&gt;. 2026 Dec 4:S1931-3128(26)00472-5. doi: 10.1016/j.chom.2026.11.008. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Mucormycosis is an emerging, life-threatening infection caused by Mucorales fungi with incompletely understood immunopathogenesis. We found that, unlike other fungal pathogens, Mucorales trigger coordinated neutrophil clustering upon swelling of fungal spores. Neutrophil clusters efficiently eliminate germinating Mucorales via reactive oxygen species (ROS) production upon sensing of β-glucan by complement receptor 3. Impaired neutrophil clustering in mucormycosis allows for mucoricin production by germinating Mucorales. Released mucoricin selectively binds to β-glucan on the surface of Mucorales, creating a molecular trap that induces neutrophil apoptosis and disrupts cluster integrity, leading to invasive fungal disease. Suppression of mucoricin, either genetically or physiologically by albumin-bound free fatty acids, stabilizes neutrophil clusters, abrogating fungal pathogenicity. Moreover, granulocyte-macrophage colony-stimulating factor (GM-CSF) prevents mucoricin-induced neutrophil death, enhances ROS production and neutrophil clustering, and significantly improves survival in experimental mucormycosis. Our work identifies neutrophil clustering as the primary target of mucoricin and provides compelling evidence for therapeutic harnessing of this pathway to improve mucormycosis outcomes.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43139032/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43139032&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.chom.2026.11.008&gt;10.1016/j.chom.2026.11.008&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43139032</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Stavroula Baimpa</dc:creator>
+      <dc:creator>Matthaios Sertedakis</dc:creator>
+      <dc:creator>Elias Drakos</dc:creator>
+      <dc:creator>Tonia Akoumianaki</dc:creator>
+      <dc:creator>Alexandra Vatikioti</dc:creator>
+      <dc:creator>Yiyou Gu</dc:creator>
+      <dc:creator>Sanam Dolati</dc:creator>
+      <dc:creator>Riley G Risteen</dc:creator>
+      <dc:creator>Vincent M Bruno</dc:creator>
+      <dc:creator>Anastasios Koutsopoulos</dc:creator>
+      <dc:creator>Ashraf S Ibrahim</dc:creator>
+      <dc:creator>Georgios Chamilos</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>Cell host &amp; microbe</dc:source>
+      <dc:title>Mucoricin binding to β-glucan sites on germinating Mucorales spores disrupts neutrophil clustering to promote pathogenicity</dc:title>
+      <dc:identifier>pmid:43139032</dc:identifier>
+      <dc:identifier>doi:10.1016/j.chom.2026.11.008</dc:identifier>
+    </item>
+    <item>
+      <title>Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43138409/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 4;22(12):e1014848. doi: 10.1371/journal.ppat.1014848. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Clostridioides difficile infection (CDI) remains a major clinical challenge. Toxin B (TcdB), a major virulence factor, comprises 12 subtypes (TcdB1-12) with substantial sequence diversity, complicating the development of broadly effective therapeutics. Among these, TcdB2 from epidemic strains shows stronger binding to the receptor chondroitin sulfate proteoglycan 4 (CSPG4) than the reference TcdB1 and loss of binding to the frizzed (FZD) receptor, but the structural basis for this altered receptor-binding profiles remains unclear. Here we report the cryo-EM structure of TcdB2 in complex with a CSPG4 fragment, revealing how CSPG4 acts as a conserved receptor across diverse TcdB isoforms. Leveraging the structural findings, we engineered a tri-specific receptor-decoy antibody (RAD), incorporating CSPG4- and FZD-derived TcdB-binding domains along with a pore-blocking nanobody. This RDA exhibits sub-picomolar binding affinity for TcdB1 and TcdB2, neutralizes all 12 representative TcdB subtypes in vitro, and demonstrates robust therapeutic efficacy in multiple in vivo CDI mouse models. These results establish a structure-guided strategy for developing broad-spectrum antitoxin against TcdB in major clinic strains.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43138409/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43138409&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014848&gt;10.1371/journal.ppat.1014848&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43138409</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zheng Liu</dc:creator>
+      <dc:creator>Peng Chen</dc:creator>
+      <dc:creator>John Manion</dc:creator>
+      <dc:creator>Yuankai Wang</dc:creator>
+      <dc:creator>Songhai Tian</dc:creator>
+      <dc:creator>Baohua Chen</dc:creator>
+      <dc:creator>Linfeng Gao</dc:creator>
+      <dc:creator>Jie Zhang</dc:creator>
+      <dc:creator>Ting Huang</dc:creator>
+      <dc:creator>Min Dong</dc:creator>
+      <dc:creator>Rongsheng Jin</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody</dc:title>
+      <dc:identifier>pmid:43138409</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014848</dc:identifier>
+    </item>
+    <item>
+      <title>Novel pESI-encoded autotransporter adhesin PeaP of epidemic Salmonella strains mediates adhesion, atypical biofilm formation, and poultry colonization</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43138406/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 4;22(12):e1014846. doi: 10.1371/journal.ppat.1014846. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Salmonella enterica serovar Infantis (SIN) has rapidly become the dominant serovar in poultry worldwide, a success largely linked to the acquisition of the 285 kb megaplasmid pESI. While pESI-encoded antibiotic-resistance and iron-uptake systems are well characterized, pESI‑mediated adhesion mechanisms remain poorly understood. Here we identify a novel pESI-encoded monomeric autotransporter adhesin, designated PeaP (pESI‑encoded autotransporter protein), and demonstrate its pivotal role in atypical biofilm formation, interference with motility, and colonization of the chicken host. Biofilm assays revealed that pESI-harboring strain SIN 119944 forms robust biofilms at 37 °C and 42 °C, temperatures at which CsgD-dependent biofilm formation is negligible. Deletion of csgD did not impair this phenotype, whereas deletion of peaP abolished high‑temperature biofilm development and restored motility to wild-type levels. Proteomic profiling of sessile versus planktonic cells highlighted PeaP as the most abundant pESI-derived protein in the biofilm fraction. AlphaFold‑based modelling and negative-stain transmission electron microscopy showed that PeaP comprises a C‑terminal β‑barrel and a 1,500 aa passenger domain with three tandem repeats, projecting filamentous appendages ~37 nm from the outer membrane. Antibody blockade of PeaP reduced surface adhesion &amp;gt;6-fold, confirming its adhesive function. In an infection model of 2-day-old chicken, the peaP mutant displayed lower colonization, indicating PeaP function in vivo. Collectively, pESI-positive SIN deploys PeaP for CsgD-independent, temperature‑tolerant biofilm formation and enhanced gastrointestinal colonization, providing a mechanistic basis for the epidemic spread of this multidrug‑resistant pathogen in poultry.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43138406/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43138406&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014846&gt;10.1371/journal.ppat.1014846&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43138406</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Laura Elpers</dc:creator>
+      <dc:creator>Benita Schmeißer</dc:creator>
+      <dc:creator>Pascal Felgner</dc:creator>
+      <dc:creator>Marie Köttermann</dc:creator>
+      <dc:creator>Victoria Drauch</dc:creator>
+      <dc:creator>Claudia Hess</dc:creator>
+      <dc:creator>Nikola Köpp</dc:creator>
+      <dc:creator>Lena Lüken</dc:creator>
+      <dc:creator>Michael Hess</dc:creator>
+      <dc:creator>Ohad Gal-Mor</dc:creator>
+      <dc:creator>Michael Hensel</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Novel pESI-encoded autotransporter adhesin PeaP of epidemic Salmonella strains mediates adhesion, atypical biofilm formation, and poultry colonization</dc:title>
+      <dc:identifier>pmid:43138406</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014846</dc:identifier>
+    </item>
+    <item>
+      <title>Deciphering Diversity, Auxiliary Functions and Health Implications of RNA Virome in Human Wastewater Treatment Plants</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43137596/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70512. doi: 10.1111/1462-2920.70512.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RNA viruses play a critical role in human diseases and ecosystem dynamics. Wastewater treatment plants (WWTPs) serve as essential engineered ecosystems where RNA viruses can impact both microbial community structure and public health outcomes. This study contributes a 40% expansion to the diversity of RNA viruses within the WWTP ecosystem, highlighting the discovery of a putative novel bacteriophage clade (basal-to-Howeltoviricetes), including a viral member probably linked to the globally emerging human pathogen Aliarcobacter cryaerophilus. Through quantitative metatranscriptomic analysis, we found that Norovirus, Mamastrovirus, and Rotavirus are the most prevalent human RNA viruses in global wastewater. Notably, Rotavirus showed limited absolute abundance decreasing during typical WWTP processes, raising concerns about viral persistence post treatment. Additionally, we identified a high-confidence but limited set of auxiliary viral genes encoded by RNA viruses, suggesting their potential involvement in ATP-dependent cellular processes and nucleotide metabolism. These findings highlight WWTPs as important settings for novel RNA phage diversity, auxiliary functions, and RNA viral monitoring for public health surveillance.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43137596/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43137596&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70512&gt;10.1111/1462-2920.70512&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43137596</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Ling Yuan</dc:creator>
+      <dc:creator>Lin-Xing Chen</dc:creator>
+      <dc:creator>Han-Qing Yu</dc:creator>
+      <dc:creator>Bing Li</dc:creator>
+      <dc:creator>Jizhong Zhou</dc:creator>
+      <dc:creator>Ren Sun</dc:creator>
+      <dc:creator>Feng Ju</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Deciphering Diversity, Auxiliary Functions and Health Implications of RNA Virome in Human Wastewater Treatment Plants</dc:title>
+      <dc:identifier>pmid:43137596</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70512</dc:identifier>
+    </item>
+    <item>
+      <title>Metabolic status shapes outer membrane vesicle production and cargo in &lt;em&gt;Bacteroides thetaiotaomicron&lt;/em&gt;</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136535/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 4:e0237626. doi: 10.1128/mbio.02376-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;&lt;i&gt;Bacteroides thetaiotaomicron&lt;/i&gt; (&lt;i&gt;Bth&lt;/i&gt;) is a prominent member of the human gut microbiota that degrades complex dietary and host-derived glycans and contributes to nutrient flux within the gut microbial community. Outer membrane vesicles (OMVs) provide an important mechanism for delivering glycan-degrading enzymes and other proteins to the extracellular environment, yet the mechanisms controlling OMV production remain poorly understood. Using a transposon mutagenesis screen, we identified two genes involved in central carbon metabolism, &lt;i&gt;glk&lt;/i&gt;, encoding ATP-dependent glucokinase, and &lt;i&gt;G6PDH&lt;/i&gt;, encoding glucose-6-phosphate dehydrogenase, whose disruption increased OMV production and altered OMV cargo. Although both mutations caused hypervesiculation, they generated distinct metabolic and vesicle-associated responses. Loss of Glk produced a state resembling carbon starvation despite nutrient-rich conditions. This response was accompanied by remodeling of OMV cargo toward proteins involved in the utilization of alternative and host-derived glycans, including mucin-associated PUL proteins that are not typically enriched in OMVs. Hypervesiculation in the Δ&lt;i&gt;glk&lt;/i&gt; mutant was partially dependent on (p)ppGpp signaling, whereas the Δ&lt;i&gt;G6PDH&lt;/i&gt; phenotype was largely independent of this pathway, indicating that distinct metabolic perturbations can converge on increased OMV production through different mechanisms. Both mutants colonized the murine gut, but loss of Glk impaired competitive fitness during co-colonization. Together, these findings establish cellular metabolic status as a determinant of OMV production and cargo composition in &lt;i&gt;Bth&lt;/i&gt;. These findings expand the current view of OMV regulation beyond extracellular nutrient cues to include signals arising from the intracellular metabolic state.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;IMPORTANCE: &lt;i&gt;Bacteroides thetaiotaomicron&lt;/i&gt; is a common member of the human gut microbiota that uses outer membrane vesicles to deliver proteins outside the cell. We show that disrupting two enzymes in central glucose metabolism increases vesicle production, but the two mutations alter vesicle cargo through distinct mechanisms. Loss of glucokinase produces a glucose-starvation-like response, changes the proteins associated with alternative and host-derived glycan utilization, and depends in part on (p)ppGpp signaling. Loss of glucose-6-phosphate dehydrogenase also increases vesicle production but does not show the same dependence on this pathway. These findings connect intracellular metabolic state with both the abundance and cargo of outer membrane vesicles.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43136535/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43136535&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02376-26&gt;10.1128/mbio.02376-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43136535</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Cristian C Ortiz-Vasco</dc:creator>
+      <dc:creator>Mariana G Sartorio</dc:creator>
+      <dc:creator>Jana Biswanath</dc:creator>
+      <dc:creator>Juwaan Douglas-Jenkins</dc:creator>
+      <dc:creator>Augusto C Hunt-Serracin</dc:creator>
+      <dc:creator>Joseph M Boll</dc:creator>
+      <dc:creator>Nichollas E Scott</dc:creator>
+      <dc:creator>Mario F Feldman</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Metabolic status shapes outer membrane vesicle production and cargo in &lt;em&gt;Bacteroides thetaiotaomicron&lt;/em&gt;</dc:title>
+      <dc:identifier>pmid:43136535</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02376-26</dc:identifier>
+    </item>
+    <item>
+      <title>A common ESBL evolves through a single substitution that enables carbapenemase-independent high-level carbapenem resistance</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136534/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 4:e0139026. doi: 10.1128/mbio.01390-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Carbapenem resistance in Enterobacterales is a major global threat, and approximately half of carbapenem-resistant Enterobacterales (CRE) lack acquired carbapenemases. In non-carbapenemase-producing CRE, resistance often reflects the combination of β-lactamase production and reduced carbapenem influx. The permeability component is largely explained by outer membrane porin loss or mutation. In contrast, the enzymatic component remains harder to define because the relevant β-lactamases often show carbapenem-hydrolyzing activity that is too weak to explain resistance phenotypes. Thus, a central challenge is to identify the molecular features of β-lactamase variants that allow them to support carbapenem resistance when drug influx is restricted. Here, we show how a single N106S substitution in CTX-M-15, a globally dominant extended-spectrum β-lactamase (ESBL), alters enzyme behavior and contributes to high-level carbapenem resistance under restricted permeability. During meropenem treatment, a &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt; isolate evolved resistance through sequential porin loss, emergence of CTX-M-33 (CTX-M-15_N106S), and amplification of a chromosomal &lt;i&gt;bla&lt;/i&gt;&lt;sub&gt;CTX-M&lt;/sub&gt;-containing region. In defined dual-porin-deficient backgrounds, CTX-M-33 produced substantially greater carbapenem MIC elevations than CTX-M-15, reaching high-level resistance. Enzyme kinetic analyses suggested that CTX-M-33 undergoes repeated cycles of carbapenem engagement despite intrinsically inefficient hydrolysis. Structural and molecular dynamics analyses showed that N106S remodels a conserved 103-106 loop interaction network. Global genome mining identified &lt;i&gt;bla&lt;/i&gt;&lt;sub&gt;CTX-M-33&lt;/sub&gt; across continents and lineages, indicating that this variant is not confined to a single local clone. These findings reveal how minimal diversification within a common ESBL lineage can potentiate carbapenem resistance under restricted permeability, identifying a conditional route by which non-carbapenemase β-lactamases become clinically consequential.IMPORTANCEAntimicrobial resistance can arise through drug-inactivating enzymes, altered drug targets, reduced drug entry, or changes in the bacterial host background. Enzyme-mediated resistance is often interpreted through catalytic activity, with stronger drug hydrolysis expected to explain stronger resistance phenotypes. However, carbapenemase-independent carbapenem resistance challenges this view because β-lactamases with weak carbapenem-hydrolyzing activity can become resistance-relevant when bacterial drug influx is reduced. Here, we show that CTX-M-33, the N106S variant of the globally disseminated extended-spectrum β-lactamase (ESBL) CTX-M-15, contributes to high-level carbapenem resistance under permeability-restricted conditions. By integrating genomic analysis of clinical isolates, experimentally defined permeability backgrounds, and atomic-level enzyme dynamics, this work shows how molecular and cellular properties of a weakly carbapenem-reactive ESBL variant combine to support high-level resistance when drug influx is restricted.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43136534/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43136534&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.01390-26&gt;10.1128/mbio.01390-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43136534</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Akito Kawai</dc:creator>
+      <dc:creator>Kengo Hayashi</dc:creator>
+      <dc:creator>Koji Ohyama</dc:creator>
+      <dc:creator>Masahiro Suzuki</dc:creator>
+      <dc:creator>Yohei Doi</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>A common ESBL evolves through a single substitution that enables carbapenemase-independent high-level carbapenem resistance</dc:title>
+      <dc:identifier>pmid:43136534</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.01390-26</dc:identifier>
+    </item>
+    <item>
+      <title>Flagellin composition influences &lt;em&gt;Vibrio cholerae&lt;/em&gt; motility, biofilm formation, and virulence</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136533/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 4:e0271226. doi: 10.1128/mbio.02712-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;A sheathed, polar flagellum is a ubiquitous feature in &lt;i&gt;Vibrio&lt;/i&gt; species. In &lt;i&gt;Vibrio cholerae&lt;/i&gt;, the synthesis of the polar flagellar filament is necessary for motility, which contributes to intestinal colonization &lt;i&gt;in vivo&lt;/i&gt; and biofilm formation in the environment. Despite the polar flagellum's functions in motility, pathogenicity, and environmental persistence, the mechanisms underlying flagellar synthesis remain unclear. &lt;i&gt;V. cholerae&lt;/i&gt; expresses five flagellins that share high sequence homology (FlaABCDE), but only FlaABCD are found in the filament, and only FlaA is required for filament synthesis. To determine the localization of FlaA in the filament, we incorporated a tetracysteine motif into FlaA, labeled it with FlAsH-EDT2, and demonstrated that FlaA localizes to the proximal base of the flagellar filament. To decipher the roles of the flagellins, we constructed strains with minimal flagellin compositions (FlaAB, FlaAC, and FlaAD) and characterized them by electron microscopy, single-cell tracking, and biofilm formation. We discovered that FlaC and FlaD are required for full-length filament synthesis. Moreover, strains with FlaAD filaments swim faster with less directional change, whereas strains with FlaAC filaments make more biofilm. Interestingly, neither FlaAC nor FlaAD filaments are able to facilitate swimming at high viscosity (7% PVP); &lt;i&gt;V. cholerae&lt;/i&gt; needs at least three flagellins (FlaADB) to swim at high viscosity. Finally, motile strains with either FlaAC or FlaAD filaments were outcompeted by the wild-type strain (FlaABCD) for intestinal colonization. Our results demonstrate that the flagellins impart different characteristics on the filament, which enhance swimming in different environments, and thus explain why &lt;i&gt;Vibrio&lt;/i&gt; encodes multiple flagellins.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;IMPORTANCE: &lt;i&gt;Vibrio cholerae&lt;/i&gt; colonizes the human intestine and causes the diarrheal disease cholera. The bacteria have a polar flagellum that allows them to swim, which in turn facilitates intestinal colonization and environmental persistence. This study demonstrates that the different flagellins that make up the flagellar filament impart different characteristics upon the behavior of &lt;i&gt;V. cholerae&lt;/i&gt;. Flagellin composition of the filament influences swimming speed and behavior, intestinal colonization, and biofilm formation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43136533/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43136533&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02712-26&gt;10.1128/mbio.02712-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43136533</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Venus S Stanton</dc:creator>
+      <dc:creator>Jin Hwan Park</dc:creator>
+      <dc:creator>Brianna Saenz</dc:creator>
+      <dc:creator>Carlos Candanosa</dc:creator>
+      <dc:creator>Fitnat H Yildiz</dc:creator>
+      <dc:creator>Karl E Klose</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Flagellin composition influences &lt;em&gt;Vibrio cholerae&lt;/em&gt; motility, biofilm formation, and virulence</dc:title>
+      <dc:identifier>pmid:43136533</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02712-26</dc:identifier>
+    </item>
+    <item>
+      <title>Temporal, genome-scale analysis of &lt;em&gt;Myxococcus xanthus&lt;/em&gt; developmental fate in a mixed population</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136532/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 4:e0209526. doi: 10.1128/mbio.02095-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;&lt;i&gt;Myxococcus xanthus&lt;/i&gt; bacteria form aggregates when starved on solid surfaces, and some cells differentiate into spores. Studies of mutants in monoculture have advanced knowledge of this multicellular developmental process, but our understanding of the genetic determinants is incomplete. To assess gene function genomewide, we generated a pool of barcoded transposon insertion mutants, subjected it to starvation, and separated developmental samples into non-aggregated cells, aggregated cells, and spores. We also subjected our pool to chemically induced unicellular sporulation. Evaluation of changes in the abundance of mutants in samples allowed identification of 200 genes in which insertions reproducibly caused distinct patterns of depletion and/or accumulation over time. Many of these genes have well-established roles in development, validating our approach, while many others have not previously been associated with development. Genes involved in type IV pilus-dependent motility were more important than gliding-motility genes for aggregation and sporulation in the mixed population. Although exopolysaccharide (EPS) synthesis genes are required for aggregation in monoculture, most were dispensable for aggregation in our pool, consistent with EPS sharing between cells, yet these genes were required cell-autonomously for efficient sporulation. Genes encoding positive regulators of EPS synthesis were important for aggregation as well as sporulation, suggesting functions beyond EPS production. Insertions in several novel genes impaired both starvation- and chemically induced sporulation. Disruption of many genes increased the efficiency of starvation-induced sporulation. Some of these mutants, which we call "developmental winners," are novel cheaters. Our results demonstrate the power of using the newly created mutant library to elucidate &lt;i&gt;M. xanthus&lt;/i&gt; biology.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;IMPORTANCE: How cells coordinate their activities to build multicellular structures with differentiated cell types is a fundamental question in developmental biology. Starvation triggers thousands of &lt;i&gt;Myxococcus xanthus&lt;/i&gt; cells to move coordinately and build mounds in which some cells differentiate into spores, while other cells lyse or persist as rods. We tracked a barcoded transposon mutant library through development with separation of subpopulations based on aggregation and sporulation fates. We discovered gene sets with distinct abundance profiles over time and across subpopulations. Sets contained both known and uncharacterized genes. For known genes, comparison of our results in a developmentally competent mixture of mutants with published results for mutants in monoculture distinguished social from cell-autonomous functions. The novel genes provide numerous avenues toward deeper understanding of cellular interactions and differentiation. The mutant library offers a platform for further studies aimed at dissecting &lt;i&gt;M. xanthus&lt;/i&gt; behaviors functionally, ecologically, and evolutionarily.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43136532/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43136532&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02095-26&gt;10.1128/mbio.02095-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43136532</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Sheenu Mittal</dc:creator>
+      <dc:creator>Saikat Mandal</dc:creator>
+      <dc:creator>Mark Farrugia</dc:creator>
+      <dc:creator>Sean Crosson</dc:creator>
+      <dc:creator>Aretha Fiebig</dc:creator>
+      <dc:creator>Lee Kroos</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Temporal, genome-scale analysis of &lt;em&gt;Myxococcus xanthus&lt;/em&gt; developmental fate in a mixed population</dc:title>
+      <dc:identifier>pmid:43136532</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02095-26</dc:identifier>
+    </item>
+    <item>
+      <title>Characterizing the role of &lt;em&gt;Staphylococcus aureus 5-&lt;/em&gt;oxoproline metabolism and transport in skin infection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136523/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 4:e0258226. doi: 10.1128/mbio.02582-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The bacterial pathogen &lt;i&gt;Staphylococcus aureus&lt;/i&gt; is the leading global cause of skin and soft tissue infections and is a frequent colonizer of the epidermis. Surprisingly, approximately 22% of the free amino acid content of the human epidermis is 5-oxoproline (OP), an understudied and ubiquitous amino acid that is traditionally considered antimicrobial. Metabolism of OP has only been characterized in a handful of prokaryotes and has not been documented in any species of the &lt;i&gt;Staphylococcus&lt;/i&gt; genus or skin-commensal bacterium to date. We have identified a previously uncharacterized locus in &lt;i&gt;S. aureus&lt;/i&gt; that contains genes encoding homologs to a catabolic oxoprolinase enzyme and a membrane transporter. This locus is well conserved across staphylococci and varies greatly among the bacterial phyla. Analysis of previous RNA-seq data revealed that the OP locus is upregulated during growth in both &lt;i&gt;in vitro&lt;/i&gt; and &lt;i&gt;in vivo&lt;/i&gt; skin conditions. Targeted metabolomic analysis indicated that OP is actively depleted from skin-like medium as &lt;i&gt;S. aureus&lt;/i&gt; proliferates, and OP supplementation improved the growth of &lt;i&gt;S. aureus&lt;/i&gt;. Mutating genes from the OP locus resulted in no growth improvement, and both enzyme subunit and transporter mutations are complementable. Using radiolabeled OP to determine growth kinetics, we document that the putative transporter is necessary and sufficient for OP transport. Additionally, we demonstrate that the disruption of OP metabolism reduces &lt;i&gt;S. aureus&lt;/i&gt; abscess size. Overall, this is the first study defining OP catabolism in any staphylococcal species and the first experimental evidence of OP import-functions that together worsen &lt;i&gt;S. aureus&lt;/i&gt; disease outcomes.IMPORTANCEThis work demonstrates that &lt;i&gt;Staphylococcus aureus&lt;/i&gt; metabolizes the abundant skin metabolite 5-oxoproline, a novel process that influences &lt;i&gt;S. aureus&lt;/i&gt; disease outcomes. This is only documented in a handful of other prokaryotes and has not been documented in staphylococci or other common members of the skin microbiota. This study characterizes the genes encoding the oxoprolinase in &lt;i&gt;S. aureus&lt;/i&gt; and provides evidence of a direct role for a transporter in OP import as well. The link between 5-oxoproline and altered host-pathogen interactions is also novel. Exploring how and why &lt;i&gt;S. aureus&lt;/i&gt; utilizes this metabolite in physiologic conditions contributes to our knowledge of what factors this pathogen relies on to colonize the skin and subsequently cause infection, giving us a more complete understanding of &lt;i&gt;S. aureus&lt;/i&gt; metabolism and lifestyle. These findings demonstrate the need to increase our understanding of &lt;i&gt;S. aureus&lt;/i&gt; metabolic patterns and their functional consequences on pathogenesis to develop strategies to limit the severity of infections.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43136523/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43136523&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02582-26&gt;10.1128/mbio.02582-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43136523</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Sydney R Hall</dc:creator>
+      <dc:creator>Flavia G Costa</dc:creator>
+      <dc:creator>Taylor L Burke</dc:creator>
+      <dc:creator>McKenzie K Lehman</dc:creator>
+      <dc:creator>Jeffrey S Kavanaugh</dc:creator>
+      <dc:creator>Dhananjay D Shinde</dc:creator>
+      <dc:creator>Vinai C Thomas</dc:creator>
+      <dc:creator>Paul D Fey</dc:creator>
+      <dc:creator>Alexander R Horswill</dc:creator>
+      <dc:date>2026-12-04</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Characterizing the role of &lt;em&gt;Staphylococcus aureus 5-&lt;/em&gt;oxoproline metabolism and transport in skin infection</dc:title>
+      <dc:identifier>pmid:43136523</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02582-26</dc:identifier>
+    </item>
+    <item>
+      <title>A secreted enhancin-like O-glycoprotease promotes anthrax disease</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43131308/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 3;22(12):e1014837. doi: 10.1371/journal.ppat.1014837. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bacillus anthracis is a Gram-positive, spore-forming bacterium that causes anthrax disease in mammals including humans, typically by contact with the skin, inhalation, or intestinal absorption. Ingestion of spores that persist in soil is considered an important route of infection for grazing livestock. Disease modeling in laboratory animals suggests that B. anthracis spores germinate in the gastrointestinal tract, and vegetative bacilli cross this barrier to disseminate systemically and precipitate death. How bacilli cross the protective layers of the gastrointestinal tract is not known. Genome mining reveals that B. anthracis encodes a metalloproteinase reminiscent of enhancin. Enhancin was first described in baculoviruses for its ability to 'enhance' viral infection by degrading the mucin component of the insect midgut. Here, we show that the putative B. anthracis enhancin, SmuA is a secreted O-glycoprotease that is dispensable for B. anthracis growth in laboratory conditions but required for full virulence in gastrointestinal and subcutaneous models of anthrax disease. Recombinant SmuA cleaves mouse intestinal mucin in a crude preparation as well as protein substrates containing mucin-like domains in an O-glycosylation-dependent manner, as demonstrated by loss of cleavage upon deglycosylation of a model substrate. We conclude that SmuA is a bone fide virulence factor of B. anthracis and that its O-glycoprotease activity contributes to pathogenesis at multiple stages of infection, potentially including penetration of the gastrointestinal mucus barrier and modulation of host defenses through cleavage of mucin-domain-containing proteins at distal sites.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43131308/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43131308&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13833056/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13833056&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014837&gt;10.1371/journal.ppat.1014837&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43131308</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Amanda M Blocker</dc:creator>
+      <dc:creator>Derek Elli</dc:creator>
+      <dc:creator>Nancy Ciletti</dc:creator>
+      <dc:creator>Dimitrios Manias</dc:creator>
+      <dc:creator>Colton Lipfert</dc:creator>
+      <dc:creator>Haley Gula</dc:creator>
+      <dc:creator>Muhammad S Azam</dc:creator>
+      <dc:creator>Anastasia Tomatsidou</dc:creator>
+      <dc:creator>Dominique Missiakas</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>A secreted enhancin-like O-glycoprotease promotes anthrax disease</dc:title>
+      <dc:identifier>pmid:43131308</dc:identifier>
+      <dc:identifier>pmc:PMC13833056</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014837</dc:identifier>
+    </item>
+    <item>
+      <title>Retraction: The splicing factor kinase, SR protein kinase 1 (SRPK1) is essential for late events in the human papillomavirus life cycle</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43131202/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 3;22(12):e1014828. doi: 10.1371/journal.ppat.1014828. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43131202/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43131202&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13832986/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13832986&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014828&gt;10.1371/journal.ppat.1014828&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43131202</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>PLOS Pathogens Editors</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Retraction: The splicing factor kinase, SR protein kinase 1 (SRPK1) is essential for late events in the human papillomavirus life cycle</dc:title>
+      <dc:identifier>pmid:43131202</dc:identifier>
+      <dc:identifier>pmc:PMC13832986</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014828</dc:identifier>
+    </item>
+    <item>
+      <title>Autolysin interacting with CD44 mediates the internalization of Streptococcus suis into red blood cells</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43131165/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 3;22(12):e1014829. doi: 10.1371/journal.ppat.1014829. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Streptococcus suis serotype 2 (SS2) can infect humans and is frequently isolated from infected human peripheral blood. Previous researches have revealed SS2 causes human streptococcal toxic shock-like syndrome (STSLS) and meningitis through blood stream. However, the precise molecular mechanisms through which SS2 persistence in peripheral blood remain to be elucidated. In this study, we found that SS2 can adhere to red blood cells (RBCs), subsequently induce bacterial internalization, and promote the spread through the bloodstream. we successfully identified the atl::Tn mutant strain, which indicated that the SS2 atl mutant was incapable of inducing bacterial internalization and the atl-deficient SS2 mutant (Δatl) failed to facilitate bacterial internalization despite Δatl adhering to RBCs. Then CD44 was identified as the receptor of Atl on the RBCs surface with pull down assay and Mass spectrometry analysis. Subsequent investigations revealed the carboxyl-terminal domain of Atl (AtlCOOH) as the critical domain responsible for mediating the interaction between Atl and CD44. Coimmunoprecipitation (co-IP) and surface plasmon resonance (SPR) analyses revealed that the hyaluronic acid-binding domain of CD44 is the receptor domain for AtlCOOH. Further research revealed that the binding of Atl to CD44 triggers ezrin/radixin/moesin (ERM) protein phosphorylation, which mediates RBC F-actin aggregation and promotes SS2 internalization. In conclusion, we reveal that SS2 employs autolysin to engage RBC CD44 receptors, promoting bacterial internalization. This Atl-mediated RBC shields may be a key virulence for SS2 immune evasion.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43131165/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43131165&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13832995/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13832995&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014829&gt;10.1371/journal.ppat.1014829&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43131165</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Mingxing Liu</dc:creator>
+      <dc:creator>Hong Zhou</dc:creator>
+      <dc:creator>Qing Wang</dc:creator>
+      <dc:creator>Rabia Sabir</dc:creator>
+      <dc:creator>Mengzan Yang</dc:creator>
+      <dc:creator>Jingzhi Yuan</dc:creator>
+      <dc:creator>Jinsheng Tang</dc:creator>
+      <dc:creator>Fei Pan</dc:creator>
+      <dc:creator>Huixing Lin</dc:creator>
+      <dc:creator>Zhe Ma</dc:creator>
+      <dc:creator>Hongjie Fan</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Autolysin interacting with CD44 mediates the internalization of Streptococcus suis into red blood cells</dc:title>
+      <dc:identifier>pmid:43131165</dc:identifier>
+      <dc:identifier>pmc:PMC13832995</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014829</dc:identifier>
+    </item>
+    <item>
+      <title>Malassezia polyketide synthase coordinates fungal surface structure, fatty acid metabolism, and host-microbe interactions</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43130988/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;ISME J&lt;/b&gt;. 2026 Dec 3:wrag284. doi: 10.1093/ismejo/wrag284. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Skin is a lipid-rich immune barrier in which bioactive lipids influence host-microbe interactions. Malassezia yeasts lack fatty acid synthase but encode a conserved polyketide synthase (PKS) whose function remains unclear. Combining comparative genomics, in vivo expression, targeted deletion of the PKS gene in M. furfur (pksΔ), lipidomics, keratinocyte co-culture, and joint PCA, we found that PKS loss alters fungal fatty-acid handling and surface integrity, and coincides with changes in keratinocyte cytokine output. PKS expression decreased on chemically induced AD-like murine skin but increased following clotrimazole exposure, with the greatest induction observed in the least susceptible strain. Under baseline condition, pksΔ mutants showed comparable growth to the WT. Under clotrimazole exposure, they reached lower maximal densities, despite unchanged minimum inhibitory concentrations (MIC). PKS deletion also reduced cell-surface hydrophobicity and adhesion and altered envelope ultrastructure. Lipid profiling revealed greater depletion of extracellular polyunsaturated fatty acids (PUFAs), smaller intracellular PUFA pools, and increased levels of arachidonate-pathway mediators, including anandamide (AEA), tetranor-12-HETE, and 11,12-DHET, in pksΔ mutants. In keratinocyte co-culture, pksΔ elicits higher IFN-inducible chemokines CXCL10/CXCL11, but lower Th2-associated (IL-4, CCL26) and innate proinflammatory (IL-1α/β, TNF-α, GM-CSF, IL-6) cytokines. Joint PCA of fungal lipids and host cytokines separates pksΔ from WT along a coordinated axis: pksΔ end is associated with higher arachidonate-pathway mediators and higher CXCL10/11, whereas WT end is associated with higher parent n-3/n-6 PUFA pools and higher IL-1/TNF and Th2/eosinophilic readouts. Together, these findings identify PKS as a context-responsive regulator associated with fungal fatty acid metabolism, cell-surface properties, and keratinocyte immune responses. They also highlight PKS-associated lipid mediators as candidates for further investigation in skin inflammation and antifungal responses.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43130988/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43130988&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/ismejo/wrag284&gt;10.1093/ismejo/wrag284&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43130988</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Shi Mun Lee</dc:creator>
+      <dc:creator>Cheryl Leong</dc:creator>
+      <dc:creator>Luca Antonio Plado</dc:creator>
+      <dc:creator>Tricia Tan Fang Yi</dc:creator>
+      <dc:creator>Phoebe Huijun Tham</dc:creator>
+      <dc:creator>Evonne Wanjuan Gan</dc:creator>
+      <dc:creator>Martin P Pagac</dc:creator>
+      <dc:creator>Peter Imre Benke</dc:creator>
+      <dc:creator>Sarah Mertens</dc:creator>
+      <dc:creator>Bala Davient</dc:creator>
+      <dc:creator>Hilbert Yuen In Lam</dc:creator>
+      <dc:creator>Md Mamunur Rashid</dc:creator>
+      <dc:creator>Federico Torta</dc:creator>
+      <dc:creator>Won Hee Jung</dc:creator>
+      <dc:creator>Salomé LeibundGut-Landmann</dc:creator>
+      <dc:creator>Kumar Selvarajoo</dc:creator>
+      <dc:creator>Thomas Larry Dawson</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>The ISME journal</dc:source>
+      <dc:title>Malassezia polyketide synthase coordinates fungal surface structure, fatty acid metabolism, and host-microbe interactions</dc:title>
+      <dc:identifier>pmid:43130988</dc:identifier>
+      <dc:identifier>doi:10.1093/ismejo/wrag284</dc:identifier>
+    </item>
+    <item>
+      <title>Fusarium verticillioides infection associated with an oviposition-attracting and feeding-repelling strategy in a four-species interaction system</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43130987/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;ISME J&lt;/b&gt;. 2026 Dec 3:wrag300. doi: 10.1093/ismejo/wrag300. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;A tritrophic interaction system involving pathogens, plants, and phytophagous insects facilitates epidemic spread of pathogens, yet the active regulatory role of pathogens in this system has long been overlooked. Direct plant-pathogen and pathogen-insect interactions mediate pathogen dissemination, but the pathogen's active control over plant-insect interactions in shaping tritrophic dynamics remains largely unexplored. Here, we constructed a four-species interaction system consisting of the fungal pathogen Fusarium verticillioides, maize (Zea mays L.), the moth Ostrinia furnacalis, and the parasitic natural enemy Trichogramma dendrolimi. Our results suggest that F. verticillioides is associated with changes in plant-insect interactions (pests and natural enemies) to facilitate its own transmission and contributes to its own transmission. F. verticillioides was observed to be associated with attraction of O. furnacalis adults for oviposition and repellence of its egg parasitoid T. dendrolimi, thus aiding in the hatching of larvae. Meanwhile, F. verticillioides induces high accumulation of fumonisin in infected maize, reducing stem nutrition, enhancing defense enzyme activities, and elevating secondary metabolites. These pathogen-mediated physiological changes deter larval feeding, forcing infected larvae to migrated to healthy plants, thereby enhancing disease spread. Our results demonstrate that F. verticillioides exhibits a pattern consistent with an "oviposition-attracting and feeding-repelling" strategy to achieve efficient self-transmission. This discovery provides a new insight for analyzing the transmission mechanism of phytopathogens, and advances research on fungal behavioral ecology and pathogen-mediated four-species interaction system coevolution, which lays a theoretical foundation for integrated ecological management of crop diseases and pests.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43130987/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43130987&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/ismejo/wrag300&gt;10.1093/ismejo/wrag300&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43130987</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Meng-Yu Zhang</dc:creator>
+      <dc:creator>Na Ning</dc:creator>
+      <dc:creator>L I Qi-Yun</dc:creator>
+      <dc:creator>Wende Liu</dc:creator>
+      <dc:creator>L I Zhi-Qiang</dc:creator>
+      <dc:creator>Zheng-Kun Zhang</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>The ISME journal</dc:source>
+      <dc:title>Fusarium verticillioides infection associated with an oviposition-attracting and feeding-repelling strategy in a four-species interaction system</dc:title>
+      <dc:identifier>pmid:43130987</dc:identifier>
+      <dc:identifier>doi:10.1093/ismejo/wrag300</dc:identifier>
+    </item>
+    <item>
+      <title>In high-latitude soda lakes, alkaliphilic cyanobacteria thrive during winter</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43130985/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;ISME J&lt;/b&gt;. 2026 Dec 3:wrag301. doi: 10.1093/ismejo/wrag301. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cyanobacteria are the main primary producers in Deer Lake, a high-lattitude, high elevation alkaline soda lake on the Cariboo Plateau in Canada. In winter, this lake experiences short days and is covered in snow and ice. Freezing concentrates the alkalinity in the remaining liquid, leading to extreme conditions for survival. Here we show that halo-alkaliphilic cyanobacteria not only survive, but even thrive during winter. First we show in the lab that Candidatus "Sodalinema alkaliphilum" prepares for winter using lower light intensity and shorter photoperiods as cues. Preparation included increased transcription of genes associated with glycogen synthesis, mechanosensitive channels, alanine racemase, and fatty acid desaturation, suggesting coordinated changes to energy storage, the cell wall, and the membrane. In Deer Lake, seasonal cyanobacterial relative transcriptional activity peaked in winter and both ice and brine were visibly green, despite reduced light availability and very high alkalinity. Transcriptional activity of the most abundant cyanobacterium, affiliated with the genus Nodosilinea, highlighted importance for survival of many of the same genes observed in lab experiments. Our study shows that different cyanobacterial taxa effectively cope with challenging winter bioenergetics using a shared response.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43130985/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43130985&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/ismejo/wrag301&gt;10.1093/ismejo/wrag301&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43130985</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lianchun Yi</dc:creator>
+      <dc:creator>Ruchita Solanki</dc:creator>
+      <dc:creator>Marc Strous</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>The ISME journal</dc:source>
+      <dc:title>In high-latitude soda lakes, alkaliphilic cyanobacteria thrive during winter</dc:title>
+      <dc:identifier>pmid:43130985</dc:identifier>
+      <dc:identifier>doi:10.1093/ismejo/wrag301</dc:identifier>
+    </item>
+    <item>
+      <title>Prokaryotic Communities and Methane Dynamics in Pond-to-Lake Continuum Influenced by Permafrost Thaw</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43126144/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70507. doi: 10.1111/1462-2920.70507.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Accelerated permafrost thaw in the Arctic forms thermokarst waterbodies that act as methane (CH&lt;sub&gt;4&lt;/sub&gt;) hotspots. Microbial connectivity between these aquatic ecosystems can shape community composition and influence regional CH&lt;sub&gt;4&lt;/sub&gt; emissions, yet remains understudied. This study investigated prokaryotic communities and CH&lt;sub&gt;4&lt;/sub&gt; dynamics across pond-to-lake continua in an ice-rich region of southwestern Yukon (Canada), comprising one mature and one recently formed thaw lake, combining 16S rRNA sequencing, functional-gene qPCR (mcrA, pmoA), CH&lt;sub&gt;4&lt;/sub&gt; concentrations, emissions and stable isotopes (δ&lt;sup&gt;13&lt;/sup&gt;CCH&lt;sub&gt;4&lt;/sub&gt; and δDCH&lt;sub&gt;4&lt;/sub&gt;). Despite hydrological connectivity, prokaryotic communities remained distinct: potential microbial connectivity reached up to 79% among adjacent ponds but fell below 5.1% between ponds and lakes, where dispersal limitation dominated assembly, marked by a shift in methanogen dominance. CH&lt;sub&gt;4&lt;/sub&gt; dynamics contrasted between waterbodies. Ponds in actively degrading zones were the strongest emitters (up to 4 × 10&lt;sup&gt;-3&lt;/sup&gt; mg m&lt;sup&gt;-2&lt;/sup&gt; s&lt;sup&gt;-1&lt;/sup&gt;), and the recently formed lake emitted about four times more than the mature lake (1.2 × 10&lt;sup&gt;-3&lt;/sup&gt; vs. 3.1 ± 1.2 × 10&lt;sup&gt;-4&lt;/sup&gt; mg m&lt;sup&gt;-2&lt;/sup&gt; s&lt;sup&gt;-1&lt;/sup&gt;), consistent with organic carbon inputs from thermokarst erosion and surface hypoxia limiting oxidation. Our results highlight that although adjacent ponds act as methane hotspots, their associated prokaryotes do not substantially impact lake communities despite potential hydrological connectivity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43126144/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43126144&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13829949/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13829949&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70507&gt;10.1111/1462-2920.70507&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43126144</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Arthur Szylit</dc:creator>
+      <dc:creator>Ludwig Jardillier</dc:creator>
+      <dc:creator>Maialen Barret</dc:creator>
+      <dc:creator>Laure Gandois</dc:creator>
+      <dc:creator>Léa Cabrol</dc:creator>
+      <dc:creator>Antoine Séjourné</dc:creator>
+      <dc:creator>Frédéric Bouchard</dc:creator>
+      <dc:creator>Sarah Ollivier</dc:creator>
+      <dc:creator>Urania Christaki</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Prokaryotic Communities and Methane Dynamics in Pond-to-Lake Continuum Influenced by Permafrost Thaw</dc:title>
+      <dc:identifier>pmid:43126144</dc:identifier>
+      <dc:identifier>pmc:PMC13829949</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70507</dc:identifier>
+    </item>
+    <item>
+      <title>The E3 ligase KCTD6 restricts TBEV infection by promoting ubiquitin-proteasome degradation of NS4A</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43123924/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 2;22(12):e1014844. doi: 10.1371/journal.ppat.1014844. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Tick-borne encephalitis virus (TBEV) continues to pose a significant threat to public health. The viral NS4A protein is essential for the replication and formation of replication complex of TBEV. Here, we identify the host E3 ubiquitin ligase Cullin3-KCTD6 as a negative regulator for TBEV infection by targeting and degrading the NS4A protein. KCTD6 functions as a substrate adaptor for the Cullin3 E3 ubiquitin ligase complex (CRL3) to specifically recognize and bind NS4A through its SMRL domain, while recruiting Cullin3 via its BTB domain. The Cullin3-KCTD6 ligase promotes K48-linked polyubiquitination and degradation of NS4A, which significantly impairs TBEV replication. Knockdown of any component of the Cullin3-KCTD6 complex markedly enhances viral replication. Site-directed mutagenesis further confirmed that KCTD6 primarily targets lysine residues at positions 42, 125, and 133 on NS4A for ubiquitination. KCTD6 also reverses NS4A-mediated inhibition of RIG-I/MAVS-triggered interferon signaling, thereby restoring host innate immune responses. Pharmacological activation of the CRL3 complex with etoposide effectively promotes NS4A degradation and suppresses viral replication in vitro. In an TBEV-infected mouse model, both etoposide treatment and delivery of a KCTD6 expression plasmid significantly reduced viral loads in brain tissues, alleviated neuroinflammation and brain pathology, and improved survival rates. Moreover, KCTD6 degrades NS4A homologs from other clinically important orthoflaviviruses, including Zika virus (ZIKV), Japanese encephalitis virus (JEV), dengue virus (DENV), and West Nile virus (WNV), demonstrating broad-spectrum antiviral potential. Interestingly, although the tick homolog KCTD15 shares higher sequence similarity with mammalian KCTD6, it neither binds nor degrades TBEV NS4A and displays no significant antiviral activity. Together, these findings identify KCTD6 as a potential antiviral target against TBEV and other clinically relevant orthoflaviviruses.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43123924/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43123924&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014844&gt;10.1371/journal.ppat.1014844&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43123924</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Hao Zhou</dc:creator>
+      <dc:creator>Jialiang Sun</dc:creator>
+      <dc:creator>Weijing Yang</dc:creator>
+      <dc:creator>Xiao Li</dc:creator>
+      <dc:creator>Wenyan Zhang</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>The E3 ligase KCTD6 restricts TBEV infection by promoting ubiquitin-proteasome degradation of NS4A</dc:title>
+      <dc:identifier>pmid:43123924</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014844</dc:identifier>
+    </item>
+    <item>
+      <title>Cryo-electron microscopy structure of the bovine ephemeral fever virus RNA-nucleoprotein assembly</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43123923/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 2;22(12):e1014365. doi: 10.1371/journal.ppat.1014365. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bovine ephemeral fever virus (BEFV), a member of the Rhabdoviridae family, is an arthropod-borne pathogen that causes acute febrile disease in cattle. The structural basis of its genome encapsidation and virion assembly remains unexplored, with the current knowledge largely limited to predictions derived from bioinformatic comparisons with other rhabdoviruses. Furthermore, the structural principles that permit the formation of variable-diameter nucleocapsids resulting in the distinctive bullet-shaped morphology of rhabdoviruses remain poorly understood. Here, we report the cryo-electron microscopy structure of the BEFV nucleoprotein (N) in complex with RNA, in the absence of other viral components. The complex predominantly forms circular decameric oligomers that we propose to act as nucleation intermediates during assembly of the bullet-shaped nucleocapsids. Direct subunit interactions are limited to a small polar surface area, with additional intersubunit links mediated by flexible N- and C-terminal loops. These interfaces generate a structurally plastic oligomeric lattice in which neighbouring N subunits can undergo substantial rigid-body rotations and positional rearrangements while preserving conserved local contacts and continuous RNA encapsidation. Such quasi-equivalent interactions provide a plausible mechanism for accommodating the progressive changes in helical diameter required for the transition from the highly curved bullet tip to the wider cylindrical trunk of rhabdovirus nucleocapsids. The assembly is stabilised by the bound RNA molecule, where nine RNA bases are accommodated by each N subunit. The RNA-binding mechanism is consistent with that of VSV, the closest BEFV homologue characterised structurally, but differs at about half of the RNA-binding residues, demonstrating the versatility of the nucleoprotein scaffold in interacting with ssRNA. Comparative analysis with other rhabdoviruses, as well as negative-sense RNA viruses with constant-diameter nucleocapsids, such as Ebola virus, further supports the proposed mechanism of bullet-shaped versus cylindrical nucleocapsid assembly.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43123923/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43123923&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014365&gt;10.1371/journal.ppat.1014365&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43123923</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Anastasiia Herman</dc:creator>
+      <dc:creator>Alfred Aksel Antson</dc:creator>
+      <dc:creator>Pavol Bardy</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Cryo-electron microscopy structure of the bovine ephemeral fever virus RNA-nucleoprotein assembly</dc:title>
+      <dc:identifier>pmid:43123923</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014365</dc:identifier>
+    </item>
+    <item>
+      <title>Turning Mycobacterium tuberculosis host adaptations into liabilities</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43123905/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 2;22(12):e1014834. doi: 10.1371/journal.ppat.1014834. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Tuberculosis remains a threat to global health. Every year over 1 million people die and 10 million people develop active disease, which together with the increasing burden from drug-resistant strains, underscores the need for exploring novel therapeutic strategies. Traditional antibiotic development has largely relied on targeting core cellular processes such as cell wall biosynthesis, transcription, translation, and energy metabolism. Here, we review a conceptual framework that reframes bacterial adaptation as a potential vulnerability. Rather than directly inhibiting essential functions, this strategy seeks to redirect host-adapted metabolic pathways toward toxic outcomes for the pathogen. We discuss how Mycobacterium tuberculosis dependence on host-derived nutrients and its extensive metabolic plasticity can be leveraged to induce metabolic collapse or nutrient intoxication. Collectively, this concept allows for an expansion of the target space into underexplored vulnerabilities setting the basis for the development of much-needed novel antimicrobials.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43123905/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43123905&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13827453/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13827453&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014834&gt;10.1371/journal.ppat.1014834&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43123905</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Alexandre J Pinto</dc:creator>
+      <dc:creator>Tiago Beites</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Turning Mycobacterium tuberculosis host adaptations into liabilities</dc:title>
+      <dc:identifier>pmid:43123905</dc:identifier>
+      <dc:identifier>pmc:PMC13827453</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014834</dc:identifier>
+    </item>
+    <item>
+      <title>Orthonairovirus-specific remodeling of conserved RNA channels: Structural insights into CCHFV polymerase and its inhibition</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43123833/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 2;22(12):e1014827. doi: 10.1371/journal.ppat.1014827. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Crimean-Congo hemorrhagic fever virus (CCHFV) is a highly pathogenic tick-borne Orthonairovirus that causes severe human disease with case fatality rates of 30% or higher. No clinically approved antiviral therapeutics are currently available. The viral L protein, which contains the RNA-dependent RNA polymerase (RdRp) domain essential for replication, has recently been characterized at high resolution by cryo-electron microscopy. These structures reveal a conserved modular architecture with a "one-hub, four-channel" RNA transport system that is shared among segmented negative-sense RNA viruses, but remodeled in CCHFV by Orthonairovirus-specific modules including the finger insertion domain (FID), upstream product-binding domain (UPD), and EndoNE. This pearl synthesizes recent structural advances in the CCHFV L protein, covering its domain organization, RNA-driven activation, the roles of Orthonairovirus-specific insertions, and the current landscape of inhibitors targeting the polymerase. The emerging structural framework provides a foundation for understanding Orthonairovirus replication and supports structure-guided drug discovery against CCHFV.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43123833/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43123833&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13827477/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13827477&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014827&gt;10.1371/journal.ppat.1014827&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43123833</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zhili Zhang</dc:creator>
+      <dc:creator>Leiliang Zhang</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Orthonairovirus-specific remodeling of conserved RNA channels: Structural insights into CCHFV polymerase and its inhibition</dc:title>
+      <dc:identifier>pmid:43123833</dc:identifier>
+      <dc:identifier>pmc:PMC13827477</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014827</dc:identifier>
+    </item>
+    <item>
+      <title>Microbial necromass as an underexplored driver of gut microbiome dynamics and host health</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122991/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;ISME J&lt;/b&gt;. 2026 Dec 2:wrag297. doi: 10.1093/ismejo/wrag297. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122991/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43122991&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/ismejo/wrag297&gt;10.1093/ismejo/wrag297&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122991</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Merel Verdonck</dc:creator>
+      <dc:creator>Kim De Paepe</dc:creator>
+      <dc:creator>David Berry</dc:creator>
+      <dc:creator>Tom Van de Wiele</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>The ISME journal</dc:source>
+      <dc:title>Microbial necromass as an underexplored driver of gut microbiome dynamics and host health</dc:title>
+      <dc:identifier>pmid:43122991</dc:identifier>
+      <dc:identifier>doi:10.1093/ismejo/wrag297</dc:identifier>
+    </item>
+    <item>
+      <title>Phenotypic differentiation during biofilm dispersal enables long-term surface persistence</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122962/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;ISME J&lt;/b&gt;. 2026 Dec 2:wrag299. doi: 10.1093/ismejo/wrag299. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Biofilms are the most ancient multicellular communities on Earth, representing a primitive developmental system that protects microbes from threats. Although specialization is well documented during biofilm growth, the role of phenotypic diversity in the dispersal stage, when cells abandon the matrix to explore new colonization sites, has not been examined. Here, using single-cell imaging, genetics, and transcriptomic profiling in the global pathogen Vibrio cholerae, we demonstrate that biofilm dispersal yields two physiologically distinct cell populations with divergent ecological roles: whereas ~90% of cells exit the biofilm, a viable subpopulation of cells remains stably surface associated. This post-dispersal biofilm community (PDBC) is defined by retention of biofilm matrix components and requires the matrix protein RbmA for its establishment. Cells in post-dispersal biofilms exhibit a distinct physiological program relative to dispersed cells, display enhanced tolerance to environmental stresses, exclude competitors, and rapidly regenerate mature biofilm communities upon nutrient replenishment by exploiting the existing extracellular matrix. Together, our findings reveal that PDBCs act as a resilient "seed-bank" capable of rapidly re-populating the niche without requiring significant de novo matrix biosynthesis; reframing biofilm dispersal from a uniform end point to a branching point of cellular differentiation that enables survival in fluctuating environments.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122962/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43122962&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/ismejo/wrag299&gt;10.1093/ismejo/wrag299&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122962</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Sandhya Kasivisweswaran</dc:creator>
+      <dc:creator>Jojo A Prentice</dc:creator>
+      <dc:creator>Andrew A Bridges</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>The ISME journal</dc:source>
+      <dc:title>Phenotypic differentiation during biofilm dispersal enables long-term surface persistence</dc:title>
+      <dc:identifier>pmid:43122962</dc:identifier>
+      <dc:identifier>doi:10.1093/ismejo/wrag299</dc:identifier>
+    </item>
+    <item>
+      <title>Defined &lt;em&gt;Parabacteroides&lt;/em&gt; species enhance antibody-mediated immunity against bacterial and viral pathogens</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122787/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 2:e0267926. doi: 10.1128/mbio.02679-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Symbiotic gut bacteria shape host immunity, but whether individual species influence antibody responses against pathogens remains poorly understood. Here, we identify select members of the genus &lt;i&gt;Parabacteroides&lt;/i&gt; as enhancers of protective humoral immunity against bacterial and viral pathogens. In formerly germ-free BALB/cJ mice, &lt;i&gt;Parabacteroides distasonis&lt;/i&gt; enhanced &lt;i&gt;Staphylococcus aureus&lt;/i&gt;-specific antibody responses following &lt;i&gt;S. aureus&lt;/i&gt; colonization. Serum from these mice conferred protection to naive recipients challenged intravenously with methicillin-resistant &lt;i&gt;S. aureus&lt;/i&gt;. This antibody-enhancing activity was shared by &lt;i&gt;Parabacteroides merdae&lt;/i&gt; but not by &lt;i&gt;Parabacteroides goldsteinii&lt;/i&gt;. Administration of killed &lt;i&gt;P. merdae&lt;/i&gt; was sufficient to enhance &lt;i&gt;S. aureus&lt;/i&gt;-specific IgG responses, implicating structural bacterial components as the mediators of this effect. &lt;i&gt;P. distasonis&lt;/i&gt; colonization also promoted the generation of murine leukemia virus-neutralizing antibodies in an otherwise susceptible host, and antibody titers correlated with viral clearance. Together, these findings demonstrate that defined gut symbionts can amplify protective antibody responses to unrelated pathogens and identify &lt;i&gt;Parabacteroides&lt;/i&gt; species as candidates for further study of their effects on systemic humoral immunity.IMPORTANCEAntibodies are essential for protection against many infections, but individuals vary widely in their ability to generate effective antibody responses. One factor that may contribute to this variation is the gut microbiota, which can influence immune function throughout the body. This study shows that specific &lt;i&gt;Parabacteroides&lt;/i&gt; species can enhance antibody responses against two unrelated pathogens, &lt;i&gt;Staphylococcus aureus&lt;/i&gt;, a leading cause of life-threatening bloodstream infections for which no vaccine exists, and murine leukemia virus, a retrovirus that ordinarily establishes persistent infection and causes leukemia in susceptible hosts. These findings raise the possibility that specific gut bacteria, or bacterial components derived from them, may potentially be developed as probiotic or microbiota-based adjuvants to enhance vaccine responses or to promote protective immunity in settings where humoral immunity is otherwise insufficient.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122787/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43122787&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02679-26&gt;10.1128/mbio.02679-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122787</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Eirinaios Gkika</dc:creator>
+      <dc:creator>Jessica Spring</dc:creator>
+      <dc:creator>Madeline L Sheahan</dc:creator>
+      <dc:creator>Miaomiao Shi</dc:creator>
+      <dc:creator>Laurie E Comstock</dc:creator>
+      <dc:creator>Dominique Missiakas</dc:creator>
+      <dc:creator>Tatyana Golovkina</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Defined &lt;em&gt;Parabacteroides&lt;/em&gt; species enhance antibody-mediated immunity against bacterial and viral pathogens</dc:title>
+      <dc:identifier>pmid:43122787</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02679-26</dc:identifier>
+    </item>
+    <item>
+      <title>A paradox of &lt;em&gt;Burkholderia&lt;/em&gt; L-forms: metabolically active cells loaded with intracellular storage granules</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122784/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Dec 2:e0244226. doi: 10.1128/mbio.02442-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bacterial pathogens use diverse strategies to survive antibiotic treatment, including acquiring genetic mutations or losing antibiotic targets such as the cell wall, which can lead to treatment failure. Here, we report the formation of L-form bacteria, cell wall-deficient variants of &lt;i&gt;Burkholderia&lt;/i&gt;, a genus intrinsically resistant to many antibiotics. L-forms were rapidly produced by both &lt;i&gt;Burkholderia thailandensis&lt;/i&gt; and &lt;i&gt;Burkholderia pseudomallei&lt;/i&gt; following exposure to the broad-spectrum antibiotic meropenem and remained viable in osmoprotective conditions, including within macrophages. In addition to typical L-form characteristics (rounded morphology, metabolic activity, and nucleic acid production), these variants exhibited unusual features such as a pronounced accumulation of storage granules, an increased cell size, and the partial retention of the cell wall components, capsule, and lipopolysaccharide. Transcriptomic analysis revealed global changes in the expression of genes linked to lipid metabolism, membrane remodeling, iron acquisition, redox balance, and perturbation of secretion pathways. These expression patterns were consistent with features of both actively growing cells and non-replicating persisters, suggesting unique adaptive mechanisms that support L-form survival. These findings advance our understanding of how pathogens can adapt during antimicrobial treatment, and how such adaptations may contribute to poor clinical outcomes.IMPORTANCEBacteria can produce cell wall-deficient variants, known as L-forms, when exposed to antibiotics that target the cell wall. Although this phenomenon was first reported over 90 years ago, our understanding of L-form biology remains incomplete. Here, we provide an in-depth characterization of the molecular adaptation of &lt;i&gt;Burkholderia&lt;/i&gt; to an L-form lifestyle using a combination of approaches, including microscopy, imaging, culture, and transcriptomic analyses. We demonstrate that L-forms adopt characteristic morphological features and unique traits such as the accumulation of storage granules and the retention of certain cell wall components. These features enable their survival in osmoprotective environments and within macrophages. Our findings enhance the understanding of bacterial responses to antimicrobial agents and highlight the relevance of L-forms for improving antimicrobial treatment strategies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122784/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43122784&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02442-26&gt;10.1128/mbio.02442-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122784</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Bradley Stewart</dc:creator>
+      <dc:creator>Kay B Barnes</dc:creator>
+      <dc:creator>Dominic C Jenner</dc:creator>
+      <dc:creator>Meshal H Z Asiri</dc:creator>
+      <dc:creator>Natalie S Allcock</dc:creator>
+      <dc:creator>Sarah V Harding</dc:creator>
+      <dc:creator>Galina V Mukamolova</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>A paradox of &lt;em&gt;Burkholderia&lt;/em&gt; L-forms: metabolically active cells loaded with intracellular storage granules</dc:title>
+      <dc:identifier>pmid:43122784</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02442-26</dc:identifier>
+    </item>
+    <item>
+      <title>The Apical-Basal Axis of Gracilaria chilensis Shapes Its Bacterial and Microbial Eukaryotic Communities</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122423/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70509. doi: 10.1111/1462-2920.70509.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Macroalgal microbiomes play crucial roles in host health and function, yet their fine-scale spatial structuring along algal thallus remains poorly understood. Here, we characterized the bacterial and microbial eukaryotic communities associated with the red macroalga Gracilaria chilensis along its basal-apical axis, using 16S and 18S rRNA gene amplicon sequencing across three wild populations, and inferred the functional potential of bacterial communities. We detected significant taxonomic and functional differences among thallus sections. Apical and basal sections showed distinct compositional shifts across sites, with specific bacteria (Pseudahrensia, Granulosicoccus) and microbial eukaryotes (Tabularia, Thraustochytrium) showing section-specific enrichment. The inferred potential functions from the apical sections were enriched in carbon, purine and amino acid metabolism, whereas those from the basal sections were enriched in quorum sensing and biofilm formation. Our results show that microbial communities exhibit spatial structuring, with no clear differences in diversity along the thallus axis, consistent with the tissue differentiation hypothesis. These findings extend the concept of tissue-specific microbial differentiation, previously characterized in brown macroalgae, to red macroalgae despite their less complex morphology, highlighting conserved principles of macroalgal holobiont organization across lineages.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122423/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43122423&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70509&gt;10.1111/1462-2920.70509&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122423</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Oscar R Huanel</dc:creator>
+      <dc:creator>Ignacia Fuentes-Valdivia</dc:creator>
+      <dc:creator>Génesis Parada-Pozo</dc:creator>
+      <dc:creator>Gustavo Rodríguez-Valdecantos</dc:creator>
+      <dc:creator>Marie-Laure Guillemin</dc:creator>
+      <dc:creator>Carolina Camus</dc:creator>
+      <dc:creator>Sylvain Faugeron</dc:creator>
+      <dc:creator>Nicole Trefault</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>The Apical-Basal Axis of Gracilaria chilensis Shapes Its Bacterial and Microbial Eukaryotic Communities</dc:title>
+      <dc:identifier>pmid:43122423</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70509</dc:identifier>
+    </item>
+    <item>
+      <title>Metagenomic Discovery of CRISPR-Cas Systems and Novel Cas9 Variants in a Hypersaline Coastal Lagoon</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121001/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70495. doi: 10.1111/1462-2920.70495.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Natural environments remain a reservoir of unexplored microbial diversity, particularly extreme or understudied ecosystems. The Mar Menor, Europe's largest hypersaline coastal lagoon, is a unique ecological niche where strong selective pressures may drive the evolution of novel CRISPR-Cas architectures. To investigate this potential, we analysed 18 metagenomes collected over three years, generating more than 600,000 contigs larger than 2 kb. We identified 24 complete CRISPR-Cas systems, including 58% Class 1 and 42% Class 2 systems. Subtype distributions differed between plankton size fractions (0.22-3 and 3-200 μm), reflecting seasonal microbial dynamics. Most systems could not be taxonomically classified, while the assigned systems were exclusively bacterial, despite the generally higher prevalence of CRISPR-Cas systems in archaea. Phylogenetic analysis of 26 Cas9 proteins, combined with the identification of conserved motifs and associated tracrRNA, revealed three major CRISPR-Cas9 variants encoded on unclassified contigs. These findings indicate previously undescribed evolutionary lineages, possibly influenced by the hypersaline conditions of the lagoon. Our work provides the first assessment of CRISPR-Cas diversity in the Mar Menor and expands the catalogue of CRISPR systems. The discovery of putatively unique CRISPR-Cas9 variants highlights hypersaline environments as promising reservoirs of novel tools for industrial and biotechnological applications.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121001/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43121001&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70495&gt;10.1111/1462-2920.70495&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121001</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Iván Toro-Pineda</dc:creator>
+      <dc:creator>Guillermo Domínguez-Huerta</dc:creator>
+      <dc:creator>Ana M Cabello</dc:creator>
+      <dc:creator>Felipe H Coutinho</dc:creator>
+      <dc:creator>Silvia G Acinas</dc:creator>
+      <dc:creator>Júlia Béjar</dc:creator>
+      <dc:creator>Jesús M Mercado</dc:creator>
+      <dc:creator>Isabel Ferrera</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Metagenomic Discovery of CRISPR-Cas Systems and Novel Cas9 Variants in a Hypersaline Coastal Lagoon</dc:title>
+      <dc:identifier>pmid:43121001</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70495</dc:identifier>
+    </item>
+    <item>
+      <title>Impact of Bark Beetle Infestation and Water Stress of Norway Spruce on the Incidence of Wood-Inhabiting Fungi</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43118899/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70514. doi: 10.1111/1462-2920.70514.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Forest trees provide critical ecological and economic services increasingly threatened by interacting biotic and abiotic stressors. We investigated associations among European spruce bark beetle (Ips typographus) activity, tree water status, internal stem condition, hydraulic conductance and stem-associated fungal communities in mature Norway spruce in southern Finland. Beetle activity and branchlet water status were monitored, stem condition assessed by sonic tomography, and fungal communities profiled from wood cores collected in 2022-2023. Trees with low water status tended to show greater beetle activity and larger stem anomalies than moderate-water-status trees, although anomaly differences were nonsignificant. Fitted soil-to-canopy hydraulic conductance declined with increasing anomalous stem area. Fungal diversity and composition varied with tree condition and year; in 2023, dead trees had the lowest alpha diversity indices. Heterobasidion spp. and ophiostomatoid fungi occurred across condition classes, including visually asymptomatic trees. Trees with moderate water status supported higher fungal alpha diversity and richer ASV co-occurrence networks than low-water-status trees. These findings reveal linked physiological, structural, entomological and fungal patterns during spruce decline and demonstrate the value of integrating physiological measurements, sonic tomography and mycobiome profiling. However, the small observational sample limits causal inference and precludes robust conclusions about temporal causality or fungal transmission pathways.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43118899/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43118899&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70514&gt;10.1111/1462-2920.70514&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43118899</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Wenzi Ren</dc:creator>
+      <dc:creator>Teemu Paljakka</dc:creator>
+      <dc:creator>Mikko Pelto-Arvo</dc:creator>
+      <dc:creator>Adebola Azeez Lateef</dc:creator>
+      <dc:creator>Zilan Wen</dc:creator>
+      <dc:creator>Matti Rutanen</dc:creator>
+      <dc:creator>Risto Kasanen</dc:creator>
+      <dc:creator>Päivi Lyytikäinen-Saarenmaa</dc:creator>
+      <dc:creator>Yann Salmon</dc:creator>
+      <dc:creator>Teemu Hölttä</dc:creator>
+      <dc:creator>Otto Miettinen</dc:creator>
+      <dc:creator>Samuli Junttila</dc:creator>
+      <dc:creator>Fred O Asiegbu</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Impact of Bark Beetle Infestation and Water Stress of Norway Spruce on the Incidence of Wood-Inhabiting Fungi</dc:title>
+      <dc:identifier>pmid:43118899</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70514</dc:identifier>
+    </item>
+    <item>
+      <title>D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43118260/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 1;22(12):e1014332. doi: 10.1371/journal.ppat.1014332. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Nasal colonization by Staphylococcus aureus is an established risk factor for invasive infection, yet bacterial determinants promoting fitness on human nasal mucosa remain incompletely defined. To identify genes required for early colonization of human nasal respiratory epithelium, we colonized human nasal epithelial organoids differentiated at an air-liquid interface (HNO-ALI) with a high-density transposon (Tn) library of the methicillin-resistant USA300 strain LAC. TnSeq analysis identified 164 genes that met our threshold for candidate colonization fitness factors. Among these, genes involved in D-alanine biosynthesis and use were enriched, including two encoding the enzymes that separately synthesize D-alanine in S. aureus: alanine racemase 1 (alr1) and D-alanine aminotransferase (dat). Alr1 is the major producer of D-alanine in culture media. However, disruption of dat reduced colonization fitness in competition with the parental strain by ≥ 1,000 fold across 4 different strains from clonal complexes 8, 5, and 30. In competition with the parental strain during HNO-ALI colonization, a dat::Tn mutant was 34-fold less fit than an alr1::Tn mutant. Genetic complementation with single-copy dat expressed from its native operon promoter restored parental colonization levels. Supplementation with exogenous D-alanine or L-alanine also rescued the dat::Tn colonization defect, whereas D-glutamate did not, consistent with Dat primarily producing D-alanine on nasal mucos a. Additionally, only L-alanine (and not D-alanine) rescued the ∆alr1 colonization defect suggesting Alr1's primary fitness role on nasal epithelium is endogenous L-alanine production. Together, these new findings demonstrate that Dat is the major source of D-alanine during colonization of human nasal mucosa and is required for S. aureus fitness in this environment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43118260/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43118260&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014332&gt;10.1371/journal.ppat.1014332&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43118260</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Andrea I Boyd</dc:creator>
+      <dc:creator>Katia A Quintanilla</dc:creator>
+      <dc:creator>Isabel F Escapa</dc:creator>
+      <dc:creator>Millie A Lewis</dc:creator>
+      <dc:creator>Leah A Kafer</dc:creator>
+      <dc:creator>Xi-Lei Zeng</dc:creator>
+      <dc:creator>Sarah E Blutt</dc:creator>
+      <dc:creator>Carolyn B Ibberson</dc:creator>
+      <dc:creator>Katherine P Lemon</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium</dc:title>
+      <dc:identifier>pmid:43118260</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014332</dc:identifier>
+    </item>
+    <item>
+      <title>Viral protein VP3 induces caspase-3/9-dependent GSDME pyroptosis during pathogenic IBDV infection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43118254/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 1;22(12):e1014842. doi: 10.1371/journal.ppat.1014842. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Infectious bursal disease virus (IBDV) is a major threat to the poultry industry, causing the death of B lymphocytes, severe atrophy of the bursa, and intense inflammatory responses. A thorough understanding of the mechanism by which IBDV induces the death of B lymphocytes and the atrophy of the bursa is crucial for developing effective control strategies. Pyroptosis (a form of programmed cell death associated with inflammation) may be a key factor in the induction of related inflammatory responses and tissue damage by IBDV infection. Here, we found that pathogenic IBDV infection induced severe inflammatory responses both in vivo and in vitro, which were associated with pyroptosis. Further mechanism studies have revealed that the viral protein VP3 directly activates caspase-9, thereby activating caspase-3-gasdermin E (GSDME) to drive pyroptosis. More importantly, the Serine 33 (Ser33) of VP3 was identified as the key amino acid for interacting with and activating caspase-9. Mutation of this residue significantly weakened the ability of VP3 to interact with caspase-9 and activate the caspase-9-mediated pyroptosis pathway, and ultimately reduced the ability of VP3 to induce pyroptosis. VP3 Ser33 mutation in recombinant IBDV blocked caspase-3 activation and GSDME cleavage, evidently decreasing pyroptosis in vitro and diminishing viral capacity to trigger pyroptosis and inflammatory reactions in vivo. In conclusion, our results elucidated a novel mechanism by which pathogenic IBDV infection induced inflammatory responses whereby viral protein VP3 triggered pyroptosis by targeting the caspase-9-caspase-3-GSDME pathway.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43118254/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43118254&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014842&gt;10.1371/journal.ppat.1014842&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43118254</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Tao Zhang</dc:creator>
+      <dc:creator>Suyan Wang</dc:creator>
+      <dc:creator>Xiaole Qi</dc:creator>
+      <dc:creator>Lijie Tang</dc:creator>
+      <dc:creator>Yongzhen Liu</dc:creator>
+      <dc:creator>Guodong Wang</dc:creator>
+      <dc:creator>Hangbo Yu</dc:creator>
+      <dc:creator>Yulong Zhang</dc:creator>
+      <dc:creator>Ningyu Gao</dc:creator>
+      <dc:creator>Ying Wang</dc:creator>
+      <dc:creator>Wenrui Fan</dc:creator>
+      <dc:creator>Ruihan Zhao</dc:creator>
+      <dc:creator>Yuntong Chen</dc:creator>
+      <dc:creator>Yanping Zhang</dc:creator>
+      <dc:creator>Hongyu Cui</dc:creator>
+      <dc:creator>Yulu Duan</dc:creator>
+      <dc:creator>Yulong Gao</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Viral protein VP3 induces caspase-3/9-dependent GSDME pyroptosis during pathogenic IBDV infection</dc:title>
+      <dc:identifier>pmid:43118254</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014842</dc:identifier>
+    </item>
+    <item>
+      <title>Rotavirus NSP1, a Swiss army knife that coordinates host protein degradation and disarms antiviral immunity</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43118211/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Dec 1;22(12):e1014832. doi: 10.1371/journal.ppat.1014832. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43118211/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43118211&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13823085/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13823085&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014832&gt;10.1371/journal.ppat.1014832&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43118211</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Mei Ren</dc:creator>
+      <dc:creator>Pengju Xu</dc:creator>
+      <dc:creator>Ziyi Ji</dc:creator>
+      <dc:creator>Siyuan Ding</dc:creator>
+      <dc:creator>Gaopeng Hou</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Rotavirus NSP1, a Swiss army knife that coordinates host protein degradation and disarms antiviral immunity</dc:title>
+      <dc:identifier>pmid:43118211</dc:identifier>
+      <dc:identifier>pmc:PMC13823085</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014832</dc:identifier>
+    </item>
+    <item>
+      <title>Urban and Natural Forest Soils Determine Gut Microbiota Assembly and Host Immune Response in a Wild Rodent</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43116768/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70508. doi: 10.1111/1462-2920.70508.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Exposure to environmental microorganisms through contact with soil affects mammalian immune function and gut bacteria, yet it is unknown whether these impacts are conditional on the origin of the soil or extend to the gut fungi. Using a wild-derived rodent model Clethrionomys glareolus we quantified whether exposure to soils from urban forests or national parks elicited comparable responses in the host's gut microbiota and immune function. Weaned voles were assigned to sterile bedding (Control) or bedding supplemented with urban or park soil for 4-5 weeks. Gut bacterial and fungal communities were profiled via 16S rRNA and ITS2 amplicon sequencing, and colonic transcriptomes were analysed using RNA-seq. Overall, soil exposure altered gut microbiota composition and co-occurrence networks, but gut fungi responded more strongly than bacteria. Notably, exposure to urban forest soil stimulated innate immunity activation characterised by upregulation of IFN-γ-inducible genes (Cxcl9, Duox2, Ubd) and epithelial defence pathways. Our results demonstrate that the outcomes of biodiversity intervention extend beyond gut bacteria to gut fungi and are conditional on the origin of the soil. These findings indicate how anthropogenic impacts on soil, such as those impacting microbial biodiversity in urban areas, can affect key components of health in wildlife.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43116768/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43116768&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70508&gt;10.1111/1462-2920.70508&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43116768</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Toni M Jernfors</dc:creator>
+      <dc:creator>Esa Koskela</dc:creator>
+      <dc:creator>Giulio Galla</dc:creator>
+      <dc:creator>Matthias Scholz</dc:creator>
+      <dc:creator>Tapio Mappes</dc:creator>
+      <dc:creator>Eva R Kallio</dc:creator>
+      <dc:creator>Heidi C Hauffe</dc:creator>
+      <dc:creator>Phillip C Watts</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Urban and Natural Forest Soils Determine Gut Microbiota Assembly and Host Immune Response in a Wild Rodent</dc:title>
+      <dc:identifier>pmid:43116768</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70508</dc:identifier>
+    </item>
+    <item>
+      <title>Microbially Induced Carbonate Precipitation for Metal(Loid) Immobilization in Contaminated Soils: Microbial Pathways, Immobilization Mechanisms, Environmental Controls, and Mineral Stability</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43116696/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70516. doi: 10.1111/1462-2920.70516.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Microbially induced carbonate precipitation (MICP) is widely investigated for immobilizing metal(loid)s in contaminated soils, yet links among microbial pathways, process conditions, metal-specific immobilization mechanisms, and mineral stability remain fragmented. This review compares six microbial carbonate-generating pathways and identifies ureolysis as the most extensively studied and operationally tractable route because of its rapid alkalinity generation and controllable substrate supply. The effects of pH, temperature, calcium sources, soil properties, metal speciation, and toxicity on microbial activity, carbonate precipitation, crystal morphology, and mineral persistence are evaluated. Surface adsorption, separate-phase precipitation, co-precipitation, and lattice substitution are examined for divalent cations and redox-sensitive or oxyanion-forming metal(loid)s. The roles of urea transport, the core urease genes (ureA, ureB, and ureC), auxiliary metabolic networks, and extracellular polymeric substances (EPS) in regulating local geochemistry and mineral nucleation are also synthesized. Particular attention is given to distinguishing overall treatment performance from effects directly attributable to MICP. Finally, major constraints on field application, including ammonium accumulation, metal toxicity, incomplete mechanistic attribution, and uncertain long-term stability, are discussed. This review integrates molecular functions, environmental controls, metal-specific pathways, and mineral stability into a multiscale framework for evaluating MICP-based remediation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43116696/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43116696&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70516&gt;10.1111/1462-2920.70516&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43116696</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yichi Ma</dc:creator>
+      <dc:creator>Jianli Jia</dc:creator>
+      <dc:creator>Mingyu Cheng</dc:creator>
+      <dc:creator>Bing Xiao</dc:creator>
+      <dc:creator>Ben Zhang</dc:creator>
+      <dc:creator>Weiran Wang</dc:creator>
+      <dc:creator>Yuanjia Li</dc:creator>
+      <dc:creator>Yuxin Han</dc:creator>
+      <dc:creator>Shuo Zhang</dc:creator>
+      <dc:creator>Yujie Wu</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Microbially Induced Carbonate Precipitation for Metal(Loid) Immobilization in Contaminated Soils: Microbial Pathways, Immobilization Mechanisms, Environmental Controls, and Mineral Stability</dc:title>
+      <dc:identifier>pmid:43116696</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70516</dc:identifier>
+    </item>
+    <item>
+      <title>Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112835/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Host Microbe&lt;/b&gt;. 2026 Nov 30:S1931-3128(26)00471-3. doi: 10.1016/j.chom.2026.11.007. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Dietary fiber supplementation can induce cardiometabolic benefits, but how fiber-microbiome interactions, especially fermentation, drive physiological responses, and why responses vary between individuals, remain unclear. We compared fermentable acacia gum (AG) and resistant starch type IV (RS4) with non-fermentable microcrystalline cellulose in a 6-week parallel-arm, randomized controlled trial in 195 adults with excess body weight. AG and RS4 induce structure-specific shifts in gut microbiota and short-chain fatty acids, but these shifts did not associate with physiological outcomes, and no fiber improved cardiometabolic markers. Gut inflammation, gut barrier function, and satiety improved in all arms, indicating fermentation-independent effects. Functionally, AG reduces ghrelin and associates with microbial carbohydrate-active enzyme genes. Machine-learning models establish individualized, fiber-specific, cross-validation out-of-fold predictions of blood pressure (AG) and C-reactive protein (RS4) from baseline microbial pathways and fecal bile acids. These findings delineate microbiome-dependent and -independent effects of fiber supplementation, identifying plausible microbial functions underlying individualized responses. This study was registered at ClinicalTrials.gov (NCT02322112).&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112835/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112835&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.chom.2026.11.007&gt;10.1016/j.chom.2026.11.007&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112835</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Anissa M Armet</dc:creator>
+      <dc:creator>Fuyong Li</dc:creator>
+      <dc:creator>Edward C Deehan</dc:creator>
+      <dc:creator>Daria D Nikolaeva</dc:creator>
+      <dc:creator>Omar Delannoy-Bruno</dc:creator>
+      <dc:creator>Léa Siegwald</dc:creator>
+      <dc:creator>Bernard Berger</dc:creator>
+      <dc:creator>Kaori Minehira Castelli</dc:creator>
+      <dc:creator>Dmitry A Rodionov</dc:creator>
+      <dc:creator>Aleksandr A Arzamasov</dc:creator>
+      <dc:creator>Junhong Liu</dc:creator>
+      <dc:creator>Benjamin Seethaler</dc:creator>
+      <dc:creator>Janis L Cole</dc:creator>
+      <dc:creator>Xinyu Guo</dc:creator>
+      <dc:creator>Nguyen Khoi Nguyen</dc:creator>
+      <dc:creator>Mingliang Jin</dc:creator>
+      <dc:creator>Yuan-Yuan Zhao</dc:creator>
+      <dc:creator>Arya M Sharma</dc:creator>
+      <dc:creator>Jonathan M Curtis</dc:creator>
+      <dc:creator>Spencer D Proctor</dc:creator>
+      <dc:creator>Stephan C Bischoff</dc:creator>
+      <dc:creator>Wendy V Wismer</dc:creator>
+      <dc:creator>Andrei L Osterman</dc:creator>
+      <dc:creator>Jeffrey A Bakal</dc:creator>
+      <dc:creator>Russell Greiner</dc:creator>
+      <dc:creator>Catherine J Field</dc:creator>
+      <dc:creator>Dan Knights</dc:creator>
+      <dc:creator>Carla M Prado</dc:creator>
+      <dc:creator>Jens Walter</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>Cell host &amp; microbe</dc:source>
+      <dc:title>Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial</dc:title>
+      <dc:identifier>pmid:43112835</dc:identifier>
+      <dc:identifier>doi:10.1016/j.chom.2026.11.007</dc:identifier>
+    </item>
+    <item>
+      <title>Hijacking the host: The multifaceted roles of SARS-CoV-2 accessory proteins in cellular remodeling</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112390/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014811. doi: 10.1371/journal.ppat.1014811. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;While much attention has focused on structural and non-structural proteins of SARS-CoV-2, its accessory proteins remain underexplored despite their critical role in shaping the intracellular environment of infected cells. This review highlights how these viral elements, especially ORF3a, ORF6, ORF7a, ORF8, ORF9b and ORF10, rewire key host cell pathways in non-immune cells, including autophagy, mitophagy and vesicular trafficking. Additionally, these accessory proteins act as molecular saboteurs across multiple cellular systems underscoring a coordinated viral strategy that not only alters intracellular homeostasis but also undermines immune surveillance. We highlight how specific mechanisms exploited by SARS-CoV-2 in non-immune cells may be co-opted by immune cells, allowing the virus to persist within the host and contribute to immune evasion. By adopting an integrative, pathway-centric approach, this review reframes these "minor" viral proteins as central agents of major disruptions in both cellular physiology and specific immune pathways, with broad implications for immunopathology and therapeutic targeting.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112390/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112390&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13819474/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13819474&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014811&gt;10.1371/journal.ppat.1014811&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112390</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Anna Onnis</dc:creator>
+      <dc:creator>Cosima T Baldari</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Hijacking the host: The multifaceted roles of SARS-CoV-2 accessory proteins in cellular remodeling</dc:title>
+      <dc:identifier>pmid:43112390</dc:identifier>
+      <dc:identifier>pmc:PMC13819474</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014811</dc:identifier>
+    </item>
+    <item>
+      <title>The N1196T mutation in the S protein enhances PEDV virulence by exacerbating ER stress and thereby triggering inflammatory responses</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112388/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014840. doi: 10.1371/journal.ppat.1014840. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Glycosylation of viral proteins is a key factor in regulating viral virulence. The N-linked glycosylation at position 1196 of the porcine epidemic diarrhea virus (PEDV) S protein is a hotspot for viral variation, but its role in regulating viral virulence remains unclear. A recombinant virus rPEDV-SN1196T lacking this glycosylation modification was constructed in this study using the virulent strain rCH/SX/2016-SHNXP (rPEDV-Swt) as the backbone. Compared with rPEDV-Swt, rPEDV-SN1196T enhanced viral mRNA and proteins expression but impaired virion assembly, thereby exacerbating the accumulation of the S protein induced by N1196T mutation within the endoplasmic reticulum (ER). This ER‑retention triggered pronounced ER stress (ERS) and strong activation of the IRE1α‑XBP1 signaling pathway, which amplified inflammatory responses in vivo and in vitro thereby contributing to the enhanced virulence of rPEDV-SN1196T, as evidenced by higher shedding, more severe diarrhea, and higher mortality in 2- and 5-day-old piglets. Nevertheless, both rPEDV-SN1196T and rPEDV-Swt induced high levels of IgA, IgG, and cross-protective neutralizing antibodies in piglets, showing that loss of this site does not compromise humoral immunity. These findings not only expand the theoretical understanding of how glycosylation modifications at viral protein mutation hotspots regulate PEDV virulence but also provide a new target and theoretical basis for the development of live-attenuated PEDV vaccines.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112388/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112388&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13838187/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13838187&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014840&gt;10.1371/journal.ppat.1014840&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112388</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zhiqian Ma</dc:creator>
+      <dc:creator>Zhiwei Li</dc:creator>
+      <dc:creator>Yonghui Zheng</dc:creator>
+      <dc:creator>Xiaojing Zhao</dc:creator>
+      <dc:creator>Pingping Wu</dc:creator>
+      <dc:creator>Yang Li</dc:creator>
+      <dc:creator>Fan Zhang</dc:creator>
+      <dc:creator>Xuyang Guo</dc:creator>
+      <dc:creator>Zifang Zheng</dc:creator>
+      <dc:creator>Yingtong Feng</dc:creator>
+      <dc:creator>Lele Xu</dc:creator>
+      <dc:creator>Jianwu Zhang</dc:creator>
+      <dc:creator>Haixue Zheng</dc:creator>
+      <dc:creator>Shuqi Xiao</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>The N1196T mutation in the S protein enhances PEDV virulence by exacerbating ER stress and thereby triggering inflammatory responses</dc:title>
+      <dc:identifier>pmid:43112388</dc:identifier>
+      <dc:identifier>pmc:PMC13838187</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014840</dc:identifier>
+    </item>
+    <item>
+      <title>Towards an evolutionary baseline model of Plasmodium falciparum for population genomic inference</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112385/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014714. doi: 10.1371/journal.ppat.1014714. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Malaria has caused over 15.7 million deaths in the 21st century and was responsible for ~600 thousand deaths globally in 2024 alone. Although many effective antimalarial drugs have been developed and widely adopted to reduce the occurrence and severity of the disease, recurrent resistance to the frontline treatment has been of major concern. Multiple drug resistance alleles at intermediate and high allele frequency have been identified across Asian, South American, and African populations of P. falciparum, the deadliest malaria parasite. With the improvement in throughput of sequencing technologies and global efforts such as the MalariaGEN project to build genomic surveillance, we now have access to tens of thousands of genomes of P. falciparum from across the world. With this data, it is becoming increasingly possible to employ powerful population genetics approaches to understand the selective pressures and demographic history of the parasite. While several empirically motivated outlier-based approaches have been employed to identify targets of drug resistance, there is a lack of a framework that jointly accounts for the multiple concurrent processes occurring in natural populations of P. falciparum. We argue that a baseline evolutionary model that accounts for simultaneously acting evolutionary processes is needed to understand patterns of genomic variation in P. falciparum populations. Here, we identify key components essential for building such a baseline model for the malaria-causing pathogen. The development of an appropriate null model will be important to test evolutionary hypotheses using genomic datasets, will provide a path forward to improve the accuracy of inference of evolutionary parameters, and will help identify new gene candidates involved in drug resistance.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112385/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112385&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13819464/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13819464&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014714&gt;10.1371/journal.ppat.1014714&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112385</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Cobi M Henry</dc:creator>
+      <dc:creator>Jacob I Marsh</dc:creator>
+      <dc:creator>Austin Daigle</dc:creator>
+      <dc:creator>James Crescenzi</dc:creator>
+      <dc:creator>Jessica T Lin</dc:creator>
+      <dc:creator>Jeffrey A Bailey</dc:creator>
+      <dc:creator>Parul Johri</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Towards an evolutionary baseline model of Plasmodium falciparum for population genomic inference</dc:title>
+      <dc:identifier>pmid:43112385</dc:identifier>
+      <dc:identifier>pmc:PMC13819464</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014714</dc:identifier>
+    </item>
+    <item>
+      <title>Divergent ROR signaling in fish: Grass carp reovirus hijacks the RORγa-SREBP1-LDLR cascade to remodel host lipid metabolism and immunity for pathogenesis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112384/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014838. doi: 10.1371/journal.ppat.1014838. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Viruses frequently hijack host lipid metabolism to sustain replication, with nuclear receptors serving as core regulators of lipid homeostasis in viral pathogenesis. Mammalian retinoic acid receptor-related orphan receptors (RORs) control cholesterol metabolism through the canonical ROR-SREBP2 pathway, whereas the function and molecular mechanism of teleost RORγa during aquatic virus infection remain undefined. Here, we identify gcRORγa as a novel pro-viral factor that facilitates grass carp reovirus (GCRV) propagation via lipid metabolic reprogramming, representing a regulatory paradigm distinct from mammalian ROR-SREBP2 signaling and our previously reported linear gcRORαa-grass carp low‑density lipoprotein receptor (gcLDLR) pathway. GCRV infection upregulates gcRORγa, which elevates intracellular triglyceride and cholesterol accumulation, promotes lipid droplet biogenesis, and enhances viral inclusion body assembly to support viral replication. Mechanistically, gcRORγa directly binds the srebp1 promoter to initiate its transcription and selectively interacts with nuclear mature m-SREBP1, rather than cytoplasmic p-SREBP1. The gcRORγa-gcSREBP1 complex synergistically activates gcldlr expression, boosting cholesterol uptake to generate a lipid-enriched microenvironment permissive for GCRV infection. gcLDLR is verified as an indispensable downstream effector of this pro-viral cascade. In vivo CRISPR/Cas9-mediated gcldlr knockout elicits dual antiviral phenotypes during GCRV-II infection in grass carp. gcldlr loss remodels host metabolism and alleviates GCRV-induced immune suppression, facilitating innate and adaptive antiviral responses, reducing tissue injury, restraining viral proliferation, and improving host survival. These dual metabolic and immune phenotypes in gcldlr-deficient fish lend correlative support to the gcRORγa-gcSREBP1-gcLDLR cascade. This regulatory axis is distinct from our earlier gcRORαa-gcLDLR pathway characterized exclusively in vitro and limited to lipid regulation. Collectively, this study establishes a RORγa-SREBP1-LDLR regulatory axis that links nuclear receptor signaling, lipid reprogramming and immune dysregulation in grass carp during aquareovirus infection, uncovering functional divergence of ROR paralogs and providing prospective host-targeted antiviral targets for aquatic viral diseases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112384/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112384&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13838246/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13838246&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014838&gt;10.1371/journal.ppat.1014838&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112384</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yang Chen</dc:creator>
+      <dc:creator>Min Hui Tao</dc:creator>
+      <dc:creator>Wen Qi Li</dc:creator>
+      <dc:creator>Ming Xian Chang</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Divergent ROR signaling in fish: Grass carp reovirus hijacks the RORγa-SREBP1-LDLR cascade to remodel host lipid metabolism and immunity for pathogenesis</dc:title>
+      <dc:identifier>pmid:43112384</dc:identifier>
+      <dc:identifier>pmc:PMC13838246</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014838</dc:identifier>
+    </item>
+    <item>
+      <title>Epitope landscape and neutralization profiling of cross-sarbecovirus-reactive anti-RBD antibodies elicited by SARS-CoV-2</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112379/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014839. doi: 10.1371/journal.ppat.1014839. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Immune imprinting indicates that immunity elicited by prior antigen exposures can influence subsequent immune response to antigenically related antigens. Therefore, comprehensive analysis of cross-sarbecovirus-reactive antibody response triggered by SARS-CoV-2 is essential for rational design of vaccines that can elicit broadly neutralizing antibodies (bnAbs) against sarbecoviruses. Here, from individuals repeatedly exposed to SARS-CoV-2 by vaccinations and infections, we identified 107 RBD-targeting monoclonal antibodies (mAbs) with broad cross-sarbecovirus binding. We selected 47 mAbs with relatively stronger binding and characterized their epitope landscape and neutralization profiling. According to their epitopes, the 47 mAbs can be divided into 7 groups (G1-G7). Specifically, mAbs in G1 (n = 24), G2 (n = 2) and G3 (n = 7) recognize epitopes largely overlapping with the epitope of CR3022 (RBD-7/Site IIc/Class 4, inner face of RBD), whereas mAbs in G5 (n = 5), G6 (n = 4) and G7 (n = 3) bind to epitopes fully or partially overlapping with the epitope of IMCAS74 (RBD-8/Site V). In addition, mAbs in G4 (n = 2) target ACE2-binding motif. Neutralization analysis with 8 representative sarbecoviruses shows that 8 mAbs, including 2 mAbs from G2, 4 mAbs from G3, and 2 mAbs from G4, can neutralize at least 6 strains. Among the 8 mAbs, only KXD-I42 from G2 is able to neutralize all tested SARS-CoV-2 variants, whereas the other mAbs are escaped by mutations within or outside their epitopes. Cryo-EM structure reveals that KXD-I42 recognize a conserved epitope consisting of residues ranging from L368 to T385. Overall, this study provides implications for the development of cross-sarbecovirus vaccines based on RBD-targeting bnAbs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112379/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112379&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13833065/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13833065&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014839&gt;10.1371/journal.ppat.1014839&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112379</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yi Sun</dc:creator>
+      <dc:creator>Ruiping Du</dc:creator>
+      <dc:creator>Yunjian Li</dc:creator>
+      <dc:creator>Xueyan Huang</dc:creator>
+      <dc:creator>Xixian Chen</dc:creator>
+      <dc:creator>Zhiling Wang</dc:creator>
+      <dc:creator>Ling Li</dc:creator>
+      <dc:creator>Zuowei Wang</dc:creator>
+      <dc:creator>Rongrong Qin</dc:creator>
+      <dc:creator>Lin Hu</dc:creator>
+      <dc:creator>Yucong Sun</dc:creator>
+      <dc:creator>Jiwan Ge</dc:creator>
+      <dc:creator>Chao Nie</dc:creator>
+      <dc:creator>Liwei Jiang</dc:creator>
+      <dc:creator>Teng Zuo</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Epitope landscape and neutralization profiling of cross-sarbecovirus-reactive anti-RBD antibodies elicited by SARS-CoV-2</dc:title>
+      <dc:identifier>pmid:43112379</dc:identifier>
+      <dc:identifier>pmc:PMC13833065</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014839</dc:identifier>
+    </item>
+    <item>
+      <title>AZD5582-based regimens robustly reactivate latently infected cells and clear the majority of those reactivated from the SIV reservoir</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112327/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014328. doi: 10.1371/journal.ppat.1014328. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;AZD5582 (AZD) is a latency reversing agent used to support the "shock-and-kill" strategy in HIV-1 cure research. Previous studies in ART-suppressed rhesus macaques have shown that AZD can promote reactivation of latently infected cells, resulting in 2-3 log increases in on-ART viral load and significant reductions in SIV reservoir size over 5-10 doses. To quantify the impact of AZD on the reservoir, we developed an ensemble of mechanistic viral dynamic models and fit them to longitudinal plasma SIV RNA and SIV CA-DNA data from 23 macaques treated with AZD in combination with other therapies. The aggregate predictions of the model ensemble recapitulate the reactivation patterns observed in both SIV RNA and SIV CA-DNA and provide robust estimates of key parameters associated with reactivated cells. We found that AZD reactivates approximately 25% of cells in the latent reservoir per dose, with a mean reactivation duration of about 5-6 days. Of the reactivated cells, an estimated 72% ([Q1,Q3] = [60%,79%] across the ensemble) are eventually cleared, while the remainder enter a state refractory to AZD stimulation before returning to latency. Because of this refractory state, each consecutive weekly dose reactivates about 28% fewer cells than the previous one, an effect that could be more pronounced if the refractory period substantially exceeds the interval between doses. However, the duration of this refractory state remains uncertain. Altogether, our results suggest that cells reactivated by AZD-based regimens are effectively cleared. Future work should focus on improving LRAs that safely reactivate a larger fraction of the latent reservoir. Furthermore, designing experiments with varying dosing schedules can help better quantify the duration of refractoriness, which will be important for informing optimal treatment schedules and maximizing the effect of LRAs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112327/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112327&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13833097/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13833097&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014328&gt;10.1371/journal.ppat.1014328&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112327</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Tin Phan</dc:creator>
+      <dc:creator>Carolin Zitzmann</dc:creator>
+      <dc:creator>Maud Mavigner</dc:creator>
+      <dc:creator>Amir Dashti</dc:creator>
+      <dc:creator>Ann Chahroudi</dc:creator>
+      <dc:creator>Ruy M Ribeiro</dc:creator>
+      <dc:creator>Ruian Ke</dc:creator>
+      <dc:creator>Alan S Perelson</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>AZD5582-based regimens robustly reactivate latently infected cells and clear the majority of those reactivated from the SIV reservoir</dc:title>
+      <dc:identifier>pmid:43112327</dc:identifier>
+      <dc:identifier>pmc:PMC13833097</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014328</dc:identifier>
+    </item>
+    <item>
+      <title>Caspase-8 but not inflammasomes mediates resistance to Legionella longbeachae infection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112305/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014835. doi: 10.1371/journal.ppat.1014835. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Legionella longbeachae is a clinically important cause of Legionnaires' disease that remains substantially underdiagnosed due to limitations in routine diagnostic methods, which primarily detect SG1 Legionella pneumophila. In some regions, particularly Australia and New Zealand, L. longbeachae represents a substantial proportion of reported Legionella infections. In addition, L. longbeachae infection is associated with high mortality and displays markedly increased virulence in mice compared to L. pneumophila. Despite its clinical relevance, little is known about how this pathogen interacts with the host immune system. Here, we investigated the contribution of inflammasome signaling and alternative cell death pathways during L. longbeachae infection. We found that the NLRC4 inflammasome is dispensable for the control of bacterial replication both in macrophages and in vivo. However, L. longbeachae activated inflammasome pathways, leading to GSDMD cleavage, pore formation, pyroptosis, and IL-1β secretion, although these responses were markedly reduced compared to flaA ⁻ L. pneumophila. Mechanistically, inflammasome activation occurred predominantly through Caspase-11-mediated non-canonical activation of NLRP3, alongside activation of the AIM2 inflammasome, with both pathways contributing to maximal responses. Nonetheless, genetic ablation of inflammasome components, including NLRP3, AIM2, ASC, Caspase-1, Caspase-11, or GSDMD, did not impair bacterial restriction in macrophages or alter susceptibility and disease outcome in infected mice, indicating that inflammasome signaling and pyroptosis are dispensable for host defense against L. longbeachae. In contrast, we identified Caspase-8 as a critical mediator of host protection. L. longbeachae induced Caspase-8 activation independently of canonical inflammasome pathways. Although Caspase-8 was not required for restriction of bacterial replication in macrophages, its deficiency resulted in increased bacterial burden and heightened mortality in vivo, demonstrating an important role in host resistance. Together, our findings reveal that, while L. longbeachae engages multiple inflammasome pathways with limited functional impact on bacterial control, Caspase-8 plays a central role in orchestrating protective immunity during infection.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112305/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112305&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13838201/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13838201&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014835&gt;10.1371/journal.ppat.1014835&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112305</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Rhanoica O Guerra</dc:creator>
+      <dc:creator>Danielle P A Mascarenhas</dc:creator>
+      <dc:creator>Amanda M Becerra</dc:creator>
+      <dc:creator>Dario S Zamboni</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Caspase-8 but not inflammasomes mediates resistance to Legionella longbeachae infection</dc:title>
+      <dc:identifier>pmid:43112305</dc:identifier>
+      <dc:identifier>pmc:PMC13838201</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014835</dc:identifier>
+    </item>
+    <item>
+      <title>Cytotoxic T cells targeting lytic KSHV gene products infiltrate Kaposi sarcoma tumors</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112303/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014352. doi: 10.1371/journal.ppat.1014352. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Kaposi sarcoma-associated herpesvirus (KSHV) is the etiologic agent of Kaposi sarcoma (KS), primary effusion lymphoma (PEL), and KSHV-associated multicentric Castleman's disease, malignancies that predominantly arise in the context of T-cell deficiency. Unlike responses to other human herpesviruses such as EBV and CMV, KSHV-specific T-cell responses detected in blood have been described as heterogeneous and low-intensity. Hypothesizing that KSHV-specific T cells are recruited to KS tumors, we analyzed the T-cell receptor (TCR) repertoire of biopsies from 144 Ugandan adults with KS (106 people living with HIV [PLWH], 38 HIV-seronegative) and identified &amp;gt;4,000 αβ TCRs with predicted specificity for KSHV- or HIV-encoded peptides presented by specific MHC alleles. We tested 14 putative KSHV- or HIV-specific TCRs for recognition of cells presenting cognate peptides in the predicted MHC context. Three novel HIV-specific TCRs, found only in tumors from PLWH, exhibited high-avidity, MHC-restricted recognition of HIV Vpr and Nef peptides previously identified as CD8+ T-cell targets. Four KSHV-specific TCRs, detected in tumors from both PLWH and HIV-seronegative individuals, recognized peptides encoded by the lytic KSHV genes ORF6, ORF57, and ORF59. The ORF6- and ORF57-specific TCRs were observed in multiple individuals and constitute the first examples of public T-cell responses to KSHV. We then confirmed that these four KSHV-specific TCRs recognized KSHV-infected cells undergoing lytic reactivation. Identification of TCRs specific for KSHV lytic gene products will enable the development of T-cell-based therapies for KS and other KSHV-associated diseases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112303/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112303&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13833093/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13833093&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014352&gt;10.1371/journal.ppat.1014352&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112303</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Shashidhar Ravishankar</dc:creator>
+      <dc:creator>Andrea M H Towlerton</dc:creator>
+      <dc:creator>Iyabode L Tiamiyu</dc:creator>
+      <dc:creator>Chris P Miller</dc:creator>
+      <dc:creator>Peter Mooka</dc:creator>
+      <dc:creator>Janet Nankoma</dc:creator>
+      <dc:creator>James Kafeero</dc:creator>
+      <dc:creator>Dennis Mubiru</dc:creator>
+      <dc:creator>Semei Sekitene</dc:creator>
+      <dc:creator>Lauri D Aicher</dc:creator>
+      <dc:creator>David G Coffey</dc:creator>
+      <dc:creator>Lazarus Okoche</dc:creator>
+      <dc:creator>Prisca Atwinirembabazi</dc:creator>
+      <dc:creator>Joseph Okonye</dc:creator>
+      <dc:creator>Kelvin R Mubiru</dc:creator>
+      <dc:creator>Jessica White</dc:creator>
+      <dc:creator>Lichen Jing</dc:creator>
+      <dc:creator>David M Koelle</dc:creator>
+      <dc:creator>Warren T Phipps</dc:creator>
+      <dc:creator>Edus H Warren</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Cytotoxic T cells targeting lytic KSHV gene products infiltrate Kaposi sarcoma tumors</dc:title>
+      <dc:identifier>pmid:43112303</dc:identifier>
+      <dc:identifier>pmc:PMC13833093</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014352</dc:identifier>
+    </item>
+    <item>
+      <title>Leptospira interrogans causes thrombocytopenia by promoting megakaryocyte apoptosis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112224/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014757. doi: 10.1371/journal.ppat.1014757. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Thrombocytopenia is a common and life-threatening complication of leptospirosis, yet its underlying mechanisms remain poorly understood, largely due to the lack of a suitable animal model. In this study, we established the hamster as a robust animal model that recapitulates the key features of leptospirosis-associated thrombocytopenia, including a strong correlation between platelet decline and disease severity. Using this model, we demonstrated that pathogenic Leptospira interrogans (L. interrogans) invaded the bone marrow via different infection routes, leading to significant hematopoietic disruption. Histopathological and transcriptomic analyses revealed marked depletion and morphological anomalies of megakaryocytes, accompanied by elevated megakaryocyte apoptosis. Mechanistically, live L. interrogans required direct physical contact to maximally trigger caspase-8/3-dependent apoptosis in primary hamster megakaryocytes and the human leukemic megakaryoblastic MEG-01 cell line. Pharmacological inhibition of caspases with Z-VAD-FMK attenuated megakaryocyte apoptosis in vitro and partially restored platelet counts and improved survival in infected hamsters; however, interpretation is complicated by a concurrent reduction in tissue leptospiral burden, reflecting pleiotropic host effects of pan-caspase inhibition. Importantly, while our data rule out disseminated intravascular coagulation (DIC) as the primary driver of thrombocytopenia in this experimental model, we also identify additional contributing factors such as multi-organ hemorrhage and modest shortening of platelet lifespan. Collectively, our findings supported a multifactorial pathogenesis for leptospirosis-associated thrombocytopenia, arising from the combination of impaired platelet production and peripheral platelet consumption. This study provided a conceptual paradigm for dissecting thrombocytopenia in other spirochetal and infectious diseases featuring bone-marrow involvement.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112224/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112224&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13819328/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13819328&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014757&gt;10.1371/journal.ppat.1014757&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112224</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lingling Gong</dc:creator>
+      <dc:creator>Tianbao Lv</dc:creator>
+      <dc:creator>Luteng Diao</dc:creator>
+      <dc:creator>Yilin Liu</dc:creator>
+      <dc:creator>Yue Ding</dc:creator>
+      <dc:creator>Xufeng Xie</dc:creator>
+      <dc:creator>Wenlong Zhang</dc:creator>
+      <dc:creator>Yongguo Cao</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Leptospira interrogans causes thrombocytopenia by promoting megakaryocyte apoptosis</dc:title>
+      <dc:identifier>pmid:43112224</dc:identifier>
+      <dc:identifier>pmc:PMC13819328</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014757</dc:identifier>
+    </item>
+    <item>
+      <title>Dietary taurine attenuates Clonorchis sinensis-induced liver fibrosis by inhibiting NLRP3 inflammasome-mediated hepatic stellate cell activation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112209/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Pathog&lt;/b&gt;. 2026 Nov 30;22(11):e1014747. doi: 10.1371/journal.ppat.1014747. eCollection 2026 Nov.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Clonorchiasis, caused by the foodborne trematode Clonorchis sinensis, leads to progressive periductal fibrosis and increases the risk of cholangiocarcinoma. While current anthelmintics effectively clear adult worms, they often fail to reverse established fibrotic remodeling and therefore necessitate the development of adjunctive therapies. In this study, we identified taurine as a potent suppressor of C. sinensis-induced liver fibrosis. Initial in vitro experiments demonstrated that taurine treatment significantly restrained the activation of hepatic stellate cells (HSCs) which was stimulated by C. sinensis-derived excretory-secretory products (CsESPs). Further, we mechanistically found that CsESPs triggered the NLRP3 inflammasome and downstream pyroptotic signaling, leading to increased expressions of IL-1β, IL-18, and gasdermin D in HSCs, however, all of which can be effectively inhibited by taurine. This phenomenon was confirmed using pharmacological modulators: the NLRP3 inhibitor MCC950 mimicked the antifibrotic effects of taurine, whereas the NLRP3 agonist BMS-986299 partially reversed taurine-mediated protection. Moreover, in vivo experiments validated that oral taurine supplementation significantly reduced serum transaminase levels, alleviated hepatosplenomegaly, and attenuated pathological collagen deposition in a murine infection model. Crucially, analysis of primary HSCs isolated from these infected mice once again confirmed that taurine suppressed fibrogenic and inflammasome markers at both the mRNA and protein levels, consistent with our in vitro observations. These findings establish the taurine-NLRP3 axis as an important mediator of parasite-driven fibrogenesis. Given its excellent safety profile and accessibility, dietary taurine might represent a potential adjunctive therapeutic strategy to mitigate the long-term hepatobiliary complications associated with chronic clonorchiasis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43112209/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43112209&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13819352/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;PMC13819352&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.ppat.1014747&gt;10.1371/journal.ppat.1014747&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43112209</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xin-Hui Zhang</dc:creator>
+      <dc:creator>Lu Zhou</dc:creator>
+      <dc:creator>Zhuo Lan</dc:creator>
+      <dc:creator>Wei Wei</dc:creator>
+      <dc:creator>Jia-Wen Wang</dc:creator>
+      <dc:creator>Xue-Wei Liu</dc:creator>
+      <dc:creator>Yan Yang</dc:creator>
+      <dc:creator>Tian-Shuai Ma</dc:creator>
+      <dc:creator>Chen-Long Jiao</dc:creator>
+      <dc:creator>Xue Wang</dc:creator>
+      <dc:creator>Xue Bai</dc:creator>
+      <dc:creator>Hong-Yu Qiu</dc:creator>
+      <dc:creator>Jun-Feng Gao</dc:creator>
+      <dc:creator>Hong-Ming Lv</dc:creator>
+      <dc:creator>Yue Xie</dc:creator>
+      <dc:creator>Chun-Ren Wang</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>PLoS pathogens</dc:source>
+      <dc:title>Dietary taurine attenuates Clonorchis sinensis-induced liver fibrosis by inhibiting NLRP3 inflammasome-mediated hepatic stellate cell activation</dc:title>
+      <dc:identifier>pmid:43112209</dc:identifier>
+      <dc:identifier>pmc:PMC13819352</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.ppat.1014747</dc:identifier>
+    </item>
+    <item>
+      <title>Role of methylglucose lipopolysaccharides in mycobacteriophage infection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43109943/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Nov 30:e0239226. doi: 10.1128/mbio.02392-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Mycobacteria have unusual cell envelopes with a mycolic acid-rich outer membrane and numerous lipid and sugar-lipid moieties located both on the surface and in the cytoplasm. The robust cell envelope structures present not only a challenge to bacteriophage infection but also an opportunity for bacteriophages to recognize unique surface molecules that are not present in other bacteria. Here we show that a pair of enzymes involved in the biosynthesis of cytoplasmically located methylglucose lipopolysaccharides (MGLPs)-MSMEG_2349 and MSMEG_2350-is required for a subset of phages to efficiently and productively infect &lt;i&gt;Mycobacterium smegmatis&lt;/i&gt; and &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt;. Curiously, the set of phages requiring these genes is the same as those needing both &lt;i&gt;mshC&lt;/i&gt; (encoding a cysteine ligase in mycothiol biosynthesis) and &lt;i&gt;MSMEG_425&lt;/i&gt;2 (containing a StAR-related transfer domain). Moreover, phage mutants with two specific substitutions in a tail protein (gp25) that escape the &lt;i&gt;MSMEG_2349&lt;/i&gt;/&lt;i&gt;2350&lt;/i&gt; requirement also escape the need for &lt;i&gt;mshC&lt;/i&gt; and &lt;i&gt;MSMEG_4252&lt;/i&gt;. We show that the defect in phage growth in the resistant strains is not in adsorption, genome replication, gene expression, or lysis, suggesting that the MGLP enzymes are required for a late step in the phage replication pathway, either for virion assembly or potentially for post-translational modifications required to produce infectious particles.IMPORTANCELittle is known about how mycobacteriophages infect their host cells, what host functions are required, or how &lt;i&gt;Mycobacterium&lt;/i&gt; cells become resistant to infection. &lt;i&gt;Mycobacterium&lt;/i&gt; mutants with defects in genes required for methylglucose lipopolysaccharide (MGLP) biosynthesis are resistant to a diverse subset of mycobacteriophages, and the requirement for these genes is at a late stage of phage growth, such that infectious virions are not produced. Surprisingly, this same set of phages also requires &lt;i&gt;mshC&lt;/i&gt; and &lt;i&gt;MSMEG_4252&lt;/i&gt;, and we show that these have a previously unrecognized role in MGLP biosynthesis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43109943/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43109943&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02392-26&gt;10.1128/mbio.02392-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43109943</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Carlos A Guerrero-Bustamante</dc:creator>
+      <dc:creator>Colin M Lewis</dc:creator>
+      <dc:creator>Anna E Grzegorzewicz</dc:creator>
+      <dc:creator>Lexi Serpa</dc:creator>
+      <dc:creator>Addison Lueck</dc:creator>
+      <dc:creator>Maëlle Foubert</dc:creator>
+      <dc:creator>Daniel A Russell</dc:creator>
+      <dc:creator>Rebecca A Garlena</dc:creator>
+      <dc:creator>Miriam Braunstein</dc:creator>
+      <dc:creator>Samuel Nitz</dc:creator>
+      <dc:creator>Bailey J Schultz</dc:creator>
+      <dc:creator>Jeremy M Rock</dc:creator>
+      <dc:creator>Mary Jackson</dc:creator>
+      <dc:creator>Laurent Kremer</dc:creator>
+      <dc:creator>Graham F Hatfull</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Role of methylglucose lipopolysaccharides in mycobacteriophage infection</dc:title>
+      <dc:identifier>pmid:43109943</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02392-26</dc:identifier>
+    </item>
+    <item>
+      <title>&lt;em&gt;Mycobacterium smegmatis mshC&lt;/em&gt; and &lt;em&gt;MSMEG_4252&lt;/em&gt; are required for late stages of mycobacteriophage infection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43109929/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Nov 30:e0233426. doi: 10.1128/mbio.02334-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Lytic bacteriophages rely extensively on host-encoded functions to complete their replication cycle, yet many of these host determinants remain poorly defined in mycobacteria. Here, screening of a transposon library in &lt;i&gt;Mycobacterium smegmatis&lt;/i&gt; mc&lt;sup&gt;2&lt;/sup&gt;155 identified two proteins, MshC and MSMEG_4252, as critical host factors required for productive infection by the therapeutic phage BPs. Gene deletion of either &lt;i&gt;mshC&lt;/i&gt; or &lt;i&gt;MSMEG_4252&lt;/i&gt; confers strong resistance to BPs infection, as evidenced by a marked reduction in plaquing, without affecting early stages of infection. Both Δ&lt;i&gt;mshC&lt;/i&gt; and Δ&lt;i&gt;4252&lt;/i&gt; mutants support phage adsorption, DNA injection, replication, and phage protein production, but are defective in late stages of the infection cycle, such as membrane lysis, thus preventing the generation of infectious progeny and subsequent phage spread. Additionally, electron microscopy revealed that Δ&lt;i&gt;mshC&lt;/i&gt; cells-but not Δ&lt;i&gt;4252&lt;/i&gt; cells-contain markedly fewer capsids, consistent with a defect in capsid assembly. This indicates that MshC and MSMEG_4252 contribute to different steps in late-stage phage development. Screening a diverse panel of mycobacteriophages indicates that the need for these two factors is not restricted to BPs, and a subset of genomically unrelated phages also requires them. Together, these findings advance our understanding of host-phage interactions in mycobacteria and offer new insights that may help guide strategies to anticipate, mitigate, or overcome phage resistance in future mycobacteriophage-based therapeutic applications.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;IMPORTANCE: Bacteriophages that infect pathogenic bacteria are being explored as alternatives to antibiotics. However, their success depends on specific functions provided by the bacterial host, many of which are not well understood in mycobacteria. Herein, we identified two mycobacterial proteins that are crucial for successful infection by a therapeutic phage. When either of these proteins is missing, bacteria become resistant to the phage, even though phage particles can enter the cell and initiate the early steps of replication. The infection fails later, meaning that no new infectious particles are produced and the infection cannot spread. These findings are significant because they reveal that the success of phage therapy may hinge on specific bacterial functions that remain poorly understood. By identifying these host factors, we provide a clearer picture of how phages work inside mycobacteria. This knowledge could help improve the design and effectiveness of future phage-based treatments against mycobacterial diseases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43109929/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43109929&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02334-26&gt;10.1128/mbio.02334-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43109929</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Maëlle Foubert</dc:creator>
+      <dc:creator>Morgane Illouz</dc:creator>
+      <dc:creator>Colin Lewis</dc:creator>
+      <dc:creator>Thanh Quang Nguyen</dc:creator>
+      <dc:creator>Yi Liu</dc:creator>
+      <dc:creator>Yara Tasrini</dc:creator>
+      <dc:creator>Christian Chalut</dc:creator>
+      <dc:creator>Gerald Larrouy-Maumus</dc:creator>
+      <dc:creator>Graham F Hatfull</dc:creator>
+      <dc:creator>Laurent Kremer</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>&lt;em&gt;Mycobacterium smegmatis mshC&lt;/em&gt; and &lt;em&gt;MSMEG_4252&lt;/em&gt; are required for late stages of mycobacteriophage infection</dc:title>
+      <dc:identifier>pmid:43109929</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02334-26</dc:identifier>
+    </item>
+    <item>
+      <title>Elongasome dysfunction triggers dependence on MepM-mediated peptidoglycan recycling in &lt;em&gt;Pseudomonas aeruginosa&lt;/em&gt;</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43109919/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;mBio&lt;/b&gt;. 2026 Nov 30:e0243826. doi: 10.1128/mbio.02438-26. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The bacterial peptidoglycan (PG) layer is responsible for maintaining cell shape and protecting the cell against both external stress and internal turgor pressure. In rod-shaped bacteria, PG synthesis is orchestrated by two major multi-protein complexes: the elongasome and divisome, which drive lateral and septal cell wall synthesis, respectively. The membrane protein MreD plays a central role in regulating the elongasome activity. Here, we leveraged a viable &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt; transposon mutant, with reduced &lt;i&gt;mreD&lt;/i&gt; expression, to dissect cellular adaptations to impaired elongasome function. A genome-wide synthetic lethality screen revealed that cell division and PG recycling pathways become essential in the context of an impaired elongasome machinery. Moreover, Tn-seq analysis identified the endopeptidase MepM as essential in the &lt;i&gt;mreD&lt;/i&gt;-downregulated background, whereas its overexpression promoted cell elongation in the parental strain, supporting a conserved role in lateral wall biogenesis. Our findings indicate that MepM contributes to survival during elongasome impairment and support a working model linking MepM-dependent PG hydrolysis to MurU-dependent PG recycling pathway. Together, our findings uncover a functional coupling between PG hydrolysis, recycling, and synthesis. We also identify MepM and PG recycling as critical determinants of bacterial survival when elongasome activity is compromised, positioning these pathways as attractive targets for the development of next-generation or combinatory antibacterial therapies.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;IMPORTANCE: Bacterial cell wall biogenesis is an essential and clinically validated target for antibiotic development, yet rising antibacterial resistance underscores the need to uncover additional vulnerabilities within this pathway. Rod-shaped bacteria rely on tightly coordinated elongasome and divisome protein machineries to maintain cell wall integrity, and their disruption can create adaptive dependencies that are not fully exploited therapeutically. Our findings reveal that impairment of elongasome function exposes a critical reliance on peptidoglycan recycling and remodeling pathways, highlighting a previously underappreciated layer of cell wall homeostasis. In &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt;, the functional importance of MepM-associated remodeling and MurU-dependent recycling suggests that bacteria can reroute cell wall metabolism to sustain viability under stress. These stress-induced dependencies suggest that targeting peptidoglycan recycling may enhance the efficacy of existing cell wall-active antibiotics. Overall, our study identifies MepM endopeptidase and peptidoglycan recycling proteins as promising targets for combination antibacterial strategies against organisms with compromised cell wall synthesis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43109919/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43109919&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1128/mbio.02438-26&gt;10.1128/mbio.02438-26&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43109919</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lama Shamseddine</dc:creator>
+      <dc:creator>Manon Janet-Maitre</dc:creator>
+      <dc:creator>Asmaa Yousra Chikhi</dc:creator>
+      <dc:creator>Harinderbir Kaur</dc:creator>
+      <dc:creator>Benoit Gallet</dc:creator>
+      <dc:creator>Christine Moriscot</dc:creator>
+      <dc:creator>Jean-Luc Pellequer</dc:creator>
+      <dc:creator>Ina Attrée</dc:creator>
+      <dc:creator>Viviana Job</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+      <dc:source>mBio</dc:source>
+      <dc:title>Elongasome dysfunction triggers dependence on MepM-mediated peptidoglycan recycling in &lt;em&gt;Pseudomonas aeruginosa&lt;/em&gt;</dc:title>
+      <dc:identifier>pmid:43109919</dc:identifier>
+      <dc:identifier>doi:10.1128/mbio.02438-26</dc:identifier>
+    </item>
+    <item>
+      <title>Coupling Between Diversity and Network Stability Shifts Across Trophic States in Bacterial Metacommunities of Subtropical Reservoirs</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43107779/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70504. doi: 10.1111/1462-2920.70504.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32-63) during wet and dry seasons. Diversity-network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic-state transition near TSI 50. Below this transition, free-living (FL) communities exhibited positive relationships between diversity and model-based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom-associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle-attached (PA) communities exhibited trophic-state-dependent and seasonally heterogeneous diversity-network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity-network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43107779/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43107779&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70504&gt;10.1111/1462-2920.70504&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43107779</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xiaozhe Sun</dc:creator>
+      <dc:creator>Jingyi Xiao</dc:creator>
+      <dc:creator>Xiaoqin Li</dc:creator>
+      <dc:creator>Linchong Chen</dc:creator>
+      <dc:creator>Dan He</dc:creator>
+      <dc:creator>Lijuan Ren</dc:creator>
+      <dc:creator>Xiufeng Zhang</dc:creator>
+      <dc:creator>Qinglong L Wu</dc:creator>
+      <dc:creator>Bo-Ping Han</dc:creator>
+      <dc:date>2026-11-29</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Coupling Between Diversity and Network Stability Shifts Across Trophic States in Bacterial Metacommunities of Subtropical Reservoirs</dc:title>
+      <dc:identifier>pmid:43107779</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70504</dc:identifier>
+    </item>
+    <item>
+      <title>Cyanobacteria-Based Seed Coatings Enhance Resource-Use Efficiency, Yield and Quality Traits in Direct Seeded and Transplanted Rice</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43106715/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70464. doi: 10.1111/1462-2920.70464.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;To develop resource efficient strategies for rice crop, cyanobacteria-based seed coatings were explored towards enhancing yield, quality and productivity in direct-seeded (DSR) and transplanted (TPR) systems. Seed coatings comprised vermiculite-paddy straw compost carrier mixed with cyanobacteria-based consortia or biofilms, along with carboxymethyl cellulose as sticker. In mesocosm studies, cyanobacteria-coated seeds (Cy) significantly enhanced germination, seedling vigour and soil enzymatic activities, compared to hydroprimed and carrier controls. Field evaluation with DSR showed that the cyanobacteria-based consortium BF1-4 achieved the highest nitrogen-use efficiency (45.44 kg grain/kg N) and micronutrient availability and accumulation. In TPR, the Anabaena torulosa-Trichoderma viride-Providencia sp. (An-Tr-PW5) biofilm treatment recorded the highest yield (57.32 vs. 34.89 q/ha), with superior Zn and Fe remobilisation efficiencies. TPR recorded higher micronutrient remobilisation efficiency (Zn leaf-to-bran ratio: 5.30 vs. 0.81; Fe leaf-to-husk 0.75 vs. 0.64). Multivariate PCA and RDA revealed clustering of TPR-Cy plots with yield traits and DSR-Cy plots with metabolic and biochemical traits. DSR required 25% less irrigation, with 15.3% higher water-use efficiency, while Cy-treated plots showed 11%-12% higher total and irrigation water productivity than control. Overall, Cy-seed coatings enhanced mean grain yield by 44%, demonstrating its potential as novel climate-smart and ecologically sound strategy for DSR.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43106715/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43106715&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70464&gt;10.1111/1462-2920.70464&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43106715</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Aditi Tayade</dc:creator>
+      <dc:creator>Shreya Kumari</dc:creator>
+      <dc:creator>Akanksha Bhardwaj</dc:creator>
+      <dc:creator>Yashbir Singh Shivay</dc:creator>
+      <dc:creator>Sanjay Kumar Singh</dc:creator>
+      <dc:creator>Preeti Soni</dc:creator>
+      <dc:creator>Deepti Varsha</dc:creator>
+      <dc:creator>Arun Kumar</dc:creator>
+      <dc:creator>Radha Prasanna</dc:creator>
+      <dc:date>2026-11-29</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Cyanobacteria-Based Seed Coatings Enhance Resource-Use Efficiency, Yield and Quality Traits in Direct Seeded and Transplanted Rice</dc:title>
+      <dc:identifier>pmid:43106715</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70464</dc:identifier>
+    </item>
+    <item>
+      <title>Transgenerational Dynamics and Stability of Gut Microbiota in Root Voles (Microtus oeconomus) Across Five Generations of Dietary Fibre Intervention</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43106713/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Environ Microbiol&lt;/b&gt;. 2026 Dec;28(12):e70515. doi: 10.1111/1462-2920.70515.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Dietary fibre is a primary deterministic driver shaping mammalian gut microbiota, yet how dietary interventions interact with transgenerational captive breeding dynamics in wild herbivores remains poorly understood. Here, we conducted a five-generation feeding trial in root voles comparing a High-fibre diet (H) with a standard Control diet (C). While overall α-diversity remained stable across generations, high-fibre intervention established significant compositional divergence and transiently elevated F/B ratios during mid-stages (F&lt;sub&gt;2&lt;/sub&gt;-F&lt;sub&gt;3&lt;/sub&gt;), reflecting substrate-driven physiological filtering. Null model analyses demonstrated that deterministic selection governed overall community assembly across generations, although deterministic constraints gradually relaxed across captive generations (F&lt;sub&gt;0&lt;/sub&gt;-F&lt;sub&gt;3&lt;/sub&gt;); elevated stochastic process metrics in terminal F&lt;sub&gt;4&lt;/sub&gt; represent preliminary observations constrained by captive demographic bottlenecks (N = 2 in HF&lt;sub&gt;4&lt;/sub&gt;). Co-occurrence network analysis revealed that the high-fibre network exhibited greater topological robustness and reduced vulnerability under in silico node-deletion simulations, anchored by modular hubs within Lachnospiraceae and Bacteroidales_S24-7. Predictive functional profiling indicated putative enrichment in nutrient transport, chemotaxis and biofilm formation, alongside lower relative representation of antibiotic resistance gene orthologs. Collectively, our findings demonstrate that dietary substrate availability buffers microbial network architecture during intermediate captive generations, whereas long-term captive rearing introduces progressive lineage-associated variation, cautioning against overinterpreting terminal trends as directional ecological drift.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43106713/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43106713&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/1462-2920.70515&gt;10.1111/1462-2920.70515&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43106713</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Baohui Yao</dc:creator>
+      <dc:creator>Yan Zhang</dc:creator>
+      <dc:creator>Yihong Wang</dc:creator>
+      <dc:creator>Ruijun Wanyan</dc:creator>
+      <dc:creator>Xinyang Chen</dc:creator>
+      <dc:creator>Jian Xu</dc:creator>
+      <dc:creator>HuanHuan Lian</dc:creator>
+      <dc:creator>Huan Li</dc:creator>
+      <dc:creator>Jiapeng Qu</dc:creator>
+      <dc:date>2026-11-29</dc:date>
+      <dc:source>Environmental microbiology</dc:source>
+      <dc:title>Transgenerational Dynamics and Stability of Gut Microbiota in Root Voles (Microtus oeconomus) Across Five Generations of Dietary Fibre Intervention</dc:title>
+      <dc:identifier>pmid:43106713</dc:identifier>
+      <dc:identifier>doi:10.1111/1462-2920.70515</dc:identifier>
+    </item>
+    <item>
+      <title>Persistence to Resistance Development in Klebsiella pneumoniae Is Facilitated by Population Heterogeneity Leading to Selection of Pre-Existing Mutations in cydA1, DUF4097, hemB, and Novel Mutations in rpoD and sbmA That Converge to Downregulate Intracellular Amikacin</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43104501/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=None&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;fc=None&amp;ff=20261206125610&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Mol Microbiol&lt;/b&gt;. 2026 Nov 27. doi: 10.1111/mmi.70134. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bacterial persisters are isogenic subpopulations capable of withstanding lethal antimicrobial concentrations by entering a non-dividing, slow-growing phase. Persistence predisposes to the development of resistance through stress-induced cell survival and promoting mutagenesis. The relative contributions of persistence versus direct selection in the development of resistant mutants under antibiotic stress are debatable. This study investigated the molecular mechanism leading to the development of resistance in the persister-forming amikacin-sensitive urinary tract isolate of Klebsiella pneumoniae. Genome sequencing, fluctuation test, and Amplification Refractory Mutation System qPCR revealed that transmutation was by selection of pre-existing mutants of cydA1, DUF4097-domain containing protein, hemB, and development of novel mutations in rpoD and sbmA. Mutation in the Q-loop of CydA1 changed loop flexibility, resulting in altered redox balance. Bacterial Adenylate Cyclase Two-Hybrid experiments revealed mutation in the DUF4097-domain containing protein abolished the Psp envelope stress response, and a mutation in the RpoD subunit of RNA polymerase (region 4.2) downregulated phoE and ompK35. The stable population evolved with the acquisition of a mutation in sbmA leading to reduced intracellular amikacin concentration, with the resultant fittest population exhibiting a 16-fold increase in MIC. The results of this study unravel the novel function of the DUF4097 domain-containing hypothetical protein, rpoD mutation, and the role of SbmA in the resistance evolution process.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43104501/?utm_source=Other&amp;utm_medium=rss&amp;utm_content=1lS0N-smva-KZUzZBn51dwNZv-IXslR8U0mPlurw9H_lNu_9-C&amp;ff=20261206125610&amp;v=2.20.2"&gt;43104501&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/mmi.70134&gt;10.1111/mmi.70134&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43104501</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jiban Mishra</dc:creator>
+      <dc:creator>Rahul Madhav M</dc:creator>
+      <dc:creator>Sagnik Rout</dc:creator>
+      <dc:creator>Tirumala K Chowdary</dc:creator>
+      <dc:creator>Harapriya Mohapatra</dc:creator>
+      <dc:date>2026-11-28</dc:date>
+      <dc:source>Molecular microbiology</dc:source>
+      <dc:title>Persistence to Resistance Development in Klebsiella pneumoniae Is Facilitated by Population Heterogeneity Leading to Selection of Pre-Existing Mutations in cydA1, DUF4097, hemB, and Novel Mutations in rpoD and sbmA That Converge to Downregulate Intracellular Amikacin</dc:title>
+      <dc:identifier>pmid:43104501</dc:identifier>
+      <dc:identifier>doi:10.1111/mmi.70134</dc:identifier>
+    </item>
+  </channel>
+</rss>

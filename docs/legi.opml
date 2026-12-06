@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+<head><title>PubMed abstracts completos</title></head>
+<body>
+<outline text="Bacteriology" title="Bacteriology">
+<outline type="rss" text="Microbiota A" title="Microbiota A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/microbiota-a.xml"/>
+<outline type="rss" text="High Impact Microbiology" title="High Impact Microbiology" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/high-impact-microbiology.xml"/>
+<outline type="rss" text="Single cell analysis" title="Single cell analysis" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/single-cell-analysis.xml"/>
+<outline type="rss" text="Transcriptome_bacteria" title="Transcriptome_bacteria" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/transcriptome-bacteria.xml"/>
+<outline type="rss" text="Bacteria R" title="Bacteria R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/bacteria-r.xml"/>
+<outline type="rss" text="Software AND Bacteria" title="Software AND Bacteria" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/software-and-bacteria.xml"/>
+</outline>
+<outline text="Bioinformatics" title="Bioinformatics">
+<outline type="rss" text="Bioinformatics J" title="Bioinformatics J" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/bioinformatics-j.xml"/>
+<outline type="rss" text="NAR J" title="NAR J" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/nar-j.xml"/>
+<outline type="rss" text="PLOS comput biol" title="PLOS comput biol" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/plos-comput-biol.xml"/>
+<outline type="rss" text="HTS_Review" title="HTS_Review" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/hts-review.xml"/>
+<outline type="rss" text="Single-cell analysis A" title="Single-cell analysis A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/single-cell-analysis-a.xml"/>
+<outline type="rss" text="BMC genomics" title="BMC genomics" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/bmc-genomics.xml"/>
+<outline type="rss" text="BMC bioinformatics" title="BMC bioinformatics" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/bmc-bioinformatics.xml"/>
+<outline type="rss" text="Precision Medicine R" title="Precision Medicine R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/precision-medicine-r.xml"/>
+</outline>
+<outline text="Science" title="Science">
+<outline type="rss" text="Science A" title="Science A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/science-a.xml"/>
+<outline type="rss" text="Cosmetics R" title="Cosmetics R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/cosmetics-r.xml"/>
+<outline type="rss" text="Aging R" title="Aging R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/aging-r.xml"/>
+<outline type="rss" text="Computational biology R" title="Computational biology R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/computational-biology-r.xml"/>
+<outline type="rss" text="Front psychol" title="Front psychol" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/front-psychol.xml"/>
+<outline type="rss" text="Spain[Affiliation]" title="Spain[Affiliation]" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/spain-affiliation.xml"/>
+<outline type="rss" text="Life Sciences · Genomics · Bioinformatics" title="Life Sciences · Genomics · Bioinformatics" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/life-sciences-genomics-bioinformatics.xml"/>
+<outline type="rss" text="Artificial intelligence R" title="Artificial intelligence R" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/artificial-intelligence-r.xml"/>
+<outline type="rss" text="Nature A" title="Nature A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/nature-a.xml"/>
+<outline type="rss" text="Valencia Spain A" title="Valencia Spain A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/valencia-spain-a.xml"/>
+<outline type="rss" text="Precision Medicine[Mesh]" title="Precision Medicine[Mesh]" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/precision-medicine-mesh.xml"/>
+<outline type="rss" text="AI [Mesh]" title="AI [Mesh]" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/ai-mesh.xml"/>
+<outline type="rss" text="Nat Rev 2" title="Nat Rev 2" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/nat-rev-2.xml"/>
+<outline type="rss" text="High impact A" title="High impact A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/high-impact-a.xml"/>
+<outline type="rss" text="Lab chip A" title="Lab chip A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/lab-chip-a.xml"/>
+<outline type="rss" text="Regenerative medicine A" title="Regenerative medicine A" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/regenerative-medicine-a.xml"/>
+<outline type="rss" text="Nat Rev 1 MR" title="Nat Rev 1 MR" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/nat-rev-1-mr.xml"/>
+</outline>
+<outline text="AI papers" title="AI papers">
+<outline type="rss" text="ChatGPT" title="ChatGPT" xmlUrl="https://bernardobelloorti.github.io/pubmed-fulltext/feeds/chatgpt.xml"/>
+</outline>
+</body>
+</opml>

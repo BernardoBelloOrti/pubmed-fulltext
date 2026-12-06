@@ -1,0 +1,307 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Precision Medicine[Mesh]</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;utm_medium=rss&amp;ff=20261206125709&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;utm_campaign=pubmed-2&amp;fc=20260831163446</link>
+    <description>Precision Medicine[Mesh]: Latest results from PubMed</description>
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;utm_medium=rss&amp;ff=20261206125709&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;utm_campaign=pubmed-2&amp;fc=20260831163446" rel="self" />
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>PubMed RSS feeds (2.20.2)</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 17:57:09 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+    <ttl>120</ttl>
+    <item>
+      <title>Non-Biological Liver Support Systems for Hepatic Encephalopathy: A Framework for Phenotype-Matched Precision Management</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43129575/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Med Sci. 2026 Oct 9;23(12):3585-3605. doi: 10.7150/ijms.138103. eCollection 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Hepatic encephalopathy (HE) is a severe neurological syndrome arising from the interaction between hyperammonemia and systemic inflammation. In ALF and ACLF, severe HE occurs within a broader context of systemic derangements, including inflammation and hepatic synthetic dysfunction. Despite advances in non-biological liver support systems (NBLSS), improved biochemical clearance has not consistently translated into a survival benefit. This review organizes their therapeutic effects into three principal and overlapping functional domains: metabolic detoxification, inflammatory-mediator clearance, and plasma removal/replacement. Individual modalities may contribute to more than one domain, although their dominant therapeutic functions differ. We observe a clinical transition from monotherapy toward hybrid protocols. Specifically, sequential adsorption and reduced-volume plasma exchange exemplify how complementary clearance and replacement functions can be combined while conserving donor plasma resources. Given the heterogeneity of clinical outcomes, a precision-management approach may better align extracorporeal support with individual physiological requirements. We propose using clinical and biomarker-based indicators to identify metabolic-dominant, inflammation-dominant, and synthetic-failure-dominant physiological phenotypes. These phenotypes are conceptualized as overlapping and dynamically evolving physiological patterns rather than mutually exclusive biological subtypes. Cross-cutting homeostatic requirements should be assessed in parallel when selecting and adapting extracorporeal support. Dynamic phenotype-matched multimodal support may better translate biochemical and neurological improvement into clinically meaningful stabilization while providing a bridge to native liver recovery or transplantation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43129575/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43129575&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13825374/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13825374&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7150/ijms.138103&gt;10.7150/ijms.138103&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43129575</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Minghang Xie</dc:creator>
+      <dc:creator>Ye Zhen</dc:creator>
+      <dc:creator>Zhongyuan Yang</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>International journal of medical sciences</dc:source>
+      <dc:title>Non-Biological Liver Support Systems for Hepatic Encephalopathy: A Framework for Phenotype-Matched Precision Management</dc:title>
+      <dc:identifier>pmid:43129575</dc:identifier>
+      <dc:identifier>pmc:PMC13825374</dc:identifier>
+      <dc:identifier>doi:10.7150/ijms.138103</dc:identifier>
+    </item>
+    <item>
+      <title>Pharmacogenomics of Glucocorticoid Adverse Effects: A Review of Mechanisms, Clinical Evidence, and Personalized Therapy</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43129297/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Drug Des Devel Ther. 2026 Nov 28;20:634483. doi: 10.2147/DDDT.S634483. eCollection 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Glucocorticoids are steroid hormones produced by the adrenal glands and are widely used as exogenous drugs to treat autoimmune diseases. Their adverse effects depend on dose, dosage form, treatment duration, and genetic factors. This review summarizes evidence on genetic variations associated with glucocorticoid-related adverse effects and presents a pharmacogenomic framework for personalized therapy. A literature search was conducted using the PECO framework in PubMed and Google Scholar. Eligible clinical studies evaluating associations between genetic variations and glucocorticoid-related adverse effects were included, with emphasis on neuropsychiatric, metabolic, and musculoskeletal disorders. Data on genetic variants, clinical characteristics, study designs, and statistical findings were extracted and narratively synthesized. Several polymorphisms have been associated with neuropsychiatric disorders (&lt;i&gt;NR3C1, FKBP5, RPEL1, miR-1307&lt;/i&gt;), metabolic disorders (&lt;i&gt;NR3C1, HSD11B1&lt;/i&gt;), and musculoskeletal disorders (&lt;i&gt;NR3C1, RANKL, OPG, MTHFR, ABCB1&lt;/i&gt;). Variations in &lt;i&gt;NR3C1&lt;/i&gt; are among the most frequently reported genetic factors influencing glucocorticoid response. High-dose exposure equivalent to 15-40 mg/day of prednisolone for 7-21 days has been associated with metabolic and neuropsychiatric disorders, whereas doses ≥5 mg/day for more than 3 months are associated with increased osteoporosis risk. Clinical assessment using the Naranjo scale and the LCAT algorithm, along with genetic assessment may support personalized therapy. Given the limited clinical evidence, current studies are insufficient to support genetic variants as validated biomarkers for personalized glucocorticoid therapy. Therefore, this review proposes a framework that integrates clinical and genetic assessment, glucocorticoid adjustment, and pharmacological interventions for future personalized therapy.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43129297/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43129297&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13825988/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13825988&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.2147/DDDT.S634483&gt;10.2147/DDDT.S634483&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43129297</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Bernap Dwi Putra Sitinjak</dc:creator>
+      <dc:creator>Vesara Ardhe Gatera</dc:creator>
+      <dc:creator>Laniyati Hamijoyo</dc:creator>
+      <dc:creator>Melisa Intan Barliana</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>Drug design, development and therapy</dc:source>
+      <dc:title>Pharmacogenomics of Glucocorticoid Adverse Effects: A Review of Mechanisms, Clinical Evidence, and Personalized Therapy</dc:title>
+      <dc:identifier>pmid:43129297</dc:identifier>
+      <dc:identifier>pmc:PMC13825988</dc:identifier>
+      <dc:identifier>doi:10.2147/DDDT.S634483</dc:identifier>
+    </item>
+    <item>
+      <title>Co-Design of a Digital Toolbox for Primary Care Dietitians in the Treatment of Adults Living With Obesity: A Design Thinking Approach</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43127849/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;J Hum Nutr Diet. 2026 Dec;39(6):e70377. doi: 10.1111/jhn.70377.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;AIMS: Obesity requires long-term, personalised care that addresses dietary, behavioural and contextual factors. Dietitians in primary care help adults living with obesity adopt sustainable lifestyle changes, but often lack resources tailored to individual needs. This study aimed to co-design, develop and iteratively test a digital platform to support personalised dietetic treatment for adults living with obesity.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;METHODS: A design thinking-led co-design approach was applied, following the phases Empathise, Define, Ideate, Prototype and Test. Separate co-design processes were conducted with primary care dietitians (n = 54) and patients (n = 44). Data were collected through interviews, focus groups, co-design workshops, persona development, prioritisation sessions and iterative testing of tools and system prototypes.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: Dietitians and patients emphasised the importance of personalised, visually clear, culturally familiar and easy-to-understand materials. Beyond dietary advice, tools should support behaviour change and be adaptable to patient contexts such as limited health literacy, cultural dietary preferences and financial constraints. Easy navigation and integration with existing electronic dietetic record systems were identified as essential. The co-design process resulted in a digital toolbox, containing 243 tools (worksheets, visuals, checklists and decision aids) indexed with persona-informed tags (e.g., literacy level, motivation, cultural food patterns, topic and tool type).&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;CONCLUSION: Dietitians highlighted the need for personalised, visually supported, culturally relevant and easy-to-understand materials with clear navigation and filtering. The resulting toolbox may support comprehensive obesity care, addressing behavioural, cultural and lifestyle factors beyond nutritional advice. Future research should evaluate its implementation and effectiveness in primary care practice.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43127849/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43127849&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13830902/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13830902&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1111/jhn.70377&gt;10.1111/jhn.70377&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43127849</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Annemieke van de Riet</dc:creator>
+      <dc:creator>Isa E J de Roo</dc:creator>
+      <dc:creator>Kirsten A Berk</dc:creator>
+      <dc:creator>Marian A E de van der Schueren</dc:creator>
+      <dc:creator>Jacqueline A E Langius</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <dc:source>Journal of human nutrition and dietetics : the official journal of the British Dietetic Association</dc:source>
+      <dc:title>Co-Design of a Digital Toolbox for Primary Care Dietitians in the Treatment of Adults Living With Obesity: A Design Thinking Approach</dc:title>
+      <dc:identifier>pmid:43127849</dc:identifier>
+      <dc:identifier>pmc:PMC13830902</dc:identifier>
+      <dc:identifier>doi:10.1111/jhn.70377</dc:identifier>
+    </item>
+    <item>
+      <title>Exosomes-X axis: endothelial-derived extracellular vesicles for precision diagnosis and therapy in cardiometabolic multimorbidity</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43127478/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;J Transl Med. 2026 Sep 11;24(1):1524. doi: 10.1186/s12967-026-08946-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cardiometabolic multimorbidity (CMM) is an increasingly significant global public health concern. It refers to the coexistence of two or more cardiometabolic conditions such as hypertension, stroke, ischemic heart disease, atherosclerosis, and type 2 diabetes mellitus (T2DM). Endothelial dysfunction is implicated as both an early marker and a central driver of these interrelated disorders. Accumulating evidence has demonstrated that extracellular vesicles, particularly endothelial cells-derived exosomes (ECs-exo), modulated systemic metabolic homeostasis, inflammation, and tissue repair. This review synthesizes mechanistic insights into the exosomes-X Axis, focusing on ECs-exo including miRNAs, lncRNAs, circRNAs, proteins, and lipids, and how these cargos regulate the physiological and pathological of CMM. We summarize ECs-exo signatures with potential diagnostic, prognostic, and disease stratification utility, and evaluate therapeutic opportunities based on exosome engineering and targeted delivery, including multimodal formulations and advanced platform. By integrating mechanistic findings with emerging bioengineering strategies, ECs-exo emerge as a promising theragnostic platform to improve diagnosis, prognosis, and individualized treatment for CMM.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43127478/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43127478&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13825479/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13825479&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s12967-026-08946-w&gt;10.1186/s12967-026-08946-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43127478</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Fei Tang</dc:creator>
+      <dc:creator>Shi-Chao Zhu</dc:creator>
+      <dc:creator>Hui-Min Zhou</dc:creator>
+      <dc:creator>Min Liu</dc:creator>
+      <dc:creator>Wen-Xiao Yuan</dc:creator>
+      <dc:creator>Xue-Wen Qiu</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Journal of translational medicine</dc:source>
+      <dc:title>Exosomes-X axis: endothelial-derived extracellular vesicles for precision diagnosis and therapy in cardiometabolic multimorbidity</dc:title>
+      <dc:identifier>pmid:43127478</dc:identifier>
+      <dc:identifier>pmc:PMC13825479</dc:identifier>
+      <dc:identifier>doi:10.1186/s12967-026-08946-w</dc:identifier>
+    </item>
+    <item>
+      <title>Metabolism-guided precision oncology in hepatocellular carcinoma: vascular, stromal and immune crosstalk</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43127285/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Mol Med. 2026 Sep 12;32(1):248. doi: 10.1186/s10020-026-01636-9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Hepatocellular carcinoma (HCC) is characterized by extensive metabolic reprogramming, aberrant angiogenesis, immune evasion, and frequent resistance to systemic therapy. This review aims to synthesize current evidence on tumor-stroma-vascular metabolic crosstalk in HCC and to evaluate how this biology may inform metabolism-guided precision oncology. We highlight lactate and lysine lactylation (Kla) as a central metabolic-epigenetic axis linking glycolytic flux to pro-angiogenic transcription, endothelial activation, macrophage polarization, stromal remodeling, metastasis, and therapeutic resistance. We further discuss how major molecular contexts, including CTNNB1-mutant/GLUL-high, TP53-mutant high-glycolytic, and MYC/AKT-driven proliferative tumors, may exhibit distinct metabolic-angiogenic dependencies. Candidate biomarkers, including MCT4 and context-dependent MCT1 expression, OXCT1, lactylation marks, CAF and TAM subsets, circulating metabolites, metabolic imaging, and spatial biopsy readouts, are evaluated according to their biological rationale, assay feasibility, evidence level, and translational limitations. We also critically appraise investigational therapeutic strategies targeting lactate transport, glycolysis, HIF signaling, stromal metabolism, and vascular-immune-metabolic interactions. Overall, metabolism-guided precision oncology in HCC remains an emerging framework rather than an established clinical algorithm. Future biomarker-enriched trials integrating molecular profiling, spatial diagnostics, circulating metabolic monitoring, and predefined pharmacodynamic endpoints will be required to translate metabolic-vascular biology into clinically actionable patient stratification.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43127285/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43127285&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13825486/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13825486&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s10020-026-01636-9&gt;10.1186/s10020-026-01636-9&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43127285</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yuxuan Li</dc:creator>
+      <dc:creator>Lili Kong</dc:creator>
+      <dc:creator>Jianan Zhao</dc:creator>
+      <dc:creator>Hong Li</dc:creator>
+      <dc:creator>Xiaofeng Jin</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Molecular medicine (Cambridge, Mass.)</dc:source>
+      <dc:title>Metabolism-guided precision oncology in hepatocellular carcinoma: vascular, stromal and immune crosstalk</dc:title>
+      <dc:identifier>pmid:43127285</dc:identifier>
+      <dc:identifier>pmc:PMC13825486</dc:identifier>
+      <dc:identifier>doi:10.1186/s10020-026-01636-9</dc:identifier>
+    </item>
+    <item>
+      <title>Modelling oesophageal adenocarcinoma for precision oncology and immunotherapy</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43127069/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Cancer Immunol Immunother. 2026 Sep 11;76(1):12. doi: 10.1007/s00262-026-04447-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Oesophageal adenocarcinoma (OAC) remains a lethal disease with poor long-term survival and limited predictive biomarkers for therapy selection. Profound inter- and intra-tumour heterogeneity-often driven by chromosomal instability and large-scale genomic alteration-contributes to variable responses to chemotherapy, radiotherapy, targeted agents, and immune checkpoint inhibitors. Precision oncology aims to match treatment to the biology of an individual tumour, but in OAC this goal is constrained by the historical shortage of preclinical systems that reliably recapitulate patient-specific genotype, phenotype, and tumour microenvironment. Here, we critically review the spectrum of experimental and computational models available for OAC precision oncology, spanning conventional cell lines, co-culture systems, patient-derived organoids, and patient-derived xenografts including orthotopic and humanised variants, and ex vivo organotypic tissue slice platforms. We focus on how each model class performs against translationally relevant criteria-fidelity to the parent tumour, representation of stromal and immune compartments, scalability, time-to-result, and suitability for clinically aligned endpoints such as treatment response prediction and resistance evolution. We synthesise emerging evidence that immune-augmented organoid systems and organotypic cultures can support functional immunology readouts and short-horizon therapeutic testing, while PDX-based approaches provide organism-level pharmacology and evolutionary context at the expense of throughput and turnaround time. Finally, we discuss the accelerating role of in silico inference pipelines and computational histopathology in integrating multi-omic and imaging data to enable scalable prediction, while emphasising the need for rigorous benchmarking against patient outcomes and experimental models.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43127069/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43127069&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13830638/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13830638&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1007/s00262-026-04447-3&gt;10.1007/s00262-026-04447-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43127069</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Raheel Anwar</dc:creator>
+      <dc:creator>Ella Rose</dc:creator>
+      <dc:creator>Felix Swirsky</dc:creator>
+      <dc:creator>Victoria Kunene</dc:creator>
+      <dc:creator>Gianmarco Contino</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Cancer immunology, immunotherapy : CII</dc:source>
+      <dc:title>Modelling oesophageal adenocarcinoma for precision oncology and immunotherapy</dc:title>
+      <dc:identifier>pmid:43127069</dc:identifier>
+      <dc:identifier>pmc:PMC13830638</dc:identifier>
+      <dc:identifier>doi:10.1007/s00262-026-04447-3</dc:identifier>
+    </item>
+    <item>
+      <title>Precision imaging drug trials to assess target engagement of CNS therapeutics</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43124247/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Sci Transl Med. 2026 Dec 2;18(878):eaee9231. doi: 10.1126/scitranslmed.aee9231. Epub 2026 Dec 2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Reliable biomarkers of human brain circuit target engagement are critical for advancing drug development. Conventional fMRI has limited sensitivity and high interindividual variability. Here, we describe precision imaging drug trials (PIDTs), a pharmaco-fMRI paradigm that combines (i) precision functional mapping of brain networks at the individual level to control for individual differences, with (ii) repeated fMRI scans pre- and posttreatment to control for day-to-day differences. In controlling for these key sources of variability, PIDTs make it possible to detect changes in brain activity and connectivity in small cohorts. We compare PIDTs with established translational imaging modalities and review emerging examples.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43124247/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43124247&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/scitranslmed.aee9231&gt;10.1126/scitranslmed.aee9231&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43124247</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Joshua S Siegel</dc:creator>
+      <dc:creator>Benjamin P Kay</dc:creator>
+      <dc:creator>Russell T Shinohara</dc:creator>
+      <dc:creator>Subha Subramanian</dc:creator>
+      <dc:creator>Seth C Hopkins</dc:creator>
+      <dc:creator>Leanne Williams</dc:creator>
+      <dc:creator>Eric J Lenze</dc:creator>
+      <dc:creator>Dardo Tomasi</dc:creator>
+      <dc:creator>Nora D Volkow</dc:creator>
+      <dc:creator>William Z Potter</dc:creator>
+      <dc:creator>Charles F Zorumski</dc:creator>
+      <dc:creator>David M Holtzman</dc:creator>
+      <dc:creator>Steven M Paul</dc:creator>
+      <dc:creator>Nico U F Dosenbach</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Science translational medicine</dc:source>
+      <dc:title>Precision imaging drug trials to assess target engagement of CNS therapeutics</dc:title>
+      <dc:identifier>pmid:43124247</dc:identifier>
+      <dc:identifier>doi:10.1126/scitranslmed.aee9231</dc:identifier>
+    </item>
+    <item>
+      <title>Utilizing Biomarkers for Precision Medicine</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43123385/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Curr Allergy Asthma Rep. 2026 Dec 2;26(1):67. doi: 10.1007/s11882-026-01311-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;PURPOSE OF REVIEW: To review the expanding roles of biomarkers in inborn errors of immunity (IEI), including their use in diagnosis, disease monitoring, patient stratification, and therapeutic decision making, and to highlight challenges faced by clinical laboratories in biomarker validation and interpretation.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RECENT FINDINGS: Biomarkers range from direct and specific reporters of disease mechanism to indirect markers of immune dysfunction. Emerging approaches combine biomarkers into ratios or scores and incorporate transcriptomic signatures to improve disease classification and monitoring. However, analytical platform differences, limited disease specific reference data, and the rarity of IEIs complicate clinical validation and interlaboratory comparison. Biomarkers are integral to precision diagnostics and management of IEI. Integration with genetic and clinical data, development of robust functional assays, and greater interlaboratory harmonization are essential to improve diagnostic accuracy, prognostication, therapeutic selection, and longitudinal monitoring.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43123385/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43123385&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1007/s11882-026-01311-3&gt;10.1007/s11882-026-01311-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43123385</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Samuel Chiang</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Current allergy and asthma reports</dc:source>
+      <dc:title>Utilizing Biomarkers for Precision Medicine</dc:title>
+      <dc:identifier>pmid:43123385</dc:identifier>
+      <dc:identifier>doi:10.1007/s11882-026-01311-3</dc:identifier>
+    </item>
+    <item>
+      <title>Extracellular Vesicle Heterogeneity in Colorectal Cancer: From Biological Diversity to Therapeutic Translation and Precision Intervention</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122249/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Biol Sci. 2027 Jan 1;23(1):288-320. doi: 10.7150/ijbs.140085. eCollection 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Colorectal cancer (CRC) remains a major global health burden, with persistent challenges in disease monitoring, therapeutic resistance, and durable treatment efficacy. Extracellular vesicles (EVs) are key mediators of intercellular communication and have emerged as promising biomarkers, therapeutic delivery platforms, and intervention targets in CRC. However, EVs are highly heterogeneous in biogenesis, cargo composition, cellular origin, biological source, surface properties, and functional state, leading to context-dependent effects on tumor progression, microenvironment remodeling, immune regulation, metastasis, and therapy response. In this review, we integrate EV heterogeneity with CRC biology, biomarker-guided stratification, and therapeutic translation. We first discuss how distinct EV populations shape CRC-associated signaling, tumor-stromal crosstalk, immune remodeling, metastatic dissemination, and treatment resistance. We then summarize emerging analytical strategies, including single-vesicle profiling, multi-omics integration, and AI-assisted biomarker discovery, that may help resolve EV heterogeneity and identify clinically informative EV subpopulations. Finally, we focus on EV-based therapeutic engineering, including therapeutic cargo delivery, vaccine platforms, immune microenvironment reprogramming, targeting of EV biogenesis, secretion and uptake, biomimetic platform development, standardization, and scalable manufacturing. By linking EV-mediated molecular signaling, cellular phenotype remodeling, biomarker discovery, drug response, and therapeutic engineering, this review proposes a mechanism-informed translational framework for exploiting EV heterogeneity in CRC. Rather than viewing EV heterogeneity solely as a barrier to clinical translation, we highlight its potential as a resource for identifying EV-mediated therapeutic vulnerabilities, improving patient stratification, and guiding the development of EV-based precision intervention strategies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122249/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43122249&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13822328/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13822328&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7150/ijbs.140085&gt;10.7150/ijbs.140085&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122249</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yining Sun</dc:creator>
+      <dc:creator>Xian Zhang</dc:creator>
+      <dc:creator>Feifan Chen</dc:creator>
+      <dc:creator>Binyang Luo</dc:creator>
+      <dc:creator>JinLin Yang</dc:creator>
+      <dc:creator>Zhu Wang</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of biological sciences</dc:source>
+      <dc:title>Extracellular Vesicle Heterogeneity in Colorectal Cancer: From Biological Diversity to Therapeutic Translation and Precision Intervention</dc:title>
+      <dc:identifier>pmid:43122249</dc:identifier>
+      <dc:identifier>pmc:PMC13822328</dc:identifier>
+      <dc:identifier>doi:10.7150/ijbs.140085</dc:identifier>
+    </item>
+    <item>
+      <title>Patient-Derived Advanced Tumor Models for Functional Drug Screening: From Construction to Precision Oncology</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43122036/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Biol Sci. 2027 Jan 1;23(1):548-571. doi: 10.7150/ijbs.139213. eCollection 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Precision oncology has been largely driven by genomic profiling; however, its clinical utility remains limited by the difficulty of reliably translating molecular alterations into therapeutic responses. This gap reflects the dynamic complexity of tumor biology, including intratumoral heterogeneity, microenvironmental interactions, and adaptive resistance. Functional precision oncology (FPO) has therefore emerged as a complementary paradigm that directly measures drug response using patient-specific tumor models. Patient-derived tumor models, particularly patient-derived organoids (PDOs) and patient-derived xenografts (PDXs), provide biologically relevant platforms that preserve key histopathological, genomic, and functional features of the original tumors. These models enable empirical evaluation of therapeutic efficacy and facilitate biomarker discovery and resistance analysis. In this review, we summarize the construction strategies, biological characteristics, and recent technological advances of patient-derived tumor models, with a focus on PDOs and PDXs. We further discuss next-generation systems, including immune- and stroma-inclusive co-cultures, humanized xenografts, and microfluidic tumor-on-a-chip platforms, and examine their integration into medium- and high-throughput drug screening pipelines. We also critically evaluate current limitations, including lack of standardization, time and cost constraints, and insufficient clinical validation. Finally, we highlight future directions involving multi-omics and artificial intelligence, including virtual organoid and digital twin frameworks. Overall, patient-derived tumor models bridge molecular profiling and therapeutic response, advancing phenotype-validated precision oncology.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43122036/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43122036&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13822637/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13822637&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7150/ijbs.139213&gt;10.7150/ijbs.139213&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43122036</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Chao Jiang</dc:creator>
+      <dc:creator>Zhouting Tuo</dc:creator>
+      <dc:creator>Junjiang Ye</dc:creator>
+      <dc:creator>Zhaojie Lyu</dc:creator>
+      <dc:creator>Ruicheng Wu</dc:creator>
+      <dc:creator>Jie Wang</dc:creator>
+      <dc:creator>Leibo Wang</dc:creator>
+      <dc:creator>Dilinaer Wusiman</dc:creator>
+      <dc:creator>William C Cho</dc:creator>
+      <dc:creator>Koo Han Yoo</dc:creator>
+      <dc:creator>Qi Zhang</dc:creator>
+      <dc:creator>Dechao Feng</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of biological sciences</dc:source>
+      <dc:title>Patient-Derived Advanced Tumor Models for Functional Drug Screening: From Construction to Precision Oncology</dc:title>
+      <dc:identifier>pmid:43122036</dc:identifier>
+      <dc:identifier>pmc:PMC13822637</dc:identifier>
+      <dc:identifier>doi:10.7150/ijbs.139213</dc:identifier>
+    </item>
+    <item>
+      <title>Advances in T Cell - B Cell Interaction Networks in Idiopathic Membranous Nephropathy: From Immunological Mechanisms to Precision Therapeutics</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121989/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Biol Sci. 2027 Jan 1;23(1):462-488. doi: 10.7150/ijbs.131542. eCollection 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Idiopathic membranous nephropathy (IMN) is an organ-specific autoimmune podocytopathy mediated by autoantibodies. Current understanding integrates the traditional 'antibody-centric' theory into a broader working model, highlighting 'T-B cell network imbalance' as a potential upstream regulatory and amplifying framework. This review systematically discusses the proposed "dual-axis dysregulation" model involving enhanced Tfh-B-cell help and impaired Tfr/Breg-mediated restraint in IMN. It emphasizes that follicular helper T cells (especially the Tfh2/Tfh17 subsets) may support B-cell differentiation and plasma-cell generation via IL-21/ICOS/CD40L signaling. These immune alterations may support the persistent production of anti-PLA2R/THSD7A antibodies, which subsequently contribute to podocyte damage and proteinuria. Existing therapies, such as rituximab, do not directly eliminate long-lived plasma cells or fully restore immune tolerance, leaving a subset of high-risk or refractory patients vulnerable to incomplete response or relapse. Emerging precision-oriented strategies conceptually focus on three major directions: targeting co-stimulatory signaling molecules (e.g., anti-ICOS/L antibodies, CD40L inhibitors), modulating the cytokine network (e.g., BAFF/APRIL dual inhibitors like Telitacicept, IL-6/STAT3 antagonists), and targeting terminal effector cells (e.g., BCMA CAR-T, anti-CD38 monoclonal antibodies). Importantly, these approaches differ substantially in disease specificity and evidence maturity, ranging from direct but preliminary MN clinical evidence to cross-disease, preclinical, or conceptual support, and should not be interpreted as therapeutically equivalent. This article integrates the available basic and clinical evidence, providing a theoretical basis and translational perspective for the shift from generalized immune suppression to network-based precision regulation in IMN treatment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121989/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43121989&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13822626/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13822626&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7150/ijbs.131542&gt;10.7150/ijbs.131542&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121989</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lin Wang</dc:creator>
+      <dc:creator>Qin Tian</dc:creator>
+      <dc:creator>Ao Xu</dc:creator>
+      <dc:creator>Lianli Shen</dc:creator>
+      <dc:creator>Yue Xing</dc:creator>
+      <dc:creator>Tianxingjian Ke</dc:creator>
+      <dc:creator>Yuling Liang</dc:creator>
+      <dc:creator>Jinjie Gao</dc:creator>
+      <dc:creator>Hongtao Yang</dc:creator>
+      <dc:creator>Jinxiang Wang</dc:creator>
+      <dc:creator>Yifei Zhong</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of biological sciences</dc:source>
+      <dc:title>Advances in T Cell - B Cell Interaction Networks in Idiopathic Membranous Nephropathy: From Immunological Mechanisms to Precision Therapeutics</dc:title>
+      <dc:identifier>pmid:43121989</dc:identifier>
+      <dc:identifier>pmc:PMC13822626</dc:identifier>
+      <dc:identifier>doi:10.7150/ijbs.131542</dc:identifier>
+    </item>
+    <item>
+      <title>A Disease-Node Framework for Biomaterials in Systemic Lupus Erythematosus: Targeted Delivery, Immune Reprogramming, Precision Diagnostics, and Tissue Repair</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121985/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Nanomedicine. 2026 Nov 26;21:657814. doi: 10.2147/IJN.S657814. eCollection 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Systemic lupus erythematosus (SLE) requires treatments that control disease while limiting systemic toxicity and preserving immune function. This narrative review links SLE mechanisms to biomaterial design across four applications: drug delivery, immunomodulation and tolerance induction, diagnostics and biosensing, and tissue repair and organ protection. Five disease nodes guide the discussion: impaired apoptotic cell clearance, nucleic acid sensing and type I interferon signaling, autoreactive lymphocytes, immune complex deposition and complement activation, and neutrophil extracellular trap accumulation with oxidative stress. These nodes inform three material-design requirements: targeting and biodistribution, programmable immune outcome, and stimuli-responsiveness and multifunctionality. Most evidence remains preclinical. Two human therapeutic examples illustrate the differing clinical contexts: rapamycin-containing tolerogenic nanoparticles studied for drug immunogenicity outside SLE, and lipid nanoparticle-mediated in vivo CD19 CAR T-cell generation reported in refractory SLE. We distinguish SLE-specific findings from extrapolated evidence and trial registration from demonstrated efficacy. Limited quantitative biodistribution reporting restricts comparisons between platforms. Translation requires stronger mechanistic validation, representative disease models, reproducible manufacturing, and patient stratification, alongside attention to safety, regulation, cost, and access. The framework connects material design with clinical needs while recognizing that these approaches are not yet established interventions for SLE.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121985/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43121985&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13821093/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13821093&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.2147/IJN.S657814&gt;10.2147/IJN.S657814&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121985</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xiaolu Fang</dc:creator>
+      <dc:creator>Yunxiang Liu</dc:creator>
+      <dc:creator>Kun Zhao</dc:creator>
+      <dc:creator>Baishan Liu</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of nanomedicine</dc:source>
+      <dc:title>A Disease-Node Framework for Biomaterials in Systemic Lupus Erythematosus: Targeted Delivery, Immune Reprogramming, Precision Diagnostics, and Tissue Repair</dc:title>
+      <dc:identifier>pmid:43121985</dc:identifier>
+      <dc:identifier>pmc:PMC13821093</dc:identifier>
+      <dc:identifier>doi:10.2147/IJN.S657814</dc:identifier>
+    </item>
+    <item>
+      <title>Personalized Colorectal Cancer Therapy Guided by Patient-Derived Organoids for Different Gene Mutations</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121947/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Biol Sci. 2027 Jan 1;23(1):358-375. doi: 10.7150/ijbs.142563. eCollection 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;The multistep progression of colorectal cancer involves alterations of key driver genes, such as &lt;i&gt;APC&lt;/i&gt;, &lt;i&gt;KRAS&lt;/i&gt;, &lt;i&gt;SMAD4&lt;/i&gt;, and &lt;i&gt;P53&lt;/i&gt;. Precision oncology aims to predict drug responses accurately based on the molecular profiles of tumors. In this study, we performed drug screening on patient-derived colorectal organoids (PDOs) harboring various gene mutations to gain valuable insights into the pharmacogenomics of human colorectal cancer (CRC). Notably, we observed a higher prevalence of TP53 mutations in clinical stage III samples and those located in the sigmoid region. Interestingly, these mutated PDOs recapitulated the characteristics of their respective parental tumors. Additionally, our results revealed distinct drug responses depending on the specific gene mutations. We retrospectively followed 19 patients and compared their clinical responses with PDO drug screening results, which showed 76.30% accuracy and 100% sensitivity. Finally, we treated four late-stage patients with drugs suggested by PDO screening, achieving stable responses. These findings advance our understanding of the pharmacogenomics landscape influenced by molecular abnormalities and highlight the significance of phenotype-driven screening using PDOs for the development of novel treatment strategies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121947/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43121947&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13822320/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13822320&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7150/ijbs.142563&gt;10.7150/ijbs.142563&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121947</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jinghong Chen</dc:creator>
+      <dc:creator>Jing-Bo Zhou</dc:creator>
+      <dc:creator>Fangyuan Shao</dc:creator>
+      <dc:creator>Yangyang Feng</dc:creator>
+      <dc:creator>Xiangpeng Chu</dc:creator>
+      <dc:creator>Ling Li</dc:creator>
+      <dc:creator>Kai Miao</dc:creator>
+      <dc:creator>Duo Liu</dc:creator>
+      <dc:creator>Weihao Deng</dc:creator>
+      <dc:creator>Wen-Li Zhu</dc:creator>
+      <dc:creator>Guang-Hui Luo</dc:creator>
+      <dc:creator>Kin-Iong Chan</dc:creator>
+      <dc:creator>Zheyu Cai</dc:creator>
+      <dc:creator>Jinbao Liu</dc:creator>
+      <dc:creator>Jian Cai</dc:creator>
+      <dc:creator>Chu-Xia Deng</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of biological sciences</dc:source>
+      <dc:title>Personalized Colorectal Cancer Therapy Guided by Patient-Derived Organoids for Different Gene Mutations</dc:title>
+      <dc:identifier>pmid:43121947</dc:identifier>
+      <dc:identifier>pmc:PMC13822320</dc:identifier>
+      <dc:identifier>doi:10.7150/ijbs.142563</dc:identifier>
+    </item>
+    <item>
+      <title>Nanotechnology for Blood-Brain Barrier Drug Delivery: A Review of Mechanisms, Therapeutic Platforms, and Emerging Precision Strategies</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121684/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Int J Nanomedicine. 2026 Nov 26;21:653268. doi: 10.2147/IJN.S653268. eCollection 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Neurological disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, and glioblastoma, impose a substantial global health burden, and effective treatment remains constrained by the blood-brain barrier (BBB), which restricts the delivery of most pharmacological and biological agents to the central nervous system (CNS). This review aims to provide an integrated overview of nanotechnology-based strategies for BBB drug delivery, covering the structure and principal transport mechanisms of the BBB (receptor-mediated, adsorptive-mediated, and transporter-mediated), major nanocarrier platforms (liposomes, polymeric nanoparticles, dendrimers, solid lipid nanoparticles, exosomes, hydrogels, and lipid nanoparticles), the delivery of nucleic acid therapeutics such as mRNA, siRNA, and CRISPR-based genome-editing systems, and emerging precision approaches informed by connectomics, functional neuroimaging, single-cell and spatial omics, and artificial intelligence. Key knowledge gaps include the limited comparability of brain-exposure data across studies, incomplete understanding of intracellular trafficking after endothelial uptake, and limited cell-type-specific delivery, while the main translational challenges relate to safety, immunogenicity, reproducible manufacturing, and clinical validation. Overall, combining improved BBB-transport design with molecular, cellular, and network-level information may support more precise and individualized CNS therapies, but clinical progress will depend on standardized evaluation, rigorous safety assessment, and validation in clinically relevant models.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121684/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43121684&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13821096/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13821096&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.2147/IJN.S653268&gt;10.2147/IJN.S653268&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121684</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Nooshin Ahmadirad</dc:creator>
+      <dc:creator>Farveh Sabermahani</dc:creator>
+      <dc:creator>Samira Zolfaghari</dc:creator>
+      <dc:creator>Sarina Sadat Abouei Mehrizi</dc:creator>
+      <dc:creator>Mohammad Taghi Joghataei</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>International journal of nanomedicine</dc:source>
+      <dc:title>Nanotechnology for Blood-Brain Barrier Drug Delivery: A Review of Mechanisms, Therapeutic Platforms, and Emerging Precision Strategies</dc:title>
+      <dc:identifier>pmid:43121684</dc:identifier>
+      <dc:identifier>pmc:PMC13821096</dc:identifier>
+      <dc:identifier>doi:10.2147/IJN.S653268</dc:identifier>
+    </item>
+    <item>
+      <title>Therapeutic yoga in type 2 diabetes mellitus: toward a &lt;em&gt;Prakriti&lt;/em&gt;-guided personalized approach</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43121643/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;Front Endocrinol (Lausanne). 2026 Nov 17;17:1972889. doi: 10.3389/fendo.2026.1972889. eCollection 2026.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;BACKGROUND: Yoga is increasingly being used as an adjunct in type 2 diabetes mellitus (T2DM), but clinical trials generally implement a standardized intervention for all participants. Prakriti, the Ayurvedic concept of constitution, has potential as a tool for individualizing yoga interventions. Objective: To evaluate the evidence on the association between Prakriti and T2DM and develop a hypothesis-generating framework for Prakriti-guided yoga for T2DM.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;METHODS: This is a focused narrative review; a systematic review was not performed as no protocol and PRISMA flow diagram were prepared. The following databases were searched for studies published between January 2010 and May 2026: PubMed, Scopus, AYUSH research portal, and Dhara database. The search terms included Prakriti AND T2DM and yoga AND outcome AND T2DM.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: Three small observational studies have explored the association between Prakriti and T2DM or related metabolic phenotypes; however, due to differences in study populations, designs, and tools used to assess Prakriti and inconsistent findings, no conclusive evidence on the relationship between Prakriti and T2DM can be generated. Yoga in T2DM has been linked to improvements in HbA1c, fasting glucose, lipids, and stress. Heterogeneity in response to a uniform yoga protocol is well documented, but its causes remain unexplained; no trial has prospectively tested whether Prakriti accounts for this variability.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;CONCLUSION: The proposed framework is explicitly hypothesis-generating and requires prospective validation before any clinical application; current evidence does not support routine clinical use.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;LIMITATIONS: The Prakriti-T2DM evidence base comprises only three small, heterogeneous studies, none prospectively tailoring yoga by Prakriti.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43121643/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;43121643&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13821019/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1twh4oYFmCRwDmHjJ2Y6HlP_EyFJg8uDiNkwXelgoOfSiWUM2S&amp;fc=20260831163446&amp;ff=20261206125709&amp;v=2.20.2"&gt;PMC13821019&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.3389/fendo.2026.1972889&gt;10.3389/fendo.2026.1972889&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43121643</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Garima Gupta</dc:creator>
+      <dc:creator>Shweta Parwe</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+      <dc:source>Frontiers in endocrinology</dc:source>
+      <dc:title>Therapeutic yoga in type 2 diabetes mellitus: toward a &lt;em&gt;Prakriti&lt;/em&gt;-guided personalized approach</dc:title>
+      <dc:identifier>pmid:43121643</dc:identifier>
+      <dc:identifier>pmc:PMC13821019</dc:identifier>
+      <dc:identifier>doi:10.3389/fendo.2026.1972889</dc:identifier>
+    </item>
+  </channel>
+</rss>

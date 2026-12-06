@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;ff=20261206125658</link>
+    <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;ff=20261206125658" rel="self" />
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>PubMed RSS feeds (2.20.2)</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 17:56:59 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+    <ttl>120</ttl>
+    <item>
+      <title>Myocardial Hand2 regulates cardiac trabeculation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143540/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 5;17(1):12242. doi: 10.1038/s41467-026-80314-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;During cardiac trabeculation, some compact layer cardiomyocytes delaminate to form complex multicellular ridges in the ventricular wall. However, much remains to be elucidated about the cellular and molecular mechanisms underlying this process. Here, we first show that the bHLH transcription factor gene hand2, which plays key roles in cardiac development, is expressed in both the myocardium and endocardium in zebrafish embryos. Since hand2-null zebrafish fail to form a heart tube, we generated a hand2 floxed allele to dissect its function in specific cell types. Deleting hand2 in cardiomyocytes (CMs) leads to specific defects in trabecular formation, specifically premature CM delamination and subsequently a failure to form clear multicellular ridges. Using genetic mosaics, we found that Hand2 regulates CM behavior cell-autonomously. Notably, we also observed increased CM proliferation upon deleting hand2 in the myocardium. Furthermore, we found that hand2&lt;sup&gt;-/-&lt;/sup&gt; CMs, unlike their wild-type counterparts, do not require Erbb2 signaling or cardiac contractility to become part of the trabecular layer. Altogether, these data provide additional insight into the multiple roles of Hand2 during cardiac development.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143540/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143540&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80314-0&gt;10.1038/s41467-026-80314-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143540</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yanli Xu</dc:creator>
+      <dc:creator>Adrija Adhikary</dc:creator>
+      <dc:creator>Rupal Gehlot</dc:creator>
+      <dc:creator>Tonatiuh Molina-Villa</dc:creator>
+      <dc:creator>Marga Albu</dc:creator>
+      <dc:creator>Radhan Ramadass</dc:creator>
+      <dc:creator>Hans-Martin Maischein</dc:creator>
+      <dc:creator>Kenny Mattonet</dc:creator>
+      <dc:creator>Khrievono Kikhi</dc:creator>
+      <dc:creator>Stefan Günther</dc:creator>
+      <dc:creator>Didier Y R Stainier</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Nature communications</dc:source>
+      <dc:title>Myocardial Hand2 regulates cardiac trabeculation</dc:title>
+      <dc:identifier>pmid:43143540</dc:identifier>
+      <dc:identifier>doi:10.1038/s41467-026-80314-0</dc:identifier>
+    </item>
+    <item>
+      <title>High early lactational synchrony within baboon groups predicts increased female-female competition and infant mortality</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143531/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 5;9(1):1642. doi: 10.1038/s42003-026-11421-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Female-female competition may be particularly acute when many females in the same group have dependent young simultaneously, with potential negative consequences for offspring survival. Here, we used 45 years of data on wild baboons (Papio sp.) in Amboseli, Kenya, to examine the effects of "early lactational synchrony" (ELS, the proportion of females in a group with an infant &amp;lt;90 days old) on female-female agonistic interactions and infant survival. Because early lactation is energetically demanding for mothers and high-risk for infants, we expected ELS to intensify both female-female aggression and maternal association with males, who can buffer infants from conspecific harassment. In support, when ELS was high, new mothers initiated more agonistic contests. Further, high-ranking females increased their time associating with males, which may limit the ability of low-ranking females to access to male protective services. Finally, high ELS strongly predicted infant mortality. This association may result from both aggression among adult females and infanticidal behavior by peripubertal females. Our findings provide evidence that synchronous reproduction can alter competitive regimes and compromise reproductive outcomes even in nonseasonal breeders.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143531/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143531&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11421-3&gt;10.1038/s42003-026-11421-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143531</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jack C Winans</dc:creator>
+      <dc:creator>Niki H Learn</dc:creator>
+      <dc:creator>I Long'ida Siodi</dc:creator>
+      <dc:creator>J Kinyua Warutere</dc:creator>
+      <dc:creator>Elizabeth A Archie</dc:creator>
+      <dc:creator>Jenny Tung</dc:creator>
+      <dc:creator>Susan C Alberts</dc:creator>
+      <dc:creator>A Catherine Markham</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>High early lactational synchrony within baboon groups predicts increased female-female competition and infant mortality</dc:title>
+      <dc:identifier>pmid:43143531</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-11421-3</dc:identifier>
+    </item>
+    <item>
+      <title>DNA residence time sets an upper size limit for Wadjet plasmid restriction</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143527/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 5;17(1):12241. doi: 10.1038/s41467-026-80070-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Wadjet-type SMC complexes are prokaryotic defence systems that restrict plasmid DNA. They harness DNA loop extrusion to recognize DNA by size, cleaving smaller circles only once they have been completely extruded. How larger DNA molecules escape restriction remains unclear. Using an E. coli Wadjet (ecJET), we demonstrate that restriction events become increasingly sporadic as plasmid size increases. Through the discovery of hyperactive variants that can efficiently restrict &amp;gt;150 kb plasmids, we reveal that a finite ecJET DNA residence time sets its target size range, with the stability of the ecJET neck gate emerging as a possible molecular determinant. Restriction outcomes of natural plasmids can be influenced by toxin-antitoxin systems that trigger cell death upon plasmid loss, and putative cis-acting elements overriding size-based predictions. We show that plasmids implicated in antimicrobial resistance spread are vulnerable to restriction by hyperactive Wadjets, demonstrating potential in biotechnological applications.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143527/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143527&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80070-1&gt;10.1038/s41467-026-80070-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143527</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Hon Wing Liu</dc:creator>
+      <dc:creator>Biswajit Pradhan</dc:creator>
+      <dc:creator>Florian Roisné-Hamelin</dc:creator>
+      <dc:creator>Roel Oldenkamp</dc:creator>
+      <dc:creator>Rachel Hope</dc:creator>
+      <dc:creator>Alice Deshayes</dc:creator>
+      <dc:creator>Ophélie J Gosselin</dc:creator>
+      <dc:creator>Andrea Vettiger</dc:creator>
+      <dc:creator>Eugene Kim</dc:creator>
+      <dc:creator>Stephan Gruber</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Nature communications</dc:source>
+      <dc:title>DNA residence time sets an upper size limit for Wadjet plasmid restriction</dc:title>
+      <dc:identifier>pmid:43143527</dc:identifier>
+      <dc:identifier>doi:10.1038/s41467-026-80070-1</dc:identifier>
+    </item>
+    <item>
+      <title>Anabolic limitation rearranges cell organization across structural and functional layers</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143524/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Mol Syst Biol&lt;/b&gt;. 2026 Dec 5. doi: 10.1038/s44320-026-00261-2. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Microbes must coordinate cellular architecture and metabolism according to fluctuating nutrient fluxes. While catabolic limitation has revealed well-defined growth strategies, anabolic constraints are less studied. We performed comprehensive systems-level analyses of the thermophilic acetogen Thermoanaerobacter kivui under phosphate limitation (growth rates µ = 0.001-0.06 h&lt;sup&gt;-1&lt;/sup&gt;) using glucose-limited cells as a reference. Integrating proteome allocation, ribosome content, as well as cell geometry and composition, we uncovered coordinated reorganizations across structural, translational, and metabolic layers to adjust to lower phosphate availability: an increased abundance of a phosphate uptake system and alkaline phosphatase allows for higher phosphate-scavenging capacities. Cells remodeled geometry to longer, thinner shapes at constant volume, increasing the surface area-to-volume ratios and accommodating a larger membrane proteome, especially phosphate transporters, without altering cytoplasmic protein concentrations. Concentrations of phosphate-rich nucleic acids were reduced, and ribosome protein abundance decreased to near-stoichiometric balance with rRNA, yielding the lowest ribosome densities reported for growing cells. These results reveal multilayered physiological restructuring under anabolic limitation, distinct from classical catabolic growth laws, and demonstrate how elemental scarcity reshapes cellular organization.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143524/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143524&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44320-026-00261-2&gt;10.1038/s44320-026-00261-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143524</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Franziska Maria Mueller</dc:creator>
+      <dc:creator>Albert Leopold Müller</dc:creator>
+      <dc:creator>Wenyu Gu</dc:creator>
+      <dc:creator>Farshad Abdollah-Nia</dc:creator>
+      <dc:creator>Jiawei Sun</dc:creator>
+      <dc:creator>James R Williamson</dc:creator>
+      <dc:creator>Kerwyn Casey Huang</dc:creator>
+      <dc:creator>Alfred Michael Spormann</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Molecular systems biology</dc:source>
+      <dc:title>Anabolic limitation rearranges cell organization across structural and functional layers</dc:title>
+      <dc:identifier>pmid:43143524</dc:identifier>
+      <dc:identifier>doi:10.1038/s44320-026-00261-2</dc:identifier>
+    </item>
+    <item>
+      <title>Mechanical strain activates planar cell polarity signaling to coordinate vascular cell dynamics</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143521/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 5. doi: 10.1038/s44319-026-01011-z. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Mechanical forces generated by blood flow are central to vascular morphogenesis, yet the mechanisms that coordinate endothelial responses to shear stress remain incompletely understood. Here, we identify the planar cell polarity (PCP) protein VANGL1 as a key regulator of flow-dependent endothelial remodeling. Integrating classical cell biology with advanced image analysis, mathematical modeling, biomimetic approaches, and in vivo assays, we show that laminar shear stress triggers rapid mobilization of VANGL1 from intracellular reservoirs to the plasma membrane at the onset of cell rearrangement. This flow-induced enrichment is driven by a coronin1C (CORO1C)-dependent shift in the balance between endocytosis and exocytosis, which in turn promotes the spatial redistribution of the core PCP protein Frizzled 6 (FZD6). The resulting VANGL1-FZD6 asymmetry enhances polarized junctional and cytoskeletal dynamics along the flow direction. Consistently, loss of VANGL1 disrupts coordinated endothelial responses, leading to defective cell alignment and aberrant vessel sprouting. Together, these findings reveal core PCP signaling as a mechanosensitive regulator of collective endothelial behavior and a critical determinant of vascular organization.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143521/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143521&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01011-z&gt;10.1038/s44319-026-01011-z&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143521</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lieke Golbach</dc:creator>
+      <dc:creator>Tanumoy Saha</dc:creator>
+      <dc:creator>Maria Odenthal-Schnittler</dc:creator>
+      <dc:creator>Jenny Lücking</dc:creator>
+      <dc:creator>Dorothee Bornhorst</dc:creator>
+      <dc:creator>Emir Bora Akmeriç</dc:creator>
+      <dc:creator>Oliver Popp</dc:creator>
+      <dc:creator>Ana Velic</dc:creator>
+      <dc:creator>Sameedha Thale</dc:creator>
+      <dc:creator>Philipp Kaintoch</dc:creator>
+      <dc:creator>Boris Macek</dc:creator>
+      <dc:creator>Philipp Mertins</dc:creator>
+      <dc:creator>Felix Gunawan</dc:creator>
+      <dc:creator>Holger Gerhardt</dc:creator>
+      <dc:creator>Britta Trappmann</dc:creator>
+      <dc:creator>Hans J Schnittler</dc:creator>
+      <dc:creator>Milos Galic</dc:creator>
+      <dc:creator>Maja Matis</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>EMBO reports</dc:source>
+      <dc:title>Mechanical strain activates planar cell polarity signaling to coordinate vascular cell dynamics</dc:title>
+      <dc:identifier>pmid:43143521</dc:identifier>
+      <dc:identifier>doi:10.1038/s44319-026-01011-z</dc:identifier>
+    </item>
+    <item>
+      <title>Distinct complexes of RAD51 paralogs participate in different fork protection pathways</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143520/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 5. doi: 10.1038/s44319-026-01035-5. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Error-free genome duplication is critical for genome maintenance and cellular homeostasis. Stalled forks undergo remodeling during replication stress, and unprotected forks are susceptible to degradation by nucleases. RAD51 paralogs are evolutionarily conserved essential proteins for genome maintenance with diverse roles ranging from homologous recombination (HR) to replication stress responses. However, the mechanisms underlying their participation in fork maintenance remain unclear. Here, we demonstrate that the RAD51 paralogs do not participate in the canonical SMARCAL1-BRCA2 axis of fork protection. Instead, RAD51D-XRCC2 (DX2) and RAD51C-XRCC3 (CX3) complexes protect forks remodeled by the FBH1 helicase, whereas the RAD51B-RAD51C (BC) subcomplex but not BRCA2, safeguards forks remodeled by the FANCM translocase, revealing a new FANCM-mediated pathway of fork remodeling that is protected by the BC subcomplex. Mechanistically, we show that FANCM-mediated fork reversal is RAD51-dependent and generates substrates for MRE11-, EXO1-, and DNA2-mediated degradation in the absence of RAD51B/C. Our findings establish the participation of the RAD51 paralogs in multiple fork protection pathways in a fork-remodeler-specific manner for maintaining genomic stability under replication stress.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143520/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143520&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01035-5&gt;10.1038/s44319-026-01035-5&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143520</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Debanjali Bhattacharya</dc:creator>
+      <dc:creator>Harsh Kumar Dwivedi</dc:creator>
+      <dc:creator>Satyaranjan Sahoo</dc:creator>
+      <dc:creator>Shariva Kadupatil</dc:creator>
+      <dc:creator>Ganesh Nagaraju</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>EMBO reports</dc:source>
+      <dc:title>Distinct complexes of RAD51 paralogs participate in different fork protection pathways</dc:title>
+      <dc:identifier>pmid:43143520</dc:identifier>
+      <dc:identifier>doi:10.1038/s44319-026-01035-5</dc:identifier>
+    </item>
+    <item>
+      <title>Cell state plasticity defines STING pathway competence in neuroblastoma</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 5. doi: 10.1038/s44319-026-01001-1. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Neuroblastoma comprises distinct adrenergic (ADRN) and mesenchymal (MES) cell states that differ markedly in their inflammatory phenotype and capacity to elicit immune response, yet the molecular bases of these differences remain poorly understood. Here, we systematically characterize the expression, regulation, and activity of the cGAS-STING pathway across neuroblastoma cell states. The proximal STING pathway is epigenetically repressed in ADRN cells through DNMT1-dependent DNA methylation of the cGAS and STING promoters. However, ADRN cells remain refractory to STING agonists even after enforced STING expression, indicating broader pathway dysfunction. In contrast, the MES state uniquely retains STING competence, mounting robust type I interferon and pro-inflammatory responses that promote immune cell activation. Because STING competence is a defining feature of the MES state, the MES-enriched tumor cell population surviving chemotherapy remains responsive to STING activation, revealing an intrinsic immune vulnerability within the therapy-resistant compartment. Together, these findings identify neuroblastoma cell state as a key determinant of STING pathway competence and provide a rationale for sequential therapeutic strategies exploiting this intrinsic immune vulnerability of the chemo-resistant MES state.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143519&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01001-1&gt;10.1038/s44319-026-01001-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143519</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Stefano Di Giulio</dc:creator>
+      <dc:creator>Roberto Schirano</dc:creator>
+      <dc:creator>Debora Salerno</dc:creator>
+      <dc:creator>Camilla Manfredi</dc:creator>
+      <dc:creator>Pasquale Sibilio</dc:creator>
+      <dc:creator>Alessio Funari</dc:creator>
+      <dc:creator>Valerio Licursi</dc:creator>
+      <dc:creator>Francesca Belardinilli</dc:creator>
+      <dc:creator>Chiara Cassone</dc:creator>
+      <dc:creator>Laura Belloni</dc:creator>
+      <dc:creator>Virginia Valentini</dc:creator>
+      <dc:creator>Lucrezia Gerardi</dc:creator>
+      <dc:creator>Damiana Battaglini</dc:creator>
+      <dc:creator>Mariaconcetta Augusto</dc:creator>
+      <dc:creator>Alessio Balzerano</dc:creator>
+      <dc:creator>Francesca Polonara</dc:creator>
+      <dc:creator>Marta Moretti</dc:creator>
+      <dc:creator>Francesca Bufalieri</dc:creator>
+      <dc:creator>Rosa Bordone</dc:creator>
+      <dc:creator>Annalisa Tocci</dc:creator>
+      <dc:creator>Noemi Martina Cantale Aeo</dc:creator>
+      <dc:creator>Antonio Francesco Campese</dc:creator>
+      <dc:creator>Enrico De Smaele</dc:creator>
+      <dc:creator>Lucia Di Marcotullio</dc:creator>
+      <dc:creator>Gianluca Canettieri</dc:creator>
+      <dc:creator>Laura Ottini</dc:creator>
+      <dc:creator>Marialaura Petroni</dc:creator>
+      <dc:creator>Rosa Nguyen</dc:creator>
+      <dc:creator>Alessandra Zingoni</dc:creator>
+      <dc:creator>Carol J Thiele</dc:creator>
+      <dc:creator>Veronica Veschi</dc:creator>
+      <dc:creator>Giuseppe Giannini</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>EMBO reports</dc:source>
+      <dc:title>Cell state plasticity defines STING pathway competence in neuroblastoma</dc:title>
+      <dc:identifier>pmid:43143519</dc:identifier>
+      <dc:identifier>doi:10.1038/s44319-026-01001-1</dc:identifier>
+    </item>
+    <item>
+      <title>Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43143495/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 5;17(1):12240. doi: 10.1038/s41467-026-79831-9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Although halide perovskites are promising candidates for next-generation X-ray detectors, achieving high-quality perovskite wafers remains challenging due to low nucleation rates and internal strain within grains. Here, we report large, strain-free perovskite wafers fabricated via ultrasonic spray coating by modulating the interfacial energy of atomized droplets. Wafer thickness can be scaled from sub-micrometers to millimeters. The shiny wafer surface shows low roughness of just a few nanometers and a tenfold reduction in surface trap density. The detector based on high-quality perovskite wafers achieves a low noise equivalent dose (NED) of 121 pGy and a high detective quantum efficiency (DQE) of 87.6%. Leveraging this compelling wafer-level performance, we further integrated the perovskite wafer with a 256×256 thin-film transistor array, demonstrating excellent computed tomography (CT) imaging capability by achieving a high spatial resolution of 21.8 lp mm&lt;sup&gt;-1&lt;/sup&gt; (modulation transfer function, MTF = 0.1) at a very low effective dose of 4.14 μSv, surpassing medical CTs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43143495/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43143495&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79831-9&gt;10.1038/s41467-026-79831-9&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43143495</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jinghui Han</dc:creator>
+      <dc:creator>Yuhong He</dc:creator>
+      <dc:creator>Xiangyu Ou</dc:creator>
+      <dc:creator>Mingbian Li</dc:creator>
+      <dc:creator>Chenglong Li</dc:creator>
+      <dc:creator>Haijing Hu</dc:creator>
+      <dc:creator>Weijun Li</dc:creator>
+      <dc:creator>Chao Wang</dc:creator>
+      <dc:creator>Guodong Xue</dc:creator>
+      <dc:creator>Hu Huang</dc:creator>
+      <dc:creator>Kaihui Liu</dc:creator>
+      <dc:creator>Feng Gao</dc:creator>
+      <dc:creator>Haotong Wei</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Nature communications</dc:source>
+      <dc:title>Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging</dc:title>
+      <dc:identifier>pmid:43143495</dc:identifier>
+      <dc:identifier>doi:10.1038/s41467-026-79831-9</dc:identifier>
+    </item>
+    <item>
+      <title>pepTrans: embedding-based transformer framework for multi-level peptide-protein interaction prediction</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142659/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag671. doi: 10.1093/bib/bbag671.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Accurately predicting peptide-protein interactions (PepPIs) is essential for understanding cellular communication and guiding peptide-based therapeutic design. However, existing computational methods often depend on handcrafted features or structural data, limiting their scalability and generalizability. In this study, we introduce pepTrans, a deep learning (DL) framework that supports binary interaction prediction and residue-level peptide-binding residue prediction through independently optimized task-specific modules using only sequence-derived information. By integrating transformer-based embeddings with task-specific convolutional neural network (CNN) architectures, pepTrans captures both local residue motifs and global interaction patterns, effectively eliminating the need for structural information or manual feature engineering. Comprehensive evaluations on a benchmark dataset and independent test sets show that pepTrans achieves performance comparable with CAMP (Convolutional Attention-based Neural Network for Multi-level PepPIs Prediction) across binary interaction and residue-level prediction tasks. Sequence-level generalization was further assessed under the benchmark-defined novel protein, novel peptide, and novel pair settings using full-length sequence-relatedness clustering, consistent with the established evaluation protocol; these settings are intended to quantify sequence-level separation rather than domain-level partitioning. Furthermore, pepTrans demonstrates competitive performance relative to the AlphaFold3-associated evaluation pipeline for identifying peptide-binding residues using only sequence-derived information. While CAMP achieved a slightly higher average AUC for peptide-binding residue prediction on the independent test set, pepTrans remained competitive across diverse evaluation settings. It also achieves better performance in diverse downstream tasks such as peptide-PBD (protein binding domain) interaction prediction, virtual screening, binding affinity prediction of peptide-protein pairs, and virtual alanine scanning. Notably, pepTrans achieves higher predictive performance than structure-based methods such as GalaxyPepDock and AutoDock CrankPep, while relying solely on sequence information. Overall, pepTrans offers a scalable, generalizable, and structure-independent framework for multi-level PepPI prediction, advancing the application of DL in peptide drug discovery and interaction modeling.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142659/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142659&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag671&gt;10.1093/bib/bbag671&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142659</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Syed Kumail Hussain Naqvi</dc:creator>
+      <dc:creator>Hwangeui Cho</dc:creator>
+      <dc:creator>Kil To Chong</dc:creator>
+      <dc:creator>Hilal Tayara</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>pepTrans: embedding-based transformer framework for multi-level peptide-protein interaction prediction</dc:title>
+      <dc:identifier>pmid:43142659</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag671</dc:identifier>
+    </item>
+    <item>
+      <title>A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142658/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag667. doi: 10.1093/bib/bbag667.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Deep learning models for Hi-C matrix enhancement are typically evaluated with contact-map similarity metrics such as the Pearson correlation coefficient (PCC) and structural similarity index (SSIM). Whether these metrics reflect the recovery of biologically meaningful chromatin structure has not been systematically tested. Here we benchmark eight representative models, DeepHiC, DFHiC, HiCARN1, HiCARN2, HiCNN2, HiCPlus, iEnhance, and SRHiC, across eight similarity metrics spanning pixel to whole-map scales, hierarchical three-dimensional (3D) genome features [A/B compartments, topologically associating domains (TADs), and chromatin loops], three cell lines (GM12878, K562, and CH12-LX), and nine sequencing depths (30M to 540M reads), with five subsampling replicates per condition. Similarity metrics ranked the models inconsistently. Most metrics compressed the models into narrow ranges, while SSIM and directionality index correlation separated them widely, and one model reached a PCC above 0.87 while producing TAD directionality essentially uncorrelated with the reference. 3D genomic feature recovery followed a scale-dependent pattern. A/B compartments were recovered above the unenhanced baseline by most models; TAD-scale recovery diverged across models and hierarchical levels. Loop detection separated models most sharply, with F1 from near zero to nearly 0.5. In particular, at the loop scale, most models increased the number of CTCF dual-supported loops, but also expanded single-supported and unsupported loop calls. Beyond the trained depth, the unenhanced baseline surpassed every model in loop F1 at 300M reads and above. Model sizes and computational costs showed no clear relationship with biological recovery. These findings reveal a substantial discordance between contact-map similarity and 3D genome feature recovery.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142658/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142658&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag667&gt;10.1093/bib/bbag667&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142658</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Hye-Lim Mo</dc:creator>
+      <dc:creator>Yoon Ha</dc:creator>
+      <dc:creator>Je-Keun Rhee</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery</dc:title>
+      <dc:identifier>pmid:43142658</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag667</dc:identifier>
+    </item>
+    <item>
+      <title>Ribosomal gene signatures of prostate cancer quiescence revealed by artificial intelligence-guided single-cell analysis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142657/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag655. doi: 10.1093/bib/bbag655.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cellular heterogeneity is a hallmark of cancer, influencing tumor progression, therapy resistance, and disease recurrence. While tumor subtypes have provided insight into inter-tumoral diversity, intra-tumor heterogeneity (ITH) remains a major challenge, particularly in identifying quiescent cancer cells that evade detection and drive relapse. Here, we leverage single-cell RNA sequencing (scRNA-seq) to classify quiescent (G0) and proliferative (non-G0) prostate cancer cells using an autoencoder-based neural network. As ground truth, we utilize two human and one mouse prostate cancer cell lines expressing fluorescent reporters for p27 and CDT1 stability, cultured under high and low serum conditions to account for serum-driven quiescence. Within each sequencing library, the model distinguishes quiescent from proliferating cells, and ribosomal protein genes recur among its top-ranked features. The genes selected are context-dependent: top-ranked sets overlap little across cell lines and serum conditions, so we report transfer of predictive performance rather than a reproducible biomarker list. Removing ribosomal protein genes reduced classification performance about three times more under full serum than under serum withdrawal, linking ribosomal gene regulation to spontaneous quiescence, a state that arises without a starvation cue and is less well studied than starvation-induced arrest. These findings provide a computational framework for studying tumor cell quiescence and highlight ribosomal gene regulation as an understudied factor in prostate cancer heterogeneity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142657/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142657&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag655&gt;10.1093/bib/bbag655&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142657</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Seeya Awadhut Munj</dc:creator>
+      <dc:creator>Frank C Cackowski</dc:creator>
+      <dc:creator>Laura Buttitta</dc:creator>
+      <dc:creator>Lizi Yang</dc:creator>
+      <dc:creator>Cristiana Iosef</dc:creator>
+      <dc:creator>Evan T Keller</dc:creator>
+      <dc:creator>Greg Shelley</dc:creator>
+      <dc:creator>Sorin Draghici</dc:creator>
+      <dc:creator>Suzan Arslanturk</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>Ribosomal gene signatures of prostate cancer quiescence revealed by artificial intelligence-guided single-cell analysis</dc:title>
+      <dc:identifier>pmid:43142657</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag655</dc:identifier>
+    </item>
+    <item>
+      <title>Downstream drug response prediction reveals biological utility of perturbation response models</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142656/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag676. doi: 10.1093/bib/bbag676.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Perturbation response models (PRMs) predict transcriptional responses to genetic or chemical perturbations, yet often fail to outperform simple baselines under standard reconstruction metrics. Here, we show that reconstruction accuracy does not reflect downstream utility. Using single-cell perturbation datasets, we demonstrate that drug response predictors trained on PRM-generated post-treatment profiles outperform models trained on baseline or pre-treatment profiles. In particular, CPA-predicted profiles preserve within-cell-line transcriptional variation associated with drug sensitivity, despite modest reconstruction performance. These findings reveal a disconnect between reconstruction-based evaluation and biological relevance, and establish downstream drug response prediction as a complementary framework for assessing perturbation response models.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142656/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142656&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag676&gt;10.1093/bib/bbag676&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142656</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Niek Brouwer</dc:creator>
+      <dc:creator>Martin Damyanov</dc:creator>
+      <dc:creator>Jonas Argelo</dc:creator>
+      <dc:creator>Daniël J Vis</dc:creator>
+      <dc:creator>Marcel J T Reinders</dc:creator>
+      <dc:creator>Lodewyk F A Wessels</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>Downstream drug response prediction reveals biological utility of perturbation response models</dc:title>
+      <dc:identifier>pmid:43142656</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag676</dc:identifier>
+    </item>
+    <item>
+      <title>CLDN6-high tumor cells promote resistance to immune checkpoint blockade through impaired STING signaling</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142635/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 5;45(12):118414. doi: 10.1016/j.celrep.2026.118414. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Tumor cell heterogeneity determines malignant progression and response to immunotherapy. The events underlying tumor cell heterogeneity for driving immune evasion remain poorly defined. Here, we identify a claudin-6-high (CLDN6&lt;sup&gt;hi&lt;/sup&gt;) tumor cell subset as a key mediator of immune checkpoint blockade (ICB) resistance. Compared with CLDN6-low/negative (CLDN6&lt;sup&gt;lo/neg&lt;/sup&gt;) cells, CLDN6&lt;sup&gt;hi&lt;/sup&gt; tumor cells exhibit greater growth competence, accompanied by reduced immune cell infiltration and a blunted immune response to anti-PD-1 therapy. The enrichment of CLDN6&lt;sup&gt;hi&lt;/sup&gt; tumor cells may arise from chronic TGF-β pressure. Notably, the expression of CLDN6 and stimulator of interferon genes (STING) is mutually exclusive in tumor cells, whereas type I interferon signaling is relatively high in CLDN6&lt;sup&gt;lo/neg&lt;/sup&gt; tumor cells. Restoration of STING signaling sensitizes CLDN6&lt;sup&gt;hi&lt;/sup&gt; tumors to anti-PD-1 treatment. Collectively, our findings indicate that tumor heterogeneity in response to ICB can be stratified by tumor cell CLDN6 expression, and that elimination of CLDN6-expressing tumor cells may improve the efficacy of ICB therapy.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142635/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142635&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118414&gt;10.1016/j.celrep.2026.118414&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142635</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zhaojuan Yang</dc:creator>
+      <dc:creator>Chen Xu</dc:creator>
+      <dc:creator>Daoqiang Tang</dc:creator>
+      <dc:creator>Zhiqian Ye</dc:creator>
+      <dc:creator>Ningqian Zheng</dc:creator>
+      <dc:creator>Lvzhu Xiang</dc:creator>
+      <dc:creator>You Zuo</dc:creator>
+      <dc:creator>Li Zhang</dc:creator>
+      <dc:creator>Yun Liu</dc:creator>
+      <dc:creator>Boshi Wang</dc:creator>
+      <dc:creator>Weilin Jin</dc:creator>
+      <dc:creator>Guiqin Xu</dc:creator>
+      <dc:creator>Yongzhong Liu</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>CLDN6-high tumor cells promote resistance to immune checkpoint blockade through impaired STING signaling</dc:title>
+      <dc:identifier>pmid:43142635</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118414</dc:identifier>
+    </item>
+    <item>
+      <title>Lactate: From metabolic waste to a regulator of cell fate</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142634/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 5;45(12):118319. doi: 10.1016/j.celrep.2026.118319. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Sun and colleagues&lt;sup&gt;1&lt;/sup&gt; show that lactate can influence necroptotic cell death by promoting lactylation of the signaling kinase receptor-interacting protein kinase 3. Their findings expand the biological repertoire of lactate and reveal an unexpected role in exercise-induced muscle remodeling.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142634/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142634&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118319&gt;10.1016/j.celrep.2026.118319&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142634</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Paola Chiarugi</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>Lactate: From metabolic waste to a regulator of cell fate</dc:title>
+      <dc:identifier>pmid:43142634</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118319</dc:identifier>
+    </item>
+    <item>
+      <title>The RNA helicase DDX17 limits STAT2 expression and interferon signaling in macrophages</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43142633/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 4;45(12):118427. doi: 10.1016/j.celrep.2026.118427. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RNA helicases are abundant RNA-binding proteins that play multifaceted roles in gene regulation, yet their contributions to immune homeostasis and disease remain poorly defined. Here, we use single-end enhanced CLIP (seCLIP) to define the RNA interactome of DDX17, a DEAD-box helicase implicated in cancer and antiviral immunity, in primary bone marrow-derived macrophages (BMDMs). DDX17 preferentially binds transcripts governing RNA processing and innate immune signaling, with Stat2 among the main targets. DDX17 deficiency in BMDMs elevates Stat2 expression and amplifies interferon signaling, at least in part, through STAT2 signaling. Myeloid-specific DDX17 deletion in a mouse model of atherosclerosis leads to splenomegaly. Single-cell RNA sequencing in the same model reveals altered inflammatory responses within the vessel wall without altering atherosclerosis lesion size. Together, these findings identify DDX17 as a post-transcriptional rheostat of macrophage inflammation and establish a mechanistic link between RNA helicases and the control of immune activation in tissue homeostasis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43142633/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261206125658&amp;v=2.20.2"&gt;43142633&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118427&gt;10.1016/j.celrep.2026.118427&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43142633</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Elena Rodriguez-Sanchez</dc:creator>
+      <dc:creator>Xiang Li</dc:creator>
+      <dc:creator>Aneesh Kallapur</dc:creator>
+      <dc:creator>Zhengyi Zhang</dc:creator>
+      <dc:creator>Carlos Gonzalez-Figueroa</dc:creator>
+      <dc:creator>Lijing Cheng</dc:creator>
+      <dc:creator>Dan Wang</dc:creator>
+      <dc:creator>Aniketa Sinha</dc:creator>
+      <dc:creator>Xiaoxue Jiang</dc:creator>
+      <dc:creator>Hana Lathrop</dc:creator>
+      <dc:creator>Mafruha Esha</dc:creator>
+      <dc:creator>Josue Fraga</dc:creator>
+      <dc:creator>Stephanie Manasyan</dc:creator>
+      <dc:creator>Jason Kim</dc:creator>
+      <dc:creator>Xiaohui Wu</dc:creator>
+      <dc:creator>Xinshu Xiao</dc:creator>
+      <dc:creator>Tamer Sallam</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>The RNA helicase DDX17 limits STAT2 expression and interferon signaling in macrophages</dc:title>
+      <dc:identifier>pmid:43142633</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118427</dc:identifier>
+    </item>
+  </channel>
+</rss>
