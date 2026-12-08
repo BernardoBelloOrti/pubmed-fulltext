@@ -2,326 +2,328 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_medium=rss&amp;ff=20261208000555&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_campaign=pubmed-2</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;v=2.20.2&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261208153022&amp;utm_campaign=pubmed-2&amp;utm_source=Other</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_medium=rss&amp;ff=20261208000555&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_campaign=pubmed-2" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;v=2.20.2&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261208153022&amp;utm_campaign=pubmed-2&amp;utm_source=Other" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:05:56 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:30:22 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43148775/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1260. doi: 10.1093/nar/gkag1260.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adenosine deaminases acting on double-stranded RNA (ADARs) convert adenosine to inosine in double-stranded RNAs (dsRNAs). The presence of helical defects such as internal RNA loops or mismatches frequently correlates with site-specific editing. Therapeutic site-directed RNA editing (SDRE) technologies that recruit endogenous ADARs have recently shown great potential, but development has been slowed by incomplete understanding of how ADARs bind dsRNA in different sequence contexts. Here we show that the RNA-induced ADAR2 dimer can form in the presence and absence of large helical defects and demonstrate how an internal RNA loop increases editing specificity. Cryo-electron microscopy (cryo-EM) single-particle analysis of ADAR2 in complex with two structurally distinct dsRNAs revealed a conserved RNA-binding conformation. Biochemical analysis further clarified that the requirements for the N-terminal dsRNA binding domains of ADAR2 are highly substrate-dependent. Finally, we demonstrate that the internal loop in serotonin 2c receptor pre-messenger RNA helps determine editing specificity. Our results suggest a structural basis for editing specificity by ADAR2, in which dsRNA defects can obstruct binding of the ADAR2 dimer, resulting in specific editing at unobstructed sites. We expect that these insights gained into RNA recognition by ADARs will advance a better understanding of ADAR biology and the development of novel and versatile techniques for SDRE.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43148775/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43148775&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1260&gt;10.1093/nar/gkag1260&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43148775</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Melissa M Matthews</dc:creator>
-      <dc:creator>Sukanya Mozumder</dc:creator>
-      <dc:creator>Ysabella Mello</dc:creator>
-      <dc:creator>Kristen B Campbell</dc:creator>
-      <dc:creator>Jeff Cheng</dc:creator>
-      <dc:creator>Abdul Shiraj</dc:creator>
-      <dc:creator>Him Shweta</dc:creator>
-      <dc:creator>Herra G Mendoza</dc:creator>
-      <dc:creator>Benjamin Spencer</dc:creator>
-      <dc:creator>Victorio Jauregui-Matos</dc:creator>
-      <dc:creator>Yale E Goldman</dc:creator>
-      <dc:creator>Peter A Beal</dc:creator>
-      <dc:creator>Andrew J Fisher</dc:creator>
-      <dc:creator>Matthias Wolf</dc:creator>
-      <dc:date>2026-12-07</dc:date>
+      <title>Working memory guides perceptual decisions through fast capture and slow drift</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152731/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 8;15:RP110055. doi: 10.7554/eLife.110055.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Working memory (WM) can capture attention and induce small systematic biases in perceptual judgment (the 'tinted lens' effect). Yet, it remains unclear whether these influences arise from a single mechanism or reflect functionally distinct processes operating over different timescales. Across two experiments with human participants, we embedded a perceptual estimation task during the delay interval of a WM task and recorded time-resolved mouse trajectories during both perceptual matching and subsequent WM tests. Hierarchical Bayesian mixture modeling revealed robust bidirectional attraction between memory and perception. Time-resolved analyses of mouse trajectories further revealed two distinct components: an early, endpoint-inconsistent deviation that varied with movement onset latency, and a slower, endpoint-consistent drift that closely tracked biases in the final report. This pattern is consistent with a fast, capture-like influence of the WM template, and a sustained bias in the evolving decision, respectively. Notably, the prospective influence of WM on perception expressed both early deviation and sustained drift, whereas the retrospective influence of perception on WM primarily involved the sustained component. These findings indicate that WM shapes perceptual decisions through at least two temporally distinct contributions, and illustrate how time-resolved trajectories can reveal the dynamic structure of top-down influences within single trials.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152731/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152731&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110055&gt;10.7554/eLife.110055&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152731</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Hyung-Bum Park</dc:creator>
+      <dc:creator>Weiwei Zhang</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>eLife</dc:source>
+      <dc:title>Working memory guides perceptual decisions through fast capture and slow drift</dc:title>
+      <dc:identifier>pmid:43152731</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.110055</dc:identifier>
+    </item>
+    <item>
+      <title>PhenoEncoder: A Discriminative Embedding to Genomic Data Compression</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152663/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 8:btag842. doi: 10.1093/bioinformatics/btag842. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Exploring the heritability of complex genetic traits requires methods that can handle the genome's vast scale and the intricate relationships among genetic markers. Widely accepted association studies overlook non-linear effects (epistasis), prompting the adoption of deep neural networks (DNNs) for their scalability and ability to detect complex relationships. However, the curse of dimensionality continues to limit the potential of DNNs, underscoring the critical need for dimensionality reduction for suitably sizing and shaping genetic inputs, while preserving epistasis. Linkage disequilibrium (LD), reflecting strong correlation between neighboring genetic loci, enables genome compression with minimal information loss. Using LD, the genome can be segmented into so-called haplotype blocks, which can be compressed using autoencoders. While autoencoders excel at preserving the main non-linear patterns, they risk losing phenotype-relevant information when dominated by other sources of genetic variation.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;METHOD: We propose a novel approach, PhenoEncoder, that incorporates phenotypic variance directly into compression. PhenoEncoder employs multiple autoencoders, each dedicated to compressing one haplotype block. The window-based sparsity of the model eases computation by simultaneously processing multiple blocks. Concurrently, an auxiliary classifier predicts phenotype from compressed haplotype blocks. This design aims to maintain epistasis both within and between haplotype blocks through non-linearity in the autoencoders and the classifier. Through joint optimization of compression and classification losses, PhenoEncoder preserves disease-causing patterns during compression.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: Applied to protein expression and simulated complex phenotype datasets, PhenoEncoder demonstrated enhanced generalizability in downstream classification tasks compared to baseline autoencoder compression. Through phenotype-aware compression, PhenoEncoder emerges as a promising approach for discriminative genomic feature extraction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152663/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152663&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag842&gt;10.1093/bioinformatics/btag842&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152663</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Gizem Taş</dc:creator>
+      <dc:creator>Eric Postma</dc:creator>
+      <dc:creator>Marleen Balvert</dc:creator>
+      <dc:creator>Alexander Schönhuth</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>PhenoEncoder: A Discriminative Embedding to Genomic Data Compression</dc:title>
+      <dc:identifier>pmid:43152663</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag842</dc:identifier>
+    </item>
+    <item>
+      <title>RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152659/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 8:btag922. doi: 10.1093/bioinformatics/btag922. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Deep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: Here, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY: The source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152659/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152659&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag922&gt;10.1093/bioinformatics/btag922&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152659</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Chaoyu Cao</dc:creator>
+      <dc:creator>Jinpei Du</dc:creator>
+      <dc:creator>Zedong Li</dc:creator>
+      <dc:creator>Haoqing Zhang</dc:creator>
+      <dc:creator>Chunyan Yao</dc:creator>
+      <dc:creator>Ang Li</dc:creator>
+      <dc:creator>Bin Li</dc:creator>
+      <dc:creator>Xiayu Xu</dc:creator>
+      <dc:creator>Feng Xu</dc:creator>
+      <dc:creator>Ting Wen</dc:creator>
+      <dc:creator>Minli You</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations</dc:title>
+      <dc:identifier>pmid:43152659</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag922</dc:identifier>
+    </item>
+    <item>
+      <title>VastDB 2.0: a multispecies atlas of alternative splicing profiles, evolution, and function</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152504/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 13:gkag1203. doi: 10.1093/nar/gkag1203. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;VastDB is a widely used resource for the systematic exploration of alternative splicing, integrating quantitative splicing profiles with gene expression, genomic features, evolutionary conservation, and protein impact. Here, we present VastDB 2.0, a major expansion of the database in phylogenetic breadth and functional information. VastDB 2.0 covers 26 animal species spanning the major bilaterian clades and Cnidaria, comprising 7769 RNA-seq samples across diverse cell types, tissues, developmental stages, and other physiological contexts. Exon-level evolutionary relationships have been substantially expanded, enabling comparative analyses of exon conservation, gain, and loss across a larger phylogeny. In addition, VastDB 2.0 introduces a manually curated functional classification of alternative splicing events comprising 12 476 annotations from primary literature, which follows a standardized nomenclature and facilitates both biological interpretation and experimental prioritization. The web interface has also been redesigned with improved visualization and updated computational annotations. Together, VastDB 2.0 provides a comprehensive comparative framework for investigating the regulation, evolution, and functional impact of alternative splicing across Metazoa. VastDB 2.0 is freely available at https://vastdb.crg.eu.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152504/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152504&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1203&gt;10.1093/nar/gkag1203&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152504</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Irene Bódalo-Zapata</dc:creator>
+      <dc:creator>Sophie Bonnal</dc:creator>
+      <dc:creator>Toni Hermoso Pulido</dc:creator>
+      <dc:creator>Emyr James</dc:creator>
+      <dc:creator>Federica Mantica</dc:creator>
+      <dc:creator>Manuel Irimia</dc:creator>
+      <dc:date>2026-12-08</dc:date>
       <dc:source>Nucleic acids research</dc:source>
-      <dc:title>Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity</dc:title>
-      <dc:identifier>pmid:43148775</dc:identifier>
-      <dc:identifier>doi:10.1093/nar/gkag1260</dc:identifier>
+      <dc:title>VastDB 2.0: a multispecies atlas of alternative splicing profiles, evolution, and function</dc:title>
+      <dc:identifier>pmid:43152504</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1203</dc:identifier>
     </item>
     <item>
-      <title>The B-value calculator: Expected diversity with background selection</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147858/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 7;22(12):e1012370. doi: 10.1371/journal.pgen.1012370. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Background selection (BGS), the indirect effect of purifying selection at linked and unlinked sites, is a key evolutionary process shaping genomic patterns of variation. Calculating the expected diversity at neutral sites experiencing BGS relative to that under strict neutrality (referred to as B-value or simply B) is important for developing null models when performing population genomic inference, in particular, demographic inference and detection of selective sweeps. We extend and integrate previous theory to estimate B-values analytically, assuming no selective interference, with novel expressions to account for gene conversion between proximal sites. Here, we present the B-value calculator, Bvalcalc, an easy-to-use command-line interface written in Python for efficient analytical calculation of expected genome-wide B at single base-pair resolution. Bvalcalc has several modules for calculating diversity as a function of distance from a single selected element or considering the multiplicative effects of all selected elements across the genome, accounting for recombination maps, gene conversion, self-fertilization, single population size changes, and unlinked effects from other chromosomes. We validated the effectiveness of Bvalcalc with comparisons against simulated results, and generated B-maps for the model species Homo sapiens, Drosophila melanogaster and Arabidopsis thaliana as a proof of concept using public data. Bvalcalc is available with documentation at https://johrilab.github.io/Bvalcalc/.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147858/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147858&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012370&gt;10.1371/journal.pgen.1012370&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147858</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jacob I Marsh</dc:creator>
-      <dc:creator>Austin Daigle</dc:creator>
-      <dc:creator>Parul Johri</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>PLoS genetics</dc:source>
-      <dc:title>The B-value calculator: Expected diversity with background selection</dc:title>
-      <dc:identifier>pmid:43147858</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pgen.1012370</dc:identifier>
-    </item>
-    <item>
-      <title>A microbiome-bile acid lever for resilient metabolic aging</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147734/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118425. doi: 10.1016/j.celrep.2026.118425. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Aging elevates microbial bile acid deconjugation, as observed in exceptionally long-lived individuals. Dantas Machado et al.&lt;sup&gt;1&lt;/sup&gt; show that native bacteria engineered to promote this process improve metabolic health in aged mice, linking microbial bile acid chemistry to resilient aging.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147734/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147734&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118425&gt;10.1016/j.celrep.2026.118425&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147734</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mingliang Zhao</dc:creator>
-      <dc:creator>Wei Jia</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>A microbiome-bile acid lever for resilient metabolic aging</dc:title>
-      <dc:identifier>pmid:43147734</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118425</dc:identifier>
-    </item>
-    <item>
-      <title>Extensive chromosomal fusions drive extreme karyotype reduction in the marine fish Cynoglossus puncticeps</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147733/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118431. doi: 10.1016/j.celrep.2026.118431. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Karyotypes are highly conserved in marine teleost fishes, yet some lineages show remarkable variation in diploid chromosome numbers. The evolutionary processes and underlying genetic mechanisms driving extreme chromosomal rearrangements remain largely unresolved. Here, karyotyping and genome assembly reveal that the speckled tonguesole Cynoglossus puncticeps harbors only 11 chromosome pairs, half the number of its relatives. Comparative genomics traces this reduction to extensive chromosomal fusions, likely associated with the loss of Smchd1, a gene critical for chromosomal stability. Demographic reconstruction indicates a long-term small effective population size, under which strengthened genetic drift and weakened purifying selection likely facilitated the stochastic fixation of these fusion-derived chromosomes, coupled with recent transposable element activity. Our study revises a lower boundary of chromosome numbers in marine teleosts and provides insights into the molecular mechanisms and evolutionary forces driving chromosomal fusion in a vertebrate lineage.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147733/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147733&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118431&gt;10.1016/j.celrep.2026.118431&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147733</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Li Gong</dc:creator>
-      <dc:creator>Jiahong Wu</dc:creator>
-      <dc:creator>Liqin Liu</dc:creator>
-      <dc:creator>Yifei Yang</dc:creator>
-      <dc:creator>Wenchao Wu</dc:creator>
-      <dc:creator>Jinghui He</dc:creator>
-      <dc:creator>Bilin Hu</dc:creator>
-      <dc:creator>Xiaoyan Wang</dc:creator>
-      <dc:creator>Jing Liu</dc:creator>
-      <dc:creator>Fenghui Li</dc:creator>
-      <dc:creator>Denghui Zhu</dc:creator>
-      <dc:creator>Manfred Schartl</dc:creator>
-      <dc:creator>Kang Du</dc:creator>
-      <dc:creator>Zhenming Lü</dc:creator>
-      <dc:creator>Luohao Xu</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Extensive chromosomal fusions drive extreme karyotype reduction in the marine fish Cynoglossus puncticeps</dc:title>
-      <dc:identifier>pmid:43147733</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118431</dc:identifier>
-    </item>
-    <item>
-      <title>Nuclear PD-L1 drives SPP1+ macrophage reprogramming to induce immune escape in colorectal cancer</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147732/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118410. doi: 10.1016/j.celrep.2026.118410. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Colorectal cancer (CRC) contains a tumor microenvironment (TME) rich in tumor-associated macrophages (TAMs) that promote progression. PD-L1 upregulation in TAMs is linked to pro-tumor M2-like polarization, but mechanisms remain unclear. Here, we show that PD-L1 drives reprogramming of SPP1+ macrophages, a key tumor-promoting TAM subpopulation. Blocking PD-L1/SPP1 reprograms TAMs toward an anti-tumor phenotype, enhances CD8&lt;sup&gt;+&lt;/sup&gt; T cell immunity, and reverses the immunosuppressive TME. Mechanistically, PD-L1 translocates to the nucleus and enhances STAT3-mediated SPP1 transcription. SPP1 binds YWHAE (14-3-3ε), inhibits PELI1-mediated YWHAE ubiquitination and degradation, stabilizes YWHAE, and induces a tumor-promoting phenotype. Spp1 deficiency maintains macrophage anti-tumor immunity; adoptive transfer of Spp1-knockout macrophages is therapeutic in tumor-bearing mice. Spp1-knockout macrophages synergize with anti-PD-L1 to reverse the immunosuppressive TME and inhibit tumor growth. Collectively, the nPD-L1-SPP1-YWHAE axis reprograms TAMs and reshapes the TME, making it a promising target for monotherapy or immune checkpoint blockade combination.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147732/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147732&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118410&gt;10.1016/j.celrep.2026.118410&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147732</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ying Chen</dc:creator>
-      <dc:creator>Yanchao Zhang</dc:creator>
-      <dc:creator>Zhiang Liu</dc:creator>
-      <dc:creator>Yulin Cao</dc:creator>
-      <dc:creator>Junhui Tang</dc:creator>
-      <dc:creator>Yifei Liu</dc:creator>
-      <dc:creator>Yuting Yang</dc:creator>
-      <dc:creator>Yuyang Feng</dc:creator>
-      <dc:creator>Surui Yao</dc:creator>
-      <dc:creator>Zehua Bian</dc:creator>
-      <dc:creator>Yuan Yin</dc:creator>
-      <dc:creator>Shenling Huang</dc:creator>
-      <dc:creator>Zhaohui Huang</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Nuclear PD-L1 drives SPP1+ macrophage reprogramming to induce immune escape in colorectal cancer</dc:title>
-      <dc:identifier>pmid:43147732</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118410</dc:identifier>
-    </item>
-    <item>
-      <title>nsP3-FXR co-condensation enables alphavirus replication and reveals a targetable alphavirus vulnerability</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147731/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118523. doi: 10.1016/j.celrep.2026.118523. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147731/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147731&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118523&gt;10.1016/j.celrep.2026.118523&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147731</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yifan Xie</dc:creator>
-      <dc:creator>Jie Cao</dc:creator>
-      <dc:creator>Xinya Yang</dc:creator>
-      <dc:creator>Ruzhu Hou</dc:creator>
-      <dc:creator>Suhong Qian</dc:creator>
-      <dc:creator>Guojie Wang</dc:creator>
-      <dc:creator>Shiyu Deng</dc:creator>
-      <dc:creator>Luo-Na Lin</dc:creator>
-      <dc:creator>Yue Liu</dc:creator>
-      <dc:creator>Peiguo Yang</dc:creator>
-      <dc:creator>Rong Zhang</dc:creator>
-      <dc:creator>Qiang Ding</dc:creator>
-      <dc:creator>Peng Sun</dc:creator>
-      <dc:creator>Wenchun Fan</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>nsP3-FXR co-condensation enables alphavirus replication and reveals a targetable alphavirus vulnerability</dc:title>
-      <dc:identifier>pmid:43147731</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118523</dc:identifier>
-    </item>
-    <item>
-      <title>The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147730/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118378. doi: 10.1016/j.celrep.2026.118378. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;De novo lipogenesis (DNL) in white adipose tissue (WAT) is required for normal autophagic flux, which in turn regulates adipocyte thermogenesis. However, the molecular link between autophagy and thermogenesis is unknown. Here, we report the crosstalk between these pathways is mediated by PPARγ modulation. Screening for PPARγ coactivators regulated by autophagy revealed nuclear receptor coactivator 4 (Ncoa4), known to mediate ferritinophagy and coregulate nuclear receptors. Indeed, Ncoa4 is elevated upon autophagy inhibition in adipocytes and promotes activation of PPARγ target genes in WAT of the autophagy-impaired DNL knockout mouse. In vitro, Ncoa4 is necessary for maximal Ucp1 expression, and Ncoa4 knockout reduces thermogenesis and Ucp1 in brown fat in vivo. Similarly, Ncoa4 is required for adipogenesis in vitro and supports PPARγ target gene expression in obese WAT. These findings reveal Ncoa4 regulates adipocyte biology and PPARγ activity and establish that autophagy flux modulates PPARγ activity and adipocyte functions via Ncoa4.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147730/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147730&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118378&gt;10.1016/j.celrep.2026.118378&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147730</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Leslie A Rowland</dc:creator>
-      <dc:creator>Kaltinaitis B Santos</dc:creator>
-      <dc:creator>Adilson Guilherme</dc:creator>
-      <dc:creator>Sean Munroe</dc:creator>
-      <dc:creator>Lawrence M Lifshitz</dc:creator>
-      <dc:creator>Sarah Nicoloro</dc:creator>
-      <dc:creator>Hui Wang</dc:creator>
-      <dc:creator>Matthew F Yee</dc:creator>
-      <dc:creator>Silvia Corvera</dc:creator>
-      <dc:creator>Michael P Czech</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>The autophagy receptor Ncoa4 controls adipogenesis and PPARγ target gene expression</dc:title>
-      <dc:identifier>pmid:43147730</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118378</dc:identifier>
-    </item>
-    <item>
-      <title>Polarity remodeling of ventricular cardiomyocyte precursors during heart morphogenesis is required for ventricular chamber formation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147729/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118415. doi: 10.1016/j.celrep.2026.118415. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Vertebrate heart development requires precise regulation of morphogenetic movements, and dysregulation causes congenital heart defects. However, cell polarity remodeling during early heart tube formation remains underexplored. Here, we show that zebrafish ventricular cardiomyocyte precursors (vCPCs) undergo polarity reorientation as they transition from a single-layered epithelium to a transient double-layered configuration by involution. During this process, vCPCs remove inner adherens components and re-establish polarity toward the ECM-attached outer surface, enabling proper directional extension to form the ventricle. We identify the junctional scaffold protein Afadin a (Afdna) as a critical regulator. Afdna localizes to the outer and lateral membrane to restrict Rap1 activity, facilitating Podocalyxin translocation and adhesion disassembly at the inner interface between vCPC double layers. afdna mutants exhibit a multilayered ventricle with impaired blood flow, phenocopying human congenital ventricular obliteration. Our findings identify a polarity-based mechanism ensuring ventricular chamber formation and provide insight into ventricular obliteration.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147729/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147729&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118415&gt;10.1016/j.celrep.2026.118415&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147729</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zihang Wei</dc:creator>
-      <dc:creator>Jingzhen Chen</dc:creator>
-      <dc:creator>Chuyao Peng</dc:creator>
-      <dc:creator>Xiaotong Wu</dc:creator>
-      <dc:creator>Anming Meng</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Polarity remodeling of ventricular cardiomyocyte precursors during heart morphogenesis is required for ventricular chamber formation</dc:title>
-      <dc:identifier>pmid:43147729</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118415</dc:identifier>
-    </item>
-    <item>
-      <title>A reference map of CDK-cyclin dependencies across human cancers</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147728/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118458. doi: 10.1016/j.celrep.2026.118458. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Uncontrolled cell cycle progression, a hallmark of cancer, is frequently driven by dysregulation of cyclin-dependent kinase (CDK) activity. While CDK4/6 inhibitors have transformed clinical care in advanced estrogen receptor-positive breast cancer, the global dependency landscape on CDK and cyclins remains incomplete. We utilized genetic susceptibilities from DepMap to classify &amp;gt;1,100 cancer cell lines based on their dependence on CDK and cyclin families. In addition to identifying pan-essential CDKs and related cyclins and known co-dependency units (e.g., CDK4-CCND1), matrix analysis suggested that critical family members such as CCND1 may function with alternative partners with distinct tumor and molecular specificities. Integrating dependency states with expression markers enabled inference of human tumors, including CDK4/6i-resistant cancers, with transcriptional resemblance to CDK-cyclin dependency states, revealing intra-tumor-type heterogeneity and plausible alignment with clinically responsive subsets. This atlas provides a resource to facilitate the stratification of CDK-cyclin vulnerabilities and nominate context-specific therapeutic strategies in human cancer.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147728/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147728&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118458&gt;10.1016/j.celrep.2026.118458&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147728</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Agustín Sánchez-Belmonte</dc:creator>
-      <dc:creator>Alexis P Pérez</dc:creator>
-      <dc:creator>Marcos Malumbres</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>A reference map of CDK-cyclin dependencies across human cancers</dc:title>
-      <dc:identifier>pmid:43147728</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118458</dc:identifier>
-    </item>
-    <item>
-      <title>MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147727/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118400. doi: 10.1016/j.celrep.2026.118400. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Metabolic reprogramming is crucial for adult heart regeneration after myocardial infarction (MI). Here, we identify the MORF4-related gene on chromosome 15 (MRG15) as a key orchestrator of cardiomyocyte metabolism to drive cardiomyocyte proliferation. MRG15 expression is upregulated in both hypoxic cardiomyocytes and infarcted human and mouse hearts. Cardiomyocyte-specific Mrg15 overexpression enhances glycolysis and the pentose phosphate pathway (PPP), promoting cardiomyocyte proliferation and cardiac function restoration following MI in adult mice, whereas Mrg15 deficiency impairs heart regeneration. Mechanistically, cytoplasmic MRG15 interacts with hexokinase 2 (HK2) and enhances its protein stability by preventing its chaperone-mediated autophagy (CMA)-dependent degradation, which requires MRG15 residues 141-145. MRG15-mediated stabilization of HK2 orchestrates glycolysis and PPP, thereby facilitating cardiomyocyte proliferation and heart regeneration in adult mice post-MI. Our results underscore the importance of MRG15-mediated metabolic reprogramming in heart regeneration. By fine-tuning glycolysis and PPP, MRG15 represents a compelling therapeutic target for regenerative interventions following ischemic injury.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147727/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147727&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118400&gt;10.1016/j.celrep.2026.118400&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147727</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Nan Jiang</dc:creator>
-      <dc:creator>Yannan Hou</dc:creator>
-      <dc:creator>Zheng Zuo</dc:creator>
-      <dc:creator>Siyu Ma</dc:creator>
-      <dc:creator>Xiangxiang Wei</dc:creator>
-      <dc:creator>Qi Pan</dc:creator>
-      <dc:creator>Jinghua Ma</dc:creator>
-      <dc:creator>Jiayi Lin</dc:creator>
-      <dc:creator>Yongbo Li</dc:creator>
-      <dc:creator>Xiaoke Lin</dc:creator>
-      <dc:creator>Lingfeng Tong</dc:creator>
-      <dc:creator>Xiuling Zhi</dc:creator>
-      <dc:creator>Haojie Yu</dc:creator>
-      <dc:creator>Jun Li</dc:creator>
-      <dc:creator>Qiurong Ding</dc:creator>
-      <dc:creator>Jieyu Guo</dc:creator>
-      <dc:creator>Dan Meng</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>MRG15 orchestrates glycolysis and the pentose phosphate pathway to facilitate heart regeneration following myocardial infarction</dc:title>
-      <dc:identifier>pmid:43147727</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118400</dc:identifier>
-    </item>
-    <item>
-      <title>CCL4&lt;sup&gt;+&lt;/sup&gt;TSPAN4&lt;sup&gt;+&lt;/sup&gt; macrophage-derived mitochondria-containing migrasomes attenuate osteoarthritic inflammation via IL-17 signaling</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147726/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 7;45(12):118417. doi: 10.1016/j.celrep.2026.118417. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Migrasomes-extracellular organelles generated during cell migration-mediate cell-to-cell communication and mitochondrial quality control; however, their functional roles in osteoarthritis (OA) remain poorly understood. By analyzing single-cell RNA sequencing data from patients with OA, we identified a distinct subset of CCL4&lt;sup&gt;+&lt;/sup&gt;TSPAN4&lt;sup&gt;+&lt;/sup&gt; macrophages characterized by enhanced migratory capacity and increased biogenesis of mitochondria-containing migrasomes (Mito&lt;sup&gt;+&lt;/sup&gt;-Migs). We demonstrate that these Mito&lt;sup&gt;+&lt;/sup&gt;-Migs are efficiently internalized by synovial fibroblasts and chondrocytes, subsequently attenuating IL-1β-induced expression of proinflammatory and catabolic mediators, including MMP9 and MMP13. Mechanistically, Mito&lt;sup&gt;+&lt;/sup&gt;-Mig internalization triggers mitophagy in chondrocytes, which downregulates IL-17 receptor expression and suppresses downstream ERK and JNK phosphorylation. In vivo assays further validate that Mito&lt;sup&gt;+&lt;/sup&gt;-Migs protect chondrocytes from inflammatory stress and preserve type II collagen synthesis. Collectively, our findings reveal a mechanism of intercellular mitochondrial transfer whereby CCL4&lt;sup&gt;+&lt;/sup&gt;TSPAN4&lt;sup&gt;+&lt;/sup&gt; macrophage-derived migrasomes confer robust chondroprotection, presenting a promising therapeutic strategy for halting OA progression.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147726/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147726&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118417&gt;10.1016/j.celrep.2026.118417&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147726</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zhan Liu</dc:creator>
-      <dc:creator>Rui Chao</dc:creator>
-      <dc:creator>Qingwei Wu</dc:creator>
-      <dc:creator>Yi Mao</dc:creator>
-      <dc:creator>Tianhao Wan</dc:creator>
-      <dc:creator>Chen Zhao</dc:creator>
-      <dc:creator>Yucheng Wang</dc:creator>
-      <dc:creator>Qilin Li</dc:creator>
-      <dc:creator>Yexin Wang</dc:creator>
-      <dc:creator>Bozheng Wang</dc:creator>
-      <dc:creator>Pei Zhang</dc:creator>
-      <dc:creator>Weifeng Xu</dc:creator>
-      <dc:creator>Xuzhuo Chen</dc:creator>
-      <dc:creator>Shanyong Zhang</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>CCL4&lt;sup&gt;+&lt;/sup&gt;TSPAN4&lt;sup&gt;+&lt;/sup&gt; macrophage-derived mitochondria-containing migrasomes attenuate osteoarthritic inflammation via IL-17 signaling</dc:title>
-      <dc:identifier>pmid:43147726</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118417</dc:identifier>
-    </item>
-    <item>
-      <title>Neural mechanisms of willed attention control</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147654/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 7;15:RP110199. doi: 10.7554/eLife.110199.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed attention). Recent work has introduced a new type of cue, which prompts the subject to spontaneously decide which spatial location to attend (willed attention). We studied the neural mechanisms of willed attention control by analyzing fMRI and EEG data recorded at two institutions (UF and UC Davis) using the same willed attention paradigm. The findings include (1) both instructional cues and the choice cue activated the dorsal attention network; (2) the choice cue additionally activated a frontoparietal decision network consisting of dorsal anterior cingulate cortex, anterior insula, anterior prefrontal cortex, dorsal lateral prefrontal cortex, and inferior parietal lobule; (3) the decision about where to attend can be decoded in the frontoparietal decision network in choice trials but not in instructional trials; and (4) EEG alpha oscillation patterns immediately preceding the choice cue, but not the instructional cues, predicted the postcue direction of attention and the frontoparietal decision network activity. Based on these findings, we propose a model of willed attention control for how the focus of visual spatial attention is decided upon in the absence of external instructions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147654/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147654&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110199&gt;10.7554/eLife.110199&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147654</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Changhao Xiong</dc:creator>
-      <dc:creator>Yujun Chen</dc:creator>
-      <dc:creator>Qiang Yang</dc:creator>
-      <dc:creator>Sungkean Kim</dc:creator>
-      <dc:creator>Sreenivasan Meyyappan</dc:creator>
-      <dc:creator>Jesse Bengson</dc:creator>
-      <dc:creator>George R Mangun</dc:creator>
-      <dc:creator>Mingzhou Ding</dc:creator>
-      <dc:date>2026-12-07</dc:date>
+      <title>Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152450/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 8;15:RP110836. doi: 10.7554/eLife.110836.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adaptive immune responses are intensely energy-dependent and rely on a local source of fuel-producing molecules which have been proposed to be derived from fat pads in which mammalian lymph nodes are embedded. However, the trigger for their release has not been identified. Here, we demonstrate, using mouse models, that cutaneous inflammation is directly correlated with rapid atrophy of perinodal fat pads and increase in embedded lymph node size. We further demonstrate that the fat pad atrophy is associated with influx of a CCR2-independent, lipid-metabolising macrophage population and that macrophage depletion ameliorates fat pad atrophy, and lymph node expansion downstream of inflamed sites. Our data therefore identify peripheral inflammation as an antigen-independent trigger of downstream fat pad and lymph node remodelling and contributes to the release of essential nutrients to drive the energetic requirements of the adaptive immune response.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152450/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152450&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110836&gt;10.7554/eLife.110836&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152450</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Robin Bartolini</dc:creator>
+      <dc:creator>Deepika Sharma</dc:creator>
+      <dc:creator>Gillian J Wilson</dc:creator>
+      <dc:creator>Gillian Dunphy</dc:creator>
+      <dc:creator>Jonathan Cavanagh</dc:creator>
+      <dc:creator>Jennifer A Barrie</dc:creator>
+      <dc:creator>Heba A Halawa</dc:creator>
+      <dc:creator>John Cole</dc:creator>
+      <dc:creator>Stefan Weidt</dc:creator>
+      <dc:creator>Kirstyn Gardner-Stephen</dc:creator>
+      <dc:creator>Gerard J Graham</dc:creator>
+      <dc:date>2026-12-08</dc:date>
       <dc:source>eLife</dc:source>
-      <dc:title>Neural mechanisms of willed attention control</dc:title>
-      <dc:identifier>pmid:43147654</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.110199</dc:identifier>
+      <dc:title>Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation</dc:title>
+      <dc:identifier>pmid:43152450</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.110836</dc:identifier>
     </item>
     <item>
-      <title>What is the future of UK research culture?</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147653/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 7;15:e113750. doi: 10.7554/eLife.113750.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;In recent years, UK research culture has gained visibility, supported by targeted funding. However, a shift in how this work is funded might have unintended consequences for the people who lead it and for the wider sector. We set out five priorities that universities, funders and governments can adopt in response.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147653/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147653&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.113750&gt;10.7554/eLife.113750&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147653</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Emma R Francis</dc:creator>
-      <dc:creator>Lara Abel</dc:creator>
-      <dc:date>2026-12-07</dc:date>
+      <title>A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152449/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 8;15:RP110844. doi: 10.7554/eLife.110844.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Successful embryo implantation requires coordinated interactions among the endometrial epithelium, stroma, and the embryo, yet the underlying mechanisms have not been fully understood. Using three-dimensional histological reconstruction combined with single-cell and spatial transcriptomics, we identify a previously unrecognized phase of luminal architectural reorganization preceding embryo attachment in mice. Within a narrow peri-implantation window, the luminal epithelium rapidly remodels from a highly folded structure into a flattened, organized architecture that is spatially associated with embryo positioning. This morphogenetic transition is accompanied by activation of stress-responsive signaling across the epithelial and stromal compartments. Functional analyses in mice show that uterine-specific deletion of the stress-responsive MAP kinase p38α disrupts luminal remodeling, leading to persistent epithelial folding, failed embryo attachment, and infertility despite normal hormone levels and embryo development. In contrast, epithelial-specific deletion of p38α causes only mild uterine abnormalities, indicating that epithelial p38α loss alone is insufficient to account for the severe implantation phenotype. Although combined progesterone and leukemia inhibitory factor supplementation rescues embryo attachment in p38α-deficient uteri, luminal disorganization, abnormal stromal responses, and impaired pregnancy progression persist. These findings identify a uterine p38α-dependent, stress-responsive program that supports luminal remodeling and epithelial-stromal communication required for implantation competence.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152449/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152449&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110844&gt;10.7554/eLife.110844&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152449</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Chihiro Ishizawa</dc:creator>
+      <dc:creator>Shizu Aikawa</dc:creator>
+      <dc:creator>Yamato Fukui</dc:creator>
+      <dc:creator>Xueting He</dc:creator>
+      <dc:creator>Ryoko Shimizu-Hirota</dc:creator>
+      <dc:creator>Daiki Hiratsuka</dc:creator>
+      <dc:creator>Mitsunori Matsuo</dc:creator>
+      <dc:creator>Takehiro Hiraoka</dc:creator>
+      <dc:creator>Yasushi Hirota</dc:creator>
+      <dc:date>2026-12-08</dc:date>
       <dc:source>eLife</dc:source>
-      <dc:title>What is the future of UK research culture?</dc:title>
-      <dc:identifier>pmid:43147653</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.113750</dc:identifier>
+      <dc:title>A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy</dc:title>
+      <dc:identifier>pmid:43152449</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.110844</dc:identifier>
     </item>
     <item>
-      <title>Automated behavioral profiling reveals baseline phenotypes in marmosets</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147651/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 7;13:RP103586. doi: 10.7554/eLife.103586.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Recent advances in genetic engineering have accelerated the production of nonhuman primate models for brain disorders. To use these models for preclinical drug testing, behavioral screening methods will be necessary to determine how the model animals for each disorder deviate from controls, and whether treatments can restore typical patterns of behavior. In this study, we collected a multimodal dataset from a large cohort of marmoset monkeys and described typical patterns in their behavior and responses to stimuli. We found that these behavioral measurements varied substantially across days, and that behavioral state usage was consistently correlated to the behavior of cagemates and to the total vocalization rate in the housing room. To elicit acute behavioral responses, we presented animals with a panel of stimuli, including novel, appetitive, neutral, aversive, and social stimuli. Some stimuli elicited strong and consistent responses, while others failed to elicit large responses. By splitting each animal's recordings into two halves, we found that stable individual traits could be used to divide animals into groups with test-retest consistency. We found that these groups tend to be shared within families. Finally, we found that some stimulus responses were correlated with baseline behavior in the absence of stimuli, while others were not. This data will help guide the use of marmosets for the preclinical testing of therapies for brain disorders.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147651/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147651&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.103586&gt;10.7554/eLife.103586&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147651</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>William Menegas</dc:creator>
-      <dc:creator>Erin Corbett</dc:creator>
-      <dc:creator>Kimberly Beliard</dc:creator>
-      <dc:creator>Haoran Xu</dc:creator>
-      <dc:creator>Shivangi Parmar</dc:creator>
-      <dc:creator>Robert Desimone</dc:creator>
-      <dc:creator>Guoping Feng</dc:creator>
-      <dc:date>2026-12-07</dc:date>
+      <title>Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152448/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 8;15:RP112129. doi: 10.7554/eLife.112129.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Sexual conflict has been hypothesized as a driver of speciation, though its effects are likely heterogeneous across phylogenies and between sexes. The Gerromorpha (semi-aquatic bugs), which inhabit water surfaces across diverse aquatic environments, have long served as a model for studying sexual conflict. While previous studies have focused on rapid antagonistic coevolution and the genetic basis of sexually antagonistic traits, the macroevolutionary consequences of asymmetrical sexual conflict-particularly male-dominated grasping traits vs. female resistance-remain largely unexplored. Within the subgenus &lt;i&gt;Pseudovelia&lt;/i&gt;, males exhibit pronounced phenotypic diversification in grasping structures, whereas females show modest, clade-specific resistance traits, suggesting male-biased asymmetric conflict. This system presents a valuable opportunity to examine how sexual conflict influences diversification and asymmetrical trait evolution across lineages. Using 204 individuals, representing over half of the subgenus's species diversity, we reconstructed a time-calibrated phylogeny, quantified diversification rates, assessed sexual conflict intensity across clades, and analyzed correlations between sexual trait evolution and diversification. Our results reveal extensive phylogenetic conflict, particularly within the East Asian clade, driven by introgression and incomplete lineage sorting (ILS). Furthermore, we observe significant phylogenetic heterogeneity in both phenotypic evolution and diversification rates. Notably, a male 'trait package' enhancing grasping ability likely drives rapid diversification in the recently radiated 'South China' lineage. In contrast, grasping traits involving abdominal segment VIII are associated with lower conflict intensity, facilitating greater evolutionary flexibility in female resistance and resulting in lineage-specific counter-adaptations. These findings highlight the heterogeneous dynamics of asymmetrical sexual conflict in shaping diversification and speciation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152448/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152448&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.112129&gt;10.7554/eLife.112129&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152448</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zihe Li</dc:creator>
+      <dc:creator>Huanyu Chen</dc:creator>
+      <dc:creator>Zezhong Jin</dc:creator>
+      <dc:creator>Hendrik Freitag</dc:creator>
+      <dc:creator>Christine Hecher</dc:creator>
+      <dc:creator>Herbert Zettel</dc:creator>
+      <dc:creator>Siying Fu</dc:creator>
+      <dc:creator>Chen Liu</dc:creator>
+      <dc:creator>Mu Qiao</dc:creator>
+      <dc:creator>Boxiong Guo</dc:creator>
+      <dc:creator>Wenjun Bu</dc:creator>
+      <dc:creator>Zhen Ye</dc:creator>
+      <dc:date>2026-12-08</dc:date>
       <dc:source>eLife</dc:source>
-      <dc:title>Automated behavioral profiling reveals baseline phenotypes in marmosets</dc:title>
-      <dc:identifier>pmid:43147651</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.103586</dc:identifier>
+      <dc:title>Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders</dc:title>
+      <dc:identifier>pmid:43152448</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.112129</dc:identifier>
     </item>
     <item>
-      <title>Tracking maternal proteins reveals organelle recycling through the residual body in &lt;em&gt;Toxoplasma gondii&lt;/em&gt;</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43147650/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 7;14:RP108685. doi: 10.7554/eLife.108685.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;&lt;i&gt;Toxoplasma gondii&lt;/i&gt; replicates through endodyogeny, an unconventional form of internal budding in which two daughter cells are assembled within a single mother cell. During this process, daughter cells must acquire a full complement of organelles, which may be inherited from the mother, formed de novo, or assembled through a combination of both mechanisms. We previously showed that F-actin forms an intravacuolar network connecting parasites through the residual body (RB) and enabling material exchange (Periz et al., 2017). Subsequently, we demonstrated that this network facilitates the recycling of micronemes (Periz et al., 2019). Here, we show that maternal organelles follow distinct inheritance pathways during endodyogeny. Using a dual HaloTag-based pulse-chase fluorescence labelling strategy to distinguish maternally inherited from newly synthesised proteins in replicating tachyzoites, we identify three distinct modes of organelle inheritance: (1) inheritance of intact maternal organelles (e.g. rhoptries and micronemes), (2) expansion and division of pre-existing maternal organelles with incorporation of newly synthesised components (e.g. Golgi apparatus and apicoplast), and (3) degradation of maternal structures followed by de novo assembly (e.g. inner membrane complex). Furthermore, we identify myosin F (MyoF) as an important factor in the redistribution of maternal micronemes and rhoptries. In the absence of MyoF, these organelles accumulate in the RB, while restoration of MyoF permits accumulated maternal micronemes to redistribute to daughter parasites. Together, these findings support a role for the RB as a dynamic compartment in the recycling and redistribution of maternal organelles.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43147650/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208000555&amp;v=2.20.2"&gt;43147650&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.108685&gt;10.7554/eLife.108685&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43147650</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Julia von Knoerzer-Suckow</dc:creator>
-      <dc:creator>Parnian Sazegar</dc:creator>
-      <dc:creator>Javier Periz</dc:creator>
-      <dc:creator>Simon Gras</dc:creator>
-      <dc:creator>Markus Meissner</dc:creator>
-      <dc:date>2026-12-07</dc:date>
+      <title>Effects of knockdown of autophagy pathway genes on &lt;em&gt;Caenorhabditis elegans&lt;/em&gt; longevity are highly condition-dependent</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152446/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 8;15:RP110620. doi: 10.7554/eLife.110620.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some degree of autophagy dependence. In &lt;i&gt;Caenorhabditis elegans&lt;/i&gt;, inhibiting autophagy can shorten, lengthen, or have no effect on lifespan. Differences between published findings likely reflect variability in experimental conditions. Here, we investigate the condition dependence of effects on lifespan of RNA-mediated interference (RNAi) knockdown of autophagy pathway components. Effects on interventions causing a strong Age (increased lifespan) phenotype were examined, mainly mutation of &lt;i&gt;daf-2&lt;/i&gt; (insulin/IGF-1 receptor). Factors varied included &lt;i&gt;daf-2&lt;/i&gt; mutant allele class, &lt;i&gt;atg&lt;/i&gt; gene, and temperature. Effects on lifespan of &lt;i&gt;atg&lt;/i&gt; RNAi proved to be highly condition-dependent. Notably, for most &lt;i&gt;atg&lt;/i&gt; genes tested, lifespan was not usually reduced more in the long-lived mutant than in the WT control. Greater suppression was seen at 20 °C for certain &lt;i&gt;atg&lt;/i&gt; genes with &lt;i&gt;daf-2(e1368&lt;/i&gt;) but not &lt;i&gt;daf-2(e1370&lt;/i&gt;). At 25 °C, little reduction in lifespan was seen. However, &lt;i&gt;atg-18&lt;/i&gt; knockdown behaved differently, suppressing &lt;i&gt;daf-2&lt;/i&gt; Age under all conditions, suggesting possible pleiotropic action. Condition-dependent effects were also seen with respect to &lt;i&gt;glp-1&lt;/i&gt; (reduced germline development) Age. Furthermore, the presence of 5-fluoro-2'-deoxyuridine at a high concentration caused knockdown of several &lt;i&gt;atg&lt;/i&gt; genes to increase lifespan in WT &lt;i&gt;C. elegans&lt;/i&gt;. Thus, depending on experimental conditions, &lt;i&gt;atg&lt;/i&gt; knockdown can increase, decrease, or have no effect on &lt;i&gt;daf-2&lt;/i&gt; Age. The lack of suppression of &lt;i&gt;daf-2&lt;/i&gt; Age by &lt;i&gt;atg&lt;/i&gt; RNAi under most conditions questions the importance of autophagy for this phenotype. Moreover, condition dependence of effects creates a risk of possible condition selection bias.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152446/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152446&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110620&gt;10.7554/eLife.110620&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152446</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Kuei Ching Hsiung</dc:creator>
+      <dc:creator>Hannah Chapman</dc:creator>
+      <dc:creator>Xiaoya Wei</dc:creator>
+      <dc:creator>Xiaoyu Sun</dc:creator>
+      <dc:creator>Isadora Rawlinson</dc:creator>
+      <dc:creator>David Gems</dc:creator>
+      <dc:date>2026-12-08</dc:date>
       <dc:source>eLife</dc:source>
-      <dc:title>Tracking maternal proteins reveals organelle recycling through the residual body in &lt;em&gt;Toxoplasma gondii&lt;/em&gt;</dc:title>
-      <dc:identifier>pmid:43147650</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.108685</dc:identifier>
+      <dc:title>Effects of knockdown of autophagy pathway genes on &lt;em&gt;Caenorhabditis elegans&lt;/em&gt; longevity are highly condition-dependent</dc:title>
+      <dc:identifier>pmid:43152446</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.110620</dc:identifier>
+    </item>
+    <item>
+      <title>Live-cell imaging of cytosolic localization and fate of diverse RNA species</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152178/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1340. doi: 10.1093/nar/gkag1340.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding intracellular trafficking of both therapeutic and native RNAs remains challenging due to limited imaging technologies that preserve RNA structure and function. Here, we introduce Endosomal escape Triggered Nucleic Acid (ETNA) imaging-a versatile method for visualizing fluorophore-labeled RNAs delivered by transfection as a discrete bolus into the cytosol. ETNA enables imaging across a broad range of RNA sizes, including small inhibitory RNAs (siRNAs), transfer RNA (tRNA) fragments, and messenger RNAs (mRNAs), uncovering dynamic features of intracellular RNA trafficking. We show that cytosolic siRNAs progressively accumulate intraluminal of multivesicular bodies (MVBs). Additionally, time-resolved imaging of both sense and antisense siRNA strands reveal distinct dynamics in their localization to AGO2+ compartments, which are spatially separated from MVBs. Furthermore, Förster resonance energy transfer (FRET)-microscopy reveals that MVB-enriched siRNAs are no longer double-stranded. By leveraging ETNA's multiplexing capability, we simultaneously track co-delivered mRNAs and siRNAs to reveal distinct cytosolic diffusion patterns and RNA-induced silencing complex (RISC) engagement dynamics. Finally, we show that tRNA-derived RNA fragments also accumulate in MVBs; however, their subcellular localization is influenced by a single pseudouridine substitution. These findings establish ETNA as a powerful platform for studying intracellular sorting of diverse RNA species and correlate molecular RNA modifications with cell biological properties.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152178/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152178&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1340&gt;10.1093/nar/gkag1340&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152178</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Johanna M Johansson</dc:creator>
+      <dc:creator>Hampus Du Rietz</dc:creator>
+      <dc:creator>Myriam Cerezo-Magaña</dc:creator>
+      <dc:creator>Hampus Hedlund</dc:creator>
+      <dc:creator>Alexandre Germanos</dc:creator>
+      <dc:creator>Cristian Bellodi</dc:creator>
+      <dc:creator>Anders Wittrup</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Live-cell imaging of cytosolic localization and fate of diverse RNA species</dc:title>
+      <dc:identifier>pmid:43152178</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1340</dc:identifier>
+    </item>
+    <item>
+      <title>ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152177/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1318. doi: 10.1093/nar/gkag1318.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Reliable constitutive promoters for non-model bacteria are lacking, resulting in a bottleneck for genetic tool development. Existing computational promoter predictors are trained on model Gammaproteobacteria and degrade on phylogenetically distant or compositionally atypical genomes. Here, we present ProFinder, a computational method that integrates three biologically informed criteria for promoter prediction: a conserved 98-gene constitutive marker panel, an empirically derived intergenic search window, and a 72-motif σ70 motif catalogue built from diverse lineages. From an input bacterial assembly, ProFinder returns a ranked shortlist of putative constitutive promoters. It matches the precision of full-genome classifiers and is more robust to GC extremes. Applied to 56 700 bacterial genomes spanning 149 named phyla, ProFinder returned candidate promoters for 99.998%, delivering a pan-bacterial catalogue of pre-computed constitutive promoter parts to accelerate genetic tool development across the bacterial tree. ProFinder can be accessed at https://services-ab.cs.uni-tuebingen.de/profinder/.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152177/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152177&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1318&gt;10.1093/nar/gkag1318&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152177</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Anupam Gautam</dc:creator>
+      <dc:creator>James W Marsh</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>ProFinder: candidate constitutive promoter prediction across the bacterial tree for genetic tool development in non-model species</dc:title>
+      <dc:identifier>pmid:43152177</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1318</dc:identifier>
+    </item>
+    <item>
+      <title>DNA topological regulation by topoisomerase IIβ-DNA-PK interaction is important for controlled hypoxia-inducible gene expression</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152176/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1330. doi: 10.1093/nar/gkag1330.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Hypoxic stress responses are essential for cellular and organismal survival by coordinating gene regulation across diverse biological pathways, including cell cycle progression and energy metabolism. Here, we show that topoisomerase IIβ (TOP2B) regulates DNA topology and transcription of hypoxia-inducible genes (HIGs) in a DNA-dependent protein kinase (DNA-PK)-dependent manner. Integrated cellular, biochemical, and genomic analyses reveal antagonistic yet correlated activities of TOP2B and DNA-PK in controlling HIG transcription. Under normoxic conditions, TOP2B associates with HIGs and represses transcription by suppressing negative DNA supercoiling formation and chromatin accessibility. Under hypoxic exposure, TOP2B dissociates from HIGs, while DNA-PK and HIF1α are recruited to activate HIGs. Notably, DNA-PK is required for the repressive function of TOP2B: DNA-PK knockout abrogates TOP2B release and activity and elevates the expression of a number of HIGs. Mechanistically, DNA-PK phosphorylates TOP2B at T1403, stimulating its catalytic activity to restrain DNA unwinding and accessibility, thereby suppressing HIG transcription. Collectively, these findings identify a novel role for TOP2B and establish DNA-PK-dependent phosphorylation of TOP2B as a previously unrecognized mechanism that coordinates TOP2B activity with transcriptional states and determines DNA topology to regulate Pol II transcription.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152176/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152176&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1330&gt;10.1093/nar/gkag1330&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152176</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Heeyoun Bunch</dc:creator>
+      <dc:creator>Jihye Park</dc:creator>
+      <dc:creator>Jasper K Solverson</dc:creator>
+      <dc:creator>Jan Kubeš</dc:creator>
+      <dc:creator>Jeongho Lee</dc:creator>
+      <dc:creator>Ji-Seung Yoo</dc:creator>
+      <dc:creator>Huiming Lu</dc:creator>
+      <dc:creator>Jaeyeon Jang</dc:creator>
+      <dc:creator>Young-Ran Yoon</dc:creator>
+      <dc:creator>Jae-Han Jeon</dc:creator>
+      <dc:creator>Inuk Jung</dc:creator>
+      <dc:creator>Stuart K Calderwood</dc:creator>
+      <dc:creator>Keunsoo Kang</dc:creator>
+      <dc:creator>Matthew J Schellenberg</dc:creator>
+      <dc:creator>Anthony J Davis</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>DNA topological regulation by topoisomerase IIβ-DNA-PK interaction is important for controlled hypoxia-inducible gene expression</dc:title>
+      <dc:identifier>pmid:43152176</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1330</dc:identifier>
+    </item>
+    <item>
+      <title>A phosphorylation switch on PrimPol matches its repriming mode to the replication environment</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152175/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1339. doi: 10.1093/nar/gkag1339.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;PrimPol is a primase-polymerase that restarts stalled replication forks by repriming DNA synthesis downstream of obstacles. How cells control when and where repriming occurs is poorly understood. Here, we show that human PrimPol is constitutively phosphorylated at serine 499 (S499) throughout interphase, with ~40% of the protein modified at any one time, and that this modification increases further as cells enter mitosis. We identify CDK1 and CDK9 as S499 kinases and describe an additional mitosis-specific phosphorylation at S504, catalysed by Aurora kinase. Although preventing or mimicking S499 phosphorylation does not compromise genome stability or PrimPol's catalytic activities, it defines two functionally distinct modes of repriming. Unphosphorylated PrimPol reprimes close to the stalled fork and is favoured when single-stranded DNA (ssDNA) is limited, such as in early S phase or when DNA is compacted. In contrast, S499-phosphorylated PrimPol reprimes within extended ssDNA tracts and predominates through the rest of the cell cycle. These modes differentially influence fork speed and restart, making PrimPol repriming available when extensive damage occurs but restricting it when other repair pathways are optimal, such as in mitosis. These findings establish S499 phosphorylation as a key switch that tunes PrimPol's repriming mode to the local replication environment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152175/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152175&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1339&gt;10.1093/nar/gkag1339&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152175</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Laura J Bailey</dc:creator>
+      <dc:creator>Rebecca Teague</dc:creator>
+      <dc:creator>Alice Copsey</dc:creator>
+      <dc:creator>Lewis J Bainbridge</dc:creator>
+      <dc:creator>Vinothini Rajeeve</dc:creator>
+      <dc:creator>Elloise H Stephenson</dc:creator>
+      <dc:creator>Pedro R Cutillas</dc:creator>
+      <dc:creator>Jonathan M G Higgins</dc:creator>
+      <dc:creator>Aidan J Doherty</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>A phosphorylation switch on PrimPol matches its repriming mode to the replication environment</dc:title>
+      <dc:identifier>pmid:43152175</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1339</dc:identifier>
+    </item>
+    <item>
+      <title>Beyond histone binding: how histone modifications translate into nucleosome DNA methylation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152174/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1354. doi: 10.1093/nar/gkag1354.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Histone modifications frequently correlate with genomic patterns of DNA methylation, but how they influence DNMT3A1 activity on nucleosomes remains unclear. We combined steady-state kinetics, nanopore mapping of linker methylation, and nucleosome competition assays using engineered nucleosome substrates. Histone modifications produced only modest differences in catalytic efficiency when substrates were assayed individually. However, disruption of the DNMT3A1 ADD-H3K4me0 interaction redistributed methylation away from nucleosome-proximal linker sites, demonstrating that histone contacts control where DNMT3A1 methylates DNA even when kcat/Km shows little change. In competition, H3K4me0- and H3K36me2-containing nucleosomes were strongly preferred for methylation, whereas H3K27me3 and PRC2 did not alter substrate selection or linker methylation patterns. H2AK119ub1 enhanced UDR-dependent binding but did not increase methylation relative to an unmodified competitor, uncoupling nucleosome affinity from catalytic selection. Binding analyses showed that full-length DNMT3A1 is buffered against disruption of individual contacts, whereas isolated domains and C-terminally truncated constructs remain modification-sensitive, consistent with multivalent avidity. We propose a model wherein differential commitment to catalysis following nucleosome engagement reconciles how modest changes in apparent catalytic efficiency produce robust substrate selectivity. Together, these results highlight interconnected roles of avidity and histone-dependent positioning, while pointing toward a catalytic commitment step as a potential driver of DNMT3A1-mediated chromatin methylation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152174/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152174&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1354&gt;10.1093/nar/gkag1354&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152174</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Drew McDonald</dc:creator>
+      <dc:creator>Emma Sachs</dc:creator>
+      <dc:creator>Talia Rapoport</dc:creator>
+      <dc:creator>Daniel Niizawa</dc:creator>
+      <dc:creator>Manxin Cao</dc:creator>
+      <dc:creator>Nataly Konechne</dc:creator>
+      <dc:creator>Elizabeth Lee</dc:creator>
+      <dc:creator>Norbert Reich</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Beyond histone binding: how histone modifications translate into nucleosome DNA methylation</dc:title>
+      <dc:identifier>pmid:43152174</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1354</dc:identifier>
+    </item>
+    <item>
+      <title>The ω and δ subunits of RNA polymerase control sporulation in Bacillus subtilis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152173/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1300. doi: 10.1093/nar/gkag1300.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The bacterium Bacillus subtilis survives unfavorable conditions by differentiating into spores. Sporulation is driven by spatio-temporal changes in gene expression controlled by RNA polymerase (RNAP) and a cascade of alternative σ factors. Here, we examine the roles of the small, nonessential RNAP subunits ε, δ, and ω. Although single deletions have little effect, loss of δ and ω reduces sporulation by 99%. Transcriptomic analysis reveals downregulation of hundreds of genes, predominantly sporulation-associated, including moderately reduced expression of spo0A-the master regulator of sporulation entry. Furthermore, in vitro analyses show that transcription by alternative factors, σH and σF, is more strongly impaired by loss of δ and ω than transcription by the primary factor σA. Structural, computational, and biochemical approaches then reveal that this difference arises partly due to σA-unique domain 1.1 and the C-terminal domain (CTD) of δ: these domains independently promote association of respective σ factors with RNAP. Consequently, the absence of domain 1.1 from alternative σ factors renders them more reliant on δ CTD. ω likely acts indirectly, modulating overall RNAP flexibility. This contributes to a cascading effect downstream of Spo0A in mutant strain, reshaping the transcriptome, and preventing asymmetric septum formation. Thus, the small RNAP subunits facilitate execution of the sporulation program.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152173/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152173&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1300&gt;10.1093/nar/gkag1300&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152173</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Debora Pospíšilová</dc:creator>
+      <dc:creator>Jiří Pospíšil</dc:creator>
+      <dc:creator>Klára Juříková Mikesková</dc:creator>
+      <dc:creator>Yuan Gao</dc:creator>
+      <dc:creator>Tarek Hilal</dc:creator>
+      <dc:creator>Bernhard Loll</dc:creator>
+      <dc:creator>Dragana Vítovská</dc:creator>
+      <dc:creator>Anna Mária Paliesková</dc:creator>
+      <dc:creator>Radka Holbová</dc:creator>
+      <dc:creator>Jana Moravcová</dc:creator>
+      <dc:creator>Martin Převorovský</dc:creator>
+      <dc:creator>Marek Schwarz</dc:creator>
+      <dc:creator>Ivan Barvík</dc:creator>
+      <dc:creator>Hana Šanderová</dc:creator>
+      <dc:creator>Tomáš Kovaľ</dc:creator>
+      <dc:creator>Táňa Černovec</dc:creator>
+      <dc:creator>Jan Dohnálek</dc:creator>
+      <dc:creator>Markus C Wahl</dc:creator>
+      <dc:creator>Libor Krásný</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>The ω and δ subunits of RNA polymerase control sporulation in Bacillus subtilis</dc:title>
+      <dc:identifier>pmid:43152173</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1300</dc:identifier>
+    </item>
+    <item>
+      <title>Pol η-mediated remodelling of RNA:DNA hybrids enables bypass of transcription-replication conflicts during HU-induced replication stress</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43152172/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1316. doi: 10.1093/nar/gkag1316.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Transcription-replication conflicts (TRCs) and R-loops are prominent sources of replication stress and genome instability. They arise by transcription-replication interference and can be exacerbated by deoxyribonucleotide depletion, such as under hydroxyurea (HU) treatment. Here, we characterize a novel, translesion synthesis-independent role of DNA polymerase η (pol η) during HU-induced replication stress in Saccharomyces cerevisiae. Genome-wide analyses reveal that, during HU-challenged S phase, pol η accumulates preferentially at regions that are concurrently transcribed and actively replicating, and its activity becomes toxic in the absence of RNase H enzymes. This replication-associated enrichment is independent of the relative orientation of transcription and replication. pol η-dependent toxicity is prevented by overexpression of Sen1 or RNase H1, which promote RNA:DNA hybrids resolution, and by inhibition of transcriptional elongation with cordycepin. Together, these findings support a model in which the RNA-extension capacity of pol η contributes to the handling or bypass of intermediates generated by TRCs under HU-induced replication stress. In the absence of RNase H activities, the resulting RNA:DNA hybrids persist, leading to sustained activation of the DNA damage checkpoint, persistent stress, and ultimately cell death.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43152172/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261208153022&amp;v=2.20.2"&gt;43152172&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1316&gt;10.1093/nar/gkag1316&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43152172</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lavinia Grasso</dc:creator>
+      <dc:creator>Elena Galati</dc:creator>
+      <dc:creator>Giulia M Nava</dc:creator>
+      <dc:creator>Lorenzo Atzeni</dc:creator>
+      <dc:creator>Roberto Quadri</dc:creator>
+      <dc:creator>Marco Bernasconi</dc:creator>
+      <dc:creator>Stefano G Manzo</dc:creator>
+      <dc:creator>Walter Carotenuto</dc:creator>
+      <dc:creator>Ankita Chakraborty</dc:creator>
+      <dc:creator>Grant W Brown</dc:creator>
+      <dc:creator>Federico Zambelli</dc:creator>
+      <dc:creator>Marco Muzi-Falconi</dc:creator>
+      <dc:creator>Federico Lazzaro</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Pol η-mediated remodelling of RNA:DNA hybrids enables bypass of transcription-replication conflicts during HU-induced replication stress</dc:title>
+      <dc:identifier>pmid:43152172</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1316</dc:identifier>
     </item>
   </channel>
 </rss>
