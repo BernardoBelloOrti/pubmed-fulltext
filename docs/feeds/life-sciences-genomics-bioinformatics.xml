@@ -2,326 +2,326 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261209063140&amp;utm_source=Other&amp;utm_campaign=pubmed-2&amp;utm_medium=rss&amp;v=2.20.2</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;ff=20261209221040&amp;fc=20260827042103</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261209063140&amp;utm_source=Other&amp;utm_campaign=pubmed-2&amp;utm_medium=rss&amp;v=2.20.2" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;ff=20261209221040&amp;fc=20260827042103" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:31:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:10:41 +0000</lastBuildDate>
     <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155711/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Genome Biol&lt;/b&gt;. 2026 Dec 8;27(1):391. doi: 10.1186/s13059-026-04342-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Spatial transcriptomics enables mapping of disease-associated molecular processes within tissues. We develop STEAM (Spatial Trait Enrichment Analysis with perMutation testing), a permutation-based framework integrating genetically implicated disease genes with spatial transcriptomic data. Across 31 human and mouse datasets spanning eight organs and 32 diseases, STEAM identifies trait-enriched structures and spatially coexpressed disease-gene subsets, recovers known biology, and reveals novel disease-associated niches. Integration with single-cell datasets demonstrates complementary insights into disease-relevant tissue organization. STEAM also enables the spatial prioritization of drug targets for repurposing. The STEAM R package provides a robust, generalizable framework for mapping trait-relevant tissue structures and cell types.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155711/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155711&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s13059-026-04342-1&gt;10.1186/s13059-026-04342-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155711</guid>
+      <title>Peripheral demyelination causes axon swelling resolved by macrophages, not remyelination</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Biol&lt;/b&gt;. 2026 Dec 9;24(12):e3004146. doi: 10.1371/journal.pbio.3004146. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;In the peripheral nervous system, myelinating Schwann cells wrap axons to support rapid propagation of signals for sensation and motor control. In demyelinating neuropathies such as Guillain-Barré Syndrome, peripheral myelin is broken down, and remyelination by injured Schwann cells is impaired. However, mechanisms of Schwann cell-specific damage and remyelination are poorly understood, as most models use widespread nerve injury to examine regeneration. We therefore developed a larval zebrafish system for primary Schwann cell damage via stably expressing mCherry-tagged bacterial nitroreductase 2.0 (NTR2.0) in mature myelinating glia, whereby treatment with the prodrug ronidazole (RDZ) leads to dose-dependent peripheral demyelination. Withdrawal of RDZ, preventing further demyelination, allowed ErbB receptor-mediated remyelination by Schwann cells. To assess how demyelination and remyelination affected associated axons, we sparsely labeled peripheral neurons and observed axon swellings with peak demyelination, suggesting that demyelination itself causes axon damage. Surprisingly, these swellings resolved over time independent of Schwann cell number and remyelination. To identify factors affecting demyelination-induced axon damage, we inhibited macrophage recruitment and observed persistent axon swellings, suggesting that macrophages do not cause axon swellings, but are required for their resolution. In summary, we present a new tunable system to study demyelination and remyelination in the zebrafish peripheral nervous system and find that macrophages, but not remyelination, resolve demyelination-driven axonal damage.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159519&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pbio.3004146&gt;10.1371/journal.pbio.3004146&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159519</guid>
       <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Linda Kvastad</dc:creator>
-      <dc:creator>Aaron Kollotzek</dc:creator>
-      <dc:creator>Rasool Saghaleyni</dc:creator>
-      <dc:creator>Chih-Fan Chang</dc:creator>
-      <dc:creator>Tianze Cao</dc:creator>
-      <dc:creator>Tuuli Lappalainen</dc:creator>
+      <dc:creator>Sarah C Petersen</dc:creator>
+      <dc:creator>Eleonora Scalia</dc:creator>
+      <dc:creator>Marcus Keatinge</dc:creator>
+      <dc:creator>Jenea M Bin</dc:creator>
+      <dc:creator>Maria A Eichel-Vogel</dc:creator>
+      <dc:creator>Katy L H Marshall-Phelps</dc:creator>
+      <dc:creator>Rafael G Almeida</dc:creator>
+      <dc:creator>Daniel Y H Soong</dc:creator>
+      <dc:creator>David A Lyons</dc:creator>
       <dc:date>2026-12-09</dc:date>
-      <dc:source>Genome biology</dc:source>
-      <dc:title>STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits</dc:title>
-      <dc:identifier>pmid:43155711</dc:identifier>
-      <dc:identifier>doi:10.1186/s13059-026-04342-1</dc:identifier>
+      <dc:source>PLoS biology</dc:source>
+      <dc:title>Peripheral demyelination causes axon swelling resolved by macrophages, not remyelination</dc:title>
+      <dc:identifier>pmid:43159519</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pbio.3004146</dc:identifier>
     </item>
     <item>
-      <title>Cophylogenetic inference of virus-host interactions using CoEvoLink</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43154798/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Genome Res&lt;/b&gt;. 2026 Dec 8:gr.282195.126. doi: 10.1101/gr.282195.126. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Advances in metagenomics have expanded viral discovery, revealing vast diversity across Earth's virosphere. Yet most virus-host interactions, which viruses infect which hosts, remain unrecorded. Identifying these interactions is essential for anticipating zoonotic spillover and advancing applications such as bacteriophage therapy. However, the diversity of viruses and hosts makes experimental mapping infeasible, motivating computational approaches. Most existing methods rely on supervised learning with sequence-derived features, such as codon usage bias or &lt;i&gt;k&lt;/i&gt;-mer frequencies, and do not model the coevolutionary processes that shape virus-host interactions. We introduce CoEvoLink, a framework for predicting virus-host interactions that integrates sequence-based evidence with phylogenetic signal by modeling the viral and host coevolutionary histories. CoEvoLink infers likely but unobserved interactions by minimizing the evolutionary events required to explain them, yielding the most parsimonious interactions under a coevolutionary model. This generalizes classical maximum parsimony, typically defined on a single phylogeny, to virus and host phylogenies jointly. We incorporate sequence-based information by assigning each potential interaction a cost reflecting its likelihood from genomic features. By connecting parsimony on interaction matrices to maximum parsimony on phylogenetic networks, we derive a polynomial-time algorithm that balances parsimony with sequence-derived cost. We demonstrate CoEvoLink's effectiveness on simulated data under diverse coevolutionary models. Using CoEvoLink, we identify putative bat hosts of betacoronaviruses not yet cataloged in the VIRION database. On a metagenomic benchmark, CoEvoLink improves existing phage-host prediction tools using cophylogenetic information.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43154798/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43154798&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1101/gr.282195.126&gt;10.1101/gr.282195.126&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43154798</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Md Zarzees Uddin Shah Chowdhury</dc:creator>
-      <dc:creator>T M Murali</dc:creator>
-      <dc:creator>Palash Sashittal</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Genome research</dc:source>
-      <dc:title>Cophylogenetic inference of virus-host interactions using CoEvoLink</dc:title>
-      <dc:identifier>pmid:43154798</dc:identifier>
-      <dc:identifier>doi:10.1101/gr.282195.126</dc:identifier>
+      <title>Dynamic binding to proteoglycans in airway epithelium drives SARS-CoV-2 evolution</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159512/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Biol&lt;/b&gt;. 2026 Dec 9;24(12):e3004145. doi: 10.1371/journal.pbio.3004145. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Diverse viruses have explored ubiquitously expressed proteoglycans as attachment factors for cell entry, leading to tropism expansion. SARS-CoV-2 has evolved multiple positively charged residues over the course of the pandemic, some of which coincide with the heparan sulfate (HS) binding site on spike, including a pocket at N354 that is modified by the K356T mutation via N354-linked glycosylation. Convergent evolution at K356T has occurred across the global SARS-CoV-2 phylogeny. BA.2.86 subvariants have dominated globally for 3 years and therefore BA.2.86 must have critical features for adaptation to infection and transmission. Here we found that despite a more rapid and pronounced replication than early VOCs, Omicron BA.2.86 (bearing K356T) has become susceptible to trapping by surface proteoglycans in the airway epithelium due to higher spike-HS binding affinity, thereby limiting infection. K356T spike synergises with ACE2 binding and augments virus entry in low-ACE2 expressing cells. However, when ACE2 is abundant, HS becomes inhibitory; this is mitigated by rapid TMPRSS2-dependent fusion of viral and cell membranes during entry through K356T. Our study reveals context-dependent roles of HS in orchestrating the intricate interplay between viral glycoprotein and proteinaceous receptors that together dictate entry efficiency, tissue tropism and potentially human-to-human transmission.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159512/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159512&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pbio.3004145&gt;10.1371/journal.pbio.3004145&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159512</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Bo Meng</dc:creator>
+      <dc:creator>Pan Liu</dc:creator>
+      <dc:creator>Mazharul Altaf</dc:creator>
+      <dc:creator>Wenrui Guo</dc:creator>
+      <dc:creator>Mark Tsz Kin Cheng</dc:creator>
+      <dc:creator>Sathuwarman Raveenthiraraj</dc:creator>
+      <dc:creator>Alice Chernaik</dc:creator>
+      <dc:creator>Tomokazu Tamura</dc:creator>
+      <dc:creator>Takasuke Fukuhara</dc:creator>
+      <dc:creator>Frank McCaughan</dc:creator>
+      <dc:creator>Xiangxi Wang</dc:creator>
+      <dc:creator>Ravindra K Gupta</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>PLoS biology</dc:source>
+      <dc:title>Dynamic binding to proteoglycans in airway epithelium drives SARS-CoV-2 evolution</dc:title>
+      <dc:identifier>pmid:43159512</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pbio.3004145</dc:identifier>
     </item>
     <item>
-      <title>Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155423/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 8:btag911. doi: 10.1093/bioinformatics/btag911. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Reference atlases generated by single-cell RNA sequencing (scRNA-seq) provide rich cell-type information for interpreting single-cell chromatin accessibility sequencing (scATAC-seq) data. However, transferring annotations from scRNA-seq to scATAC-seq remains challenging due to their differences in feature space, data sparsity, and regulatory signal structure.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We present scHetGTL, a relation-aware heterogeneous graph learning framework for cell-type label transfer from scRNA-seq to scATAC-seq. By representing scRNA-seq and scATAC-seq cells as distinct node types and explicitly modeling intra-modality and inter-modality relations within a heterogeneous graph, scHetGTL learns cell representations that preserve modality-specific neighborhood organization and capture cross-omics correspondences. Across multiple benchmark datasets, scHetGTL achieves consistently strong label-transfer performance compared with state-of-the-art methods in closed-set annotation tasks. In open-set settings, scHetGTL improves the discrimination of reference-absent target cell types and achieves the highest performance among the compared methods. In a human glioblastoma application, scHetGTL resolves major malignant and non-malignant cell populations from scATAC-seq data and supports the characterization of OPC-like and AC-like malignant-state differences in chromatin accessibility and gene activity. These results suggest that explicit heterogeneous-relation modeling provides robust and biologically informative cross-modal annotation of single-cell chromatin accessibility data.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY: The source code of scHetGTL is publicly available at https://github.com/zhyu-lab/schetgtl and https://doi.org/10.5281/zenodo.23854846.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155423/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155423&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag911&gt;10.1093/bioinformatics/btag911&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155423</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zhenghao Guo</dc:creator>
-      <dc:creator>Xinyu Du</dc:creator>
-      <dc:creator>Yaowei Cao</dc:creator>
-      <dc:creator>Junlei Zhou</dc:creator>
-      <dc:creator>Fangyuan Shi</dc:creator>
-      <dc:creator>Fang Du</dc:creator>
-      <dc:creator>Zhenhua Yu</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Bioinformatics (Oxford, England)</dc:source>
-      <dc:title>Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL</dc:title>
-      <dc:identifier>pmid:43155423</dc:identifier>
-      <dc:identifier>doi:10.1093/bioinformatics/btag911</dc:identifier>
+      <title>Toward high-resolution hyperpolarized NMR on benchtops</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159511/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaek9992. doi: 10.1126/sciadv.aek9992. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The performance of nuclear magnetic resonance (NMR) is conventionally tied to magnetic field strength: Economical low-field benchtop spectrometers forfeit both sensitivity and resolution. Dissolution dynamic nuclear polarization (DDNP) restores sensitivity on a benchtop but leaves resolution untouched because the small chemical-shift dispersion keeps enhanced signals overlapped. Parametric (matrix pencil) reconstruction could recover resolution, yet it has remained a specialist tool because it demands a signal-to-noise ratio (SNR) that thermal polarization often cannot reach. Hyperpolarization supplies this precondition, delivering in a single shot the high-SNR regime the reconstruction requires. Exploiting this mutual dependence, we obtain &lt;sup&gt;1&lt;/sup&gt;H, &lt;sup&gt;13&lt;/sup&gt;C, and &lt;sup&gt;31&lt;/sup&gt;P spectra on benchtop instruments (42 to 60 megahertz) with enhancements up to 30,000-fold and clearly resolved resonances despite native low-field overlap. This enables applications previously out of reach at low field, from hyperpolarized-water-mediated NMR to real-time &lt;sup&gt;31&lt;/sup&gt;P monitoring of calcium phosphate nucleation. We thus show that DDNP's signal enhancement can be spent on resolution as well.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159511/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159511&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aek9992&gt;10.1126/sciadv.aek9992&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159511</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Christopher Pötzl</dc:creator>
+      <dc:creator>Mehdi Soussi-Therond</dc:creator>
+      <dc:creator>Federico Faglia</dc:creator>
+      <dc:creator>Elias Huber</dc:creator>
+      <dc:creator>Ertan Turhan</dc:creator>
+      <dc:creator>Milan Zachrdla</dc:creator>
+      <dc:creator>Dennis Kurzbach</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Toward high-resolution hyperpolarized NMR on benchtops</dc:title>
+      <dc:identifier>pmid:43159511</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aek9992</dc:identifier>
     </item>
     <item>
-      <title>Therapeutic vulnerabilities in murine models of homologous recombination deficient pancreatic cancer</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155274/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 8. doi: 10.1038/s44319-026-01042-6. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Pancreatic cancer is characterized by mutations in the KRAS, TP53, CDKN2A and SMAD4 genes, however, lower frequency mutations are observed in some patients and may represent actionable therapeutic targets. For example, PARP inhibitors have shown efficacy in tumors harboring BRCA mutations, leading to the hypothesis that mutations in genes involved in homologous recombination, other than BRCA1/2, may sensitize to these inhibitors. Here, we generate and characterize genetically engineered pancreatic cancer mouse models harboring deletion of Atm or Brca1 and investigate responses to targeted therapies. Loss of Atm or Brca1 results in homologous recombination deficiency and accelerated tumor progression. PARP inhibition extends the survival of tumor-bearing BRCA1-deficient mice, but not ATM-deficient mice, which are more susceptible to ATR inhibition. BRCA1-deficient tumors display immune enrichment compared with ATM-deficient tumors, however, immune checkpoint blockade alone, or in combination with PARP inhibition, is ineffective. In contrast, ATR inhibition enhances the efficacy of immunotherapy in ATM-deficient tumor-bearing mice. Our data suggest that pancreatic cancers with homologous recombination deficiency are heterogeneous, with distinct microenvironment composition and differential sensitivities to therapies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155274/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155274&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01042-6&gt;10.1038/s44319-026-01042-6&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155274</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mathias Tesson</dc:creator>
-      <dc:creator>Peter Repiscak</dc:creator>
-      <dc:creator>Kay Kong</dc:creator>
-      <dc:creator>Aldo Bader</dc:creator>
-      <dc:creator>Saadia A Karim</dc:creator>
-      <dc:creator>Charles Dunlop</dc:creator>
-      <dc:creator>Aaron Smith</dc:creator>
-      <dc:creator>Craig Nourse</dc:creator>
-      <dc:creator>Youhani Samarakoon</dc:creator>
-      <dc:creator>Tara Lorimer</dc:creator>
-      <dc:creator>Amy L Shergold</dc:creator>
-      <dc:creator>Silvia Martinelli</dc:creator>
-      <dc:creator>Kara Luckett</dc:creator>
-      <dc:creator>Fiona Ballantyne</dc:creator>
-      <dc:creator>Catherine Ficken</dc:creator>
-      <dc:creator>Lynn McGarry</dc:creator>
-      <dc:creator>Jose Roberto Bermúdez-Barrientos</dc:creator>
-      <dc:creator>Gemma Thomson</dc:creator>
-      <dc:creator>Colin Nixon</dc:creator>
-      <dc:creator>Leah Officer-Jones</dc:creator>
-      <dc:creator>Crispin J Miller</dc:creator>
-      <dc:creator>Martin Bushell</dc:creator>
-      <dc:creator>John Le Quesne</dc:creator>
-      <dc:creator>Simon T Barry</dc:creator>
-      <dc:creator>Duncan I Jodrell</dc:creator>
-      <dc:creator>Edward W Roberts</dc:creator>
-      <dc:creator>Jennifer P Morton</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>EMBO reports</dc:source>
-      <dc:title>Therapeutic vulnerabilities in murine models of homologous recombination deficient pancreatic cancer</dc:title>
-      <dc:identifier>pmid:43155274</dc:identifier>
-      <dc:identifier>doi:10.1038/s44319-026-01042-6</dc:identifier>
+      <title>A chemical landscape of fear shapes genotype-specific diel vertical migration in &lt;em&gt;Daphnia&lt;/em&gt;</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159510/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaeh9906. doi: 10.1126/sciadv.aeh9906. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding how prey perceive and respond to predation risk remains a central challenge in ecology. In aquatic systems, this risk is often communicated through chemical cues released by predators, but it has never been measured directly. In lakes, fish are major predators of the microcrustacean &lt;i&gt;Daphnia&lt;/i&gt;, and the fish-derived bile salt 5α-cyprinol sulfate (CPS) has been shown to induce diel vertical migration (DVM) as predator-avoidance behavior in &lt;i&gt;Daphnia&lt;/i&gt;. By mapping CPS concentrations across depth and time in a lake and simultaneously quantifying the vertical distribution of &lt;i&gt;Daphnia&lt;/i&gt;, we reveal pronounced seasonal and diel variation in perceived predation risk and show that shifts in vertical position correspond to changes in CPS concentrations. Laboratory experiments further show that &lt;i&gt;Daphnia&lt;/i&gt; genotypes from the same lake differ strongly in the CPS levels required to trigger DVM, and these thresholds match CPS concentrations observed in the lake. Together, these findings show that environmental variation in a chemically identified predator cue is associated with diel changes in prey distribution and can generate genotype-specific behavioral responses. Our results establish a chemical approach to quantifying the landscape of fear and show how predator-derived chemical signals shape prey movement and ecosystem dynamics.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159510/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159510&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeh9906&gt;10.1126/sciadv.aeh9906&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159510</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Johanna Ahlers</dc:creator>
+      <dc:creator>Maria Stockenreiter</dc:creator>
+      <dc:creator>Jonas Lange</dc:creator>
+      <dc:creator>Eric von Elert</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>A chemical landscape of fear shapes genotype-specific diel vertical migration in &lt;em&gt;Daphnia&lt;/em&gt;</dc:title>
+      <dc:identifier>pmid:43159510</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeh9906</dc:identifier>
     </item>
     <item>
-      <title>Age- and sex-dependence of associations between the human gut microbiome and kidney function</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155130/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 8;9(1):1623. doi: 10.1038/s42003-026-11088-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Chronic kidney disease affects 10% of adults worldwide. While a potential role for the gut microbiome in kidney health is increasingly recognized, the incidence and progression of decline in kidney function show sex disparities, and the sex-specific impact of the gut microbiome on kidney health over life course has not been investigated. Here we show, in 7,168 participants from the Dutch Microbiome Project, that 145 microbial species and 162 functional pathways significantly associated with kidney parameters. Notable pathways included those involved in the biosynthesis of purine nucleotides, proteinogenic amino acids and vitamins. Sex-stratified analysis identified sex-dependent associations with kidney function for 25 bacterial species and 51 functional pathways, with most associations specific to females. We also uncovered age-dependent sex differences for 6 bacterial species and 11 functional pathways. In particular, vitamin synthesis-related pathways were significantly associated with kidney function in younger females. Together, gut microbiota and kidney function show age- and sex-dependent associations that offer insights into the complex relationship between the gut microbiome and the sex-specific trajectory of kidney health.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155130/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155130&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11088-w&gt;10.1038/s42003-026-11088-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155130</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jiqiu Wu</dc:creator>
-      <dc:creator>Jiafei Wu</dc:creator>
-      <dc:creator>Sergio Andreu-Sánchez</dc:creator>
-      <dc:creator>Rinse K Weersma</dc:creator>
-      <dc:creator>Alexandra Zhernakova</dc:creator>
-      <dc:creator>Nine V A M Knoers</dc:creator>
-      <dc:creator>Jingyuan Fu</dc:creator>
-      <dc:creator>Daoming Wang</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Age- and sex-dependence of associations between the human gut microbiome and kidney function</dc:title>
-      <dc:identifier>pmid:43155130</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-11088-w</dc:identifier>
+      <title>Chemical diversity promotes ecosystem function in freshwater ecosystems</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159509/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaef1933. doi: 10.1126/sciadv.aef1933. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Nature benefits people in many ways that rely on how microorganisms and abiotic processes interact with organic matter to influence ecosystem function (EF). Despite many studies evaluating how biodiversity affects EF, most variation in EF remains unexplained. Here, we tested how the variety of organic compounds in the environment, termed chemodiversity, influences EF. Using laboratory experiments and a 101-lake survey spanning Europe, we found that chemodiversity consistently explained variation in multiple functions related to carbon cycling and ecosystem metabolism. Biodiversity was comparatively as important as chemodiversity but only when considering the functional diversity of species, highlighting the importance of trait-based metrics for EF. We attributed positive chemodiversity-ecosystem multifunctionality relationships to the accumulation of compounds that could be biochemically transformed in more diverse ways at higher chemodiversity. These findings position chemodiversity as complementary to our biodiversity-centric understanding of EF and suggest that chemodiversity can help sustain the benefits that nature delivers to people.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159509/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159509&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aef1933&gt;10.1126/sciadv.aef1933&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159509</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jeremy A Fonvielle</dc:creator>
+      <dc:creator>Sarah R Sandor</dc:creator>
+      <dc:creator>Thorsten Dittmar</dc:creator>
+      <dc:creator>Andrew J Tanentzap</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Chemical diversity promotes ecosystem function in freshwater ecosystems</dc:title>
+      <dc:identifier>pmid:43159509</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aef1933</dc:identifier>
     </item>
     <item>
-      <title>Climate-impact science still has an internal-variability blind spot</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155126/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 8;17(1):12303. doi: 10.1038/s41467-026-80535-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Large climate-model ensembles with slightly different starting conditions show that internal climate variability is an irreducible uncertainty that no single simulation can capture. Climate-impact science has not yet absorbed that lesson. Here, we argue that this blind spot matters most where impacts are defined, at thresholds, in multi-month sequences and in compound coincidences, because impact systems are non-linear filters that amplify internal variability rather than average it out. Internal variability in an impact therefore cannot be inferred from that in its climate driver alone. Hence, we argue that large ensembles must be run through impact models, not only at the climate-model level.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155126/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155126&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80535-3&gt;10.1038/s41467-026-80535-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155126</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Benjamin Poschlod</dc:creator>
-      <dc:creator>Simon Michael Papalexiou</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Climate-impact science still has an internal-variability blind spot</dc:title>
-      <dc:identifier>pmid:43155126</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80535-3</dc:identifier>
+      <title>Spatial liquid-metal programming in single fibers for junction-free electronic textiles</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159508/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaek3971. doi: 10.1126/sciadv.aek3971. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Electronic textiles require functional regions and compliant interconnects under body motion, yet these are typically fabricated separately and joined through mechanically vulnerable interfaces. Here, we report spatial liquid-metal programming in single composite fibers for junction-free electronic textiles. The fibers contain gallium-based liquid-metal droplets embedded in a polyurethane core and enclosed by an insulating polyurethane shell. Localized prestrain ruptures selected droplet oxide skins and drives coalescence, converting stiff, electromechanically responsive regions into compliant conductors to create functional and interconnect segments within one continuous filament. Resistivity measurements, electron microscopy and in situ micro-computed tomography reveal the transition from isolated droplets to connected liquid-metal domains. Sequential solid-to-fluid simulations link oxide fracture and liquid-core coalescence to macroscopic mechanical-state evolution. Surface-energy theory explains the resulting switch from reinforcement to softening, yielding up to a 9.23-fold modulus contrast. Embroidered textiles demonstrate anti-interference tactile sensing, region-selective heating, and motion-tolerant near-field communication, validating mechanically reliable integration of functional and interconnect regions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159508/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159508&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aek3971&gt;10.1126/sciadv.aek3971&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159508</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xiangyang Qu</dc:creator>
+      <dc:creator>Ruozhang Li</dc:creator>
+      <dc:creator>Jiale Song</dc:creator>
+      <dc:creator>Changhong Linghu</dc:creator>
+      <dc:creator>Shiyan Chen</dc:creator>
+      <dc:creator>Huaping Wang</dc:creator>
+      <dc:creator>Yiliang Lin</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Spatial liquid-metal programming in single fibers for junction-free electronic textiles</dc:title>
+      <dc:identifier>pmid:43159508</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aek3971</dc:identifier>
     </item>
     <item>
-      <title>Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155122/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 8;17(1):12306. doi: 10.1038/s41467-026-80636-z.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155122/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155122&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80636-z&gt;10.1038/s41467-026-80636-z&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155122</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Wei Wang</dc:creator>
-      <dc:creator>Ying Xu</dc:creator>
-      <dc:creator>Zehou Li</dc:creator>
-      <dc:creator>De Liu</dc:creator>
-      <dc:creator>Ke Ma</dc:creator>
-      <dc:creator>Rui Wang</dc:creator>
-      <dc:creator>Rong Chen</dc:creator>
-      <dc:creator>Bo Shu</dc:creator>
-      <dc:creator>Xiaoman Sun</dc:creator>
-      <dc:creator>Yue Liu</dc:creator>
-      <dc:creator>Xianliang Ke</dc:creator>
-      <dc:creator>Shuijun Zhang</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development</dc:title>
-      <dc:identifier>pmid:43155122</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80636-z</dc:identifier>
+      <title>Fear the smell: Calculating survival risk in lake ecosystems</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159507/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaeo3711. doi: 10.1126/sciadv.aeo3711. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;&lt;i&gt;Daphnia&lt;/i&gt;, tiny grazers in lake ecosystems, evaluate their survival risk using a spatial/temporal chemical "landscape of fear" left behind by their predators.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159507/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159507&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeo3711&gt;10.1126/sciadv.aeo3711&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159507</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Nelson G Hairston</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Fear the smell: Calculating survival risk in lake ecosystems</dc:title>
+      <dc:identifier>pmid:43159507</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeo3711</dc:identifier>
     </item>
     <item>
-      <title>Neuraminidase and secretory pathway stress converge to remodel host glycosylation during influenza A virus infection</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155121/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Aug 27;9(1):1661. doi: 10.1038/s42003-026-10759-y.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Glycosylation is critical for viral-host cell interactions in influenza A virus (IAV) infection, but we lack a comprehensive understanding of how IAV infection shapes the host glycoproteome. Here, we performed liquid chromatography-tandem mass spectrometry (LC-MS/MS) proteomic, glycomic, and glycoproteomic characterisation of the dynamic subcellular responses to an in vitro time course infection of human A549 cells. IAV infection resulted in only modest changes to the subcellular proteome, but robust and significant changes to the host secreted and organelle glycome and glycoproteome. Infection caused reductions in sialylation across the N- and O-glyco(proteo)me; increased oligomannose, paucimannose, and phosphorylated glycans; and shorter hybrid/complex glycans. Desialylation was greater when glycans were fucosylated; for sialic acid linked α2,3 or on the α3 arm; on larger, complex glycans; and on proteins likely to be more accessible to IAV neuraminidase (NA). Subtle activation of the unfolded protein response in infection was associated with a doubling of oligomannose N-glycosylation. Glycans were shorter in infection, implicating IAV-induced disruption of Golgi glycoprotein flux as a mechanism that reduces host glycoprotein sialylation and promotes virion release, independent of NA activity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155121/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155121&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10759-y&gt;10.1038/s42003-026-10759-y&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155121</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kyle L Macauslane</dc:creator>
-      <dc:creator>Cassandra L Pegg</dc:creator>
-      <dc:creator>Joy Seitanidou</dc:creator>
-      <dc:creator>Georgina McCallum</dc:creator>
-      <dc:creator>Lauren E Steele</dc:creator>
-      <dc:creator>Melanie Wu</dc:creator>
-      <dc:creator>Julian D J Sng</dc:creator>
-      <dc:creator>Ellesandra C Noye</dc:creator>
-      <dc:creator>Merrina Anugraham</dc:creator>
-      <dc:creator>Daniel Kolarich</dc:creator>
-      <dc:creator>Kirsty R Short</dc:creator>
-      <dc:creator>Benjamin L Schulz</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Neuraminidase and secretory pathway stress converge to remodel host glycosylation during influenza A virus infection</dc:title>
-      <dc:identifier>pmid:43155121</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10759-y</dc:identifier>
+      <title>Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159506/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaek9997. doi: 10.1126/sciadv.aek9997. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Fabricating covalent organic framework (COF) nanosheets with subnanometer pores for membrane assembly is essential in efficient desalination, and the most common approach follows outside-to-inside construction strategy by first forming COF with nanometer pores then decreasing the pore size to subnanometer scale. Here, an inside-to-outside construction strategy is proposed to construct COF nanosheets with subnanometer pores, whereby cyclodextrin (CD) with intrinsic subnanometer pore is used as scaffold to enable the outward growth of COF nanosheets for the subsequent membrane assembly. The CD-scaffolded COF membrane acquires an effective pore size of 0.57 nanometers and a NaCl rejection of &amp;gt;95%, outperforming the membrane without CD scaffolding. Meanwhile, the membrane acquires water flux of 18 liters per square meter per hour at 2.0 bar, superior chlorine resistance, long-term stability, and excellent desalination performance with South China Sea seawater. This study opens an avenue to synthesizing materials with subnanometer pores for diverse applications.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159506/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159506&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aek9997&gt;10.1126/sciadv.aek9997&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159506</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xiaocui Wei</dc:creator>
+      <dc:creator>Yanan Liu</dc:creator>
+      <dc:creator>Shen Li</dc:creator>
+      <dc:creator>Fu Zhao</dc:creator>
+      <dc:creator>Tingyuan Wang</dc:creator>
+      <dc:creator>Fenglong Dai</dc:creator>
+      <dc:creator>Chunjia Wang</dc:creator>
+      <dc:creator>Chunyang Fan</dc:creator>
+      <dc:creator>Yuhan Wang</dc:creator>
+      <dc:creator>Zhongyi Jiang</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination</dc:title>
+      <dc:identifier>pmid:43159506</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aek9997</dc:identifier>
     </item>
     <item>
-      <title>Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155117/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 8;17(1):12310. doi: 10.1038/s41467-026-80501-z.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155117/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155117&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80501-z&gt;10.1038/s41467-026-80501-z&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155117</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Edmund Q L Shen</dc:creator>
-      <dc:creator>Stephane Mpinda</dc:creator>
-      <dc:creator>Llang Maama</dc:creator>
-      <dc:creator>Meseret Tamirat</dc:creator>
-      <dc:creator>Phate Sebakeng</dc:creator>
-      <dc:creator>Lawrence Oyewusi</dc:creator>
-      <dc:creator>Allison LaHood</dc:creator>
-      <dc:creator>Letizia Trevisi</dc:creator>
-      <dc:creator>Matthew Romo</dc:creator>
-      <dc:creator>Elna Osso</dc:creator>
-      <dc:creator>Michael L Rich</dc:creator>
-      <dc:creator>Carole D Mitnick</dc:creator>
-      <dc:creator>Kwonjune Justin Seung</dc:creator>
-      <dc:creator>Molly F Franke</dc:creator>
-      <dc:creator>Mikanda K Kunda</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB</dc:title>
-      <dc:identifier>pmid:43155117</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80501-z</dc:identifier>
+      <title>Endocrine engineering generates superprecocious surrogate recipients for rapid generation turnover</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159505/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaek4466. doi: 10.1126/sciadv.aek4466. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Generation interval is a fundamental constraint on genetic improvement because reducing it generally requires earlier sexual maturation, which is often accompanied by undesirable trade-offs. Here, we overcome this limitation by combining endocrine engineering with surrogate broodstock technology. We generated transgenic rainbow trout constitutively expressing a follicle-stimulating hormone (&lt;i&gt;fsh&lt;/i&gt;) gene, resulting in functional sperm production at 6 months instead of the normal 2 years. Following transplantation of donor germ cells into these superprecocious recipients, donor-derived functional sperm were obtained within 6 months from both rainbow trout and Chinook salmon, whereas the latter normally requires 3 to 7 years to reach sexual maturity. Donor-derived offspring retained normal immature phenotypes, demonstrating that accelerated generation turnover can be achieved without transmitting precocious maturation to breeding population. Our findings demonstrate that endocrine engineering can substantially overcome the species-specific minimum age at first maturation, establishing a platform for accelerating germline engineering and selective breeding.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159505/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159505&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aek4466&gt;10.1126/sciadv.aek4466&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159505</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Natsuko Moriya</dc:creator>
+      <dc:creator>Tetsuro Morita</dc:creator>
+      <dc:creator>Misako Miwa</dc:creator>
+      <dc:creator>Goro Yoshizaki</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Endocrine engineering generates superprecocious surrogate recipients for rapid generation turnover</dc:title>
+      <dc:identifier>pmid:43159505</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aek4466</dc:identifier>
     </item>
     <item>
-      <title>Transdiagnostic connectome-based predictive modeling reveals networks jointly linked to subjective clinical symptoms and cognition</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155114/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Aug 27;9(1):1662. doi: 10.1038/s42003-026-10822-8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;While disordered brain circuits should manifest in psychiatric symptoms and cognitive deficits, how they jointly impact multiple behaviors remains poorly understood. Connectome-based predictive (CPM) modeling can identify functional networks associated with specific behavioral measures. The derived networks provide evidence of where an individual's disordered circuits are, and prediction strength indexes network modeling accuracy. Here, we used CPM to predict a broad range of self-reported clinical and objective cognitive measures in a large, transdiagnostic sample with extensive fMRI data (n = 317). Prediction performance varies substantially across instruments, with cognitive tests yielding stronger models than clinical measures (p &amp;lt; 0.001). To test whether circuits underlying cognitive deficits associated with symptomatology reside in regions where networks overlap, we constructed predictive models using these sparsely shared circuits. They strongly predict cognitive performance and are primarily localized within the frontoparietal network and between the frontoparietal and default mode networks. These findings demonstrate that constraining predictive models to features shared between multiple phenotypes in training data can improve network localization precision.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155114/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155114&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10822-8&gt;10.1038/s42003-026-10822-8&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155114</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Alexander J Simon</dc:creator>
-      <dc:creator>Anja Samardzija</dc:creator>
-      <dc:creator>Santino Iannone</dc:creator>
-      <dc:creator>Flor Parra</dc:creator>
-      <dc:creator>Saloni Mehta</dc:creator>
-      <dc:creator>Fuyuze Tokoglu</dc:creator>
-      <dc:creator>Maolin Qiu</dc:creator>
-      <dc:creator>Jagriti Arora</dc:creator>
-      <dc:creator>Kira Y Tang</dc:creator>
-      <dc:creator>Anna Q Flanagan</dc:creator>
-      <dc:creator>Rachel Katz</dc:creator>
-      <dc:creator>Gerard Sanacora</dc:creator>
-      <dc:creator>Scott W Woods</dc:creator>
-      <dc:creator>Vinod H Srihari</dc:creator>
-      <dc:creator>Xilin Shen</dc:creator>
-      <dc:creator>Dustin Scheinost</dc:creator>
-      <dc:creator>R Todd Constable</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Transdiagnostic connectome-based predictive modeling reveals networks jointly linked to subjective clinical symptoms and cognition</dc:title>
-      <dc:identifier>pmid:43155114</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10822-8</dc:identifier>
+      <title>LHb epoxyeicosatrienoic acid deficiency links plasma lipids to microglial-driven negative affect in alcohol withdrawal</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159504/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaei2597. doi: 10.1126/sciadv.aei2597. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Alcohol use disorder (AUD) features severe negative affect during withdrawal, yet the underlying immunometabolic drivers remain unclear. Using plasma metabolomics in patients with AUD, we identified a marked disruption in arachidonic acid metabolism characterized by reduced anti-inflammatory epoxyeicosatrienoic acids (EETs), which correlated with depressive symptom severity. In chronic ethanol-exposed rats, acute withdrawal induced negative affective behaviors alongside EET depletion in plasma and lateral habenula (LHb), driven peripherally by hepatic sEH up-regulation and centrally by reduced LHb CYP epoxygenase expression. Restoring LHb EET levels or inhibiting sEH attenuated withdrawal-induced anxiety, depression, and excessive drinking while suppressing microglial NF-κB neuroinflammation. Conversely, blocking LHb EET signaling in naive rats reproduced these pathological phenotypes. Microglia-specific, but not astrocyte-specific, GPR40 knockdown abolished the therapeutic effects of 14,15-EET. These findings identify an LHb EET-microglial GPR40 axis that restrains NF-κB neuroinflammation, revealing a therapeutic target for negative affective pathology in AUD.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159504/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159504&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei2597&gt;10.1126/sciadv.aei2597&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159504</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jiawei Hou</dc:creator>
+      <dc:creator>Tianhao Liu</dc:creator>
+      <dc:creator>Yanjun Li</dc:creator>
+      <dc:creator>Zhengzhong Yang</dc:creator>
+      <dc:creator>Zanhao Yang</dc:creator>
+      <dc:creator>Ying Tang</dc:creator>
+      <dc:creator>Zhiheng Ren</dc:creator>
+      <dc:creator>Hui Qi</dc:creator>
+      <dc:creator>Bingqing Chen</dc:creator>
+      <dc:creator>Lipeng Zhou</dc:creator>
+      <dc:creator>Yixin Fu</dc:creator>
+      <dc:creator>Jiang-Hong Ye</dc:creator>
+      <dc:creator>Mei Yang</dc:creator>
+      <dc:creator>Rao Fu</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>LHb epoxyeicosatrienoic acid deficiency links plasma lipids to microglial-driven negative affect in alcohol withdrawal</dc:title>
+      <dc:identifier>pmid:43159504</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei2597</dc:identifier>
     </item>
     <item>
-      <title>Simultaneous tumor tracking and mitigation of immune responses to xenogeneic reporter proteins</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155113/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Aug 27;9(1):1663. doi: 10.1038/s42003-026-10851-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Reporter proteins such as green fluorescent protein (GFP) and luciferase (Luc) are indispensable tools for non-invasive optical monitoring of tumors and metastases in vivo. However, as xenogeneic proteins, they can elicit T cell-mediated immune responses in immunocompetent hosts, potentially altering tumor progression and introducing bias into related studies. To overcome this limitation, we developed a doxycycline (Dox)-inducible system for controlling Luc-GFP expression. This system enables efficient, real-time monitoring of orthotopic tumor growth and metastasis in immunocompetent mouse models. Crucially, transient Dox induction produces sufficient reporter expression for detection while avoiding significant immune activation. This prevents the tumor growth inhibition and metastasis suppression observed with constitutive Luc-GFP expression or continuous induction. This inducible system provides a flexible solution for unbiased tumor tracking in immunocompetent hosts, improving the accuracy of preclinical cancer research.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155113/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155113&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10851-3&gt;10.1038/s42003-026-10851-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155113</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Shaojuan Huang</dc:creator>
-      <dc:creator>Hanfei Chen</dc:creator>
-      <dc:creator>Shizhen Yang</dc:creator>
-      <dc:creator>Qiang Chen</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Simultaneous tumor tracking and mitigation of immune responses to xenogeneic reporter proteins</dc:title>
-      <dc:identifier>pmid:43155113</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10851-3</dc:identifier>
+      <title>Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaeh6518. doi: 10.1126/sciadv.aeh6518. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Human mobility in cities is constrained by both visible structures (e.g., highways and rivers) and less visible social and institutional boundaries, yet identifying these barriers at scale remains an open challenge. Here, we analyze 25.4 million anonymized trajectories across 11 US cities, covering ∼90 million people, to measure a functional distance between neighborhoods that reflects observed movement rather than geographic proximity, using neural embeddings to extend this measurement to the many neighborhood pairs with sparse direct flow. This distance reveals mobility barriers-pairs of neighborhoods that are physically close but behaviorally distant. Across cities, scales, and time, the strongest predictors of these barriers are differences in amenities, administrative borders, and residential segregation by race and socioeconomic status, while physical infrastructure plays a more limited role. Barrier crossing is stratified, occurring more often outside commuting hours and among residents of diverse, higher-income, or transit-oriented areas. Our approach provides a scalable framework to detect and monitor mobility barriers shaping urban accessibility.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159503&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeh6518&gt;10.1126/sciadv.aeh6518&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159503</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Guangyuan Weng</dc:creator>
+      <dc:creator>Minsuk Kim</dc:creator>
+      <dc:creator>Yong-Yeol Ahn</dc:creator>
+      <dc:creator>Esteban Moro</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space</dc:title>
+      <dc:identifier>pmid:43159503</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeh6518</dc:identifier>
     </item>
     <item>
-      <title>Combined exposure to microplastics and heat changes behavior, colony development, and social networks in pollinators (Bombus terrestris)</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155110/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Aug 27;9(1):1660. doi: 10.1038/s42003-026-10833-5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Pollinators play a critical role in terrestrial ecosystems and for food security, but their populations are declining from multiple stressors including pollution and climate change. The effects of plastic pollution alone or in interaction with climate change remain largely unexplored. Here, we use computer-vision monitoring to investigate microplastic exposure effects on pollinators at individual, colony and network level in combination with heating to simulate climate warming. In a one-generation trial with 30 bumblebee (Bombus terrestris) colonies, we kept colonies under optimal (25 °C) or heated condition (30°C), and fed them with pollen and sucrose solution containing no, low, or high polyethylene concentrations (respectively 0, 10, or 100 mg/L 30μm beads). We find individual and combined effects of microplastic exposure and heat stress on bumblebees across levels, including stimulating individual activity, altering labor division, impairing colony development, and influencing social interactions. These findings show that plastic pollution under a changing climate has significant implications for pollinator behavior and colony development. Future research urgently needs to target the interactions of plastic pollution with other pollinator decline stressors and assess the potential implications for food security.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155110/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155110&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10833-5&gt;10.1038/s42003-026-10833-5&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155110</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Dong Sheng</dc:creator>
-      <dc:creator>Siyuan Jing</dc:creator>
-      <dc:creator>Marcel Balle</dc:creator>
-      <dc:creator>Thomas Cherico Wanger</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Combined exposure to microplastics and heat changes behavior, colony development, and social networks in pollinators (Bombus terrestris)</dc:title>
-      <dc:identifier>pmid:43155110</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10833-5</dc:identifier>
+      <title>Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi&lt;sub&gt;1-&lt;em&gt;x&lt;/em&gt;&lt;/sub&gt;Sb&lt;em&gt;&lt;sub&gt;x&lt;/sub&gt;&lt;/em&gt; topological insulators</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159502/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaej2523. doi: 10.1126/sciadv.aej2523. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;This work provides experimental evidence for the role of topological interface states in thermal conduction across a metal/topological insulator junction. It also shows that this conduction can be reversibly modulated by electrical current injection, offering an unprecedented approach toward active control of heat flow at solid-state interfaces. Specifically, the interfacial thermal conductance of Au/Bi&lt;sub&gt;89&lt;/sub&gt;Sb&lt;sub&gt;11&lt;/sub&gt; and Au/Bi&lt;sub&gt;87&lt;/sub&gt;Sb&lt;sub&gt;13&lt;/sub&gt; junctions demonstrates distinct temperature- and bias-dependent behavior. Both responses are attributed to carrier redistribution between topological interface and bulk band states, driven thermally by Fermi-Dirac broadening and electrically by quasi-Fermi-level shifts and WKB tunneling into nearby bulk bands. Control experiments using trivial semimetals and insulating interlayers further confirm the topological specificity of the effect. This electrically tunable interfacial heat conduction positions interface electronic structure engineering as a promising route for active thermal management. In doing so, it lays the groundwork for a mechanically robust alternative to conventional structure-driven thermal control compatible with increasingly dense, high-power solid-state devices.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159502/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159502&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aej2523&gt;10.1126/sciadv.aej2523&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159502</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Min Young Kim</dc:creator>
+      <dc:creator>Joon Sang Kang</dc:creator>
+      <dc:creator>Jangwoo Ha</dc:creator>
+      <dc:creator>Hyungyu Jin</dc:creator>
+      <dc:creator>Sandy A Ekahana</dc:creator>
+      <dc:creator>Pratik Saud</dc:creator>
+      <dc:creator>Chris Jozwiak</dc:creator>
+      <dc:creator>Eli Rotenberg</dc:creator>
+      <dc:creator>Aaron Bostwick</dc:creator>
+      <dc:creator>Jyoti Katoch</dc:creator>
+      <dc:creator>Joseph P Heremans</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi&lt;sub&gt;1-&lt;em&gt;x&lt;/em&gt;&lt;/sub&gt;Sb&lt;em&gt;&lt;sub&gt;x&lt;/sub&gt;&lt;/em&gt; topological insulators</dc:title>
+      <dc:identifier>pmid:43159502</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aej2523</dc:identifier>
     </item>
     <item>
-      <title>The colorless dictyochophyte Ciliophrys sp. Baltic has lost a plastid but hosts a bacterial endosymbiont</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155108/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 11;9(1):1656. doi: 10.1038/s42003-026-10919-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Organelle loss represents an extreme case of reductive evolution, with very few cases of plastid elimination known in free-living ancestrally photosynthetic taxa. Here we show that Ciliophrys sp. Baltic, representing a poorly studied non-photosynthetic lineage within the stramenopile algal class Dictyochophyceae, has undergone a secondary loss of its plastid. Genomic and transcriptomic analyses demonstrate the absence of both a plastid genome and nuclear genes critical for plastid biogenesis, although a few original plastid-targeted enzymes persist with a changed localization. Unexpectedly, Ciliophrys sp. Baltic harbors a bacterial endosymbiont, Candidatus Penulousia baltica sp. nov. (Rickettsiales). Analysis of its genome revealed previously unrecognized metabolic features among Rickettsiales. The bacterium exploits its host metabolically and presumably manipulates it with an arsenal of putative effector proteins. However, it might help offset some of the biosynthetic deficiencies of its host stemming from the plastid loss by providing heme and a lysine precursor. Our study establishes a single-cell model system for studying plastid loss and endosymbiont acquisition.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155108/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155108&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10919-0&gt;10.1038/s42003-026-10919-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155108</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Dovilė Barcytė</dc:creator>
-      <dc:creator>Filip Husnik</dc:creator>
-      <dc:creator>Marek Eliáš</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>The colorless dictyochophyte Ciliophrys sp. Baltic has lost a plastid but hosts a bacterial endosymbiont</dc:title>
-      <dc:identifier>pmid:43155108</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10919-0</dc:identifier>
+      <title>Mechanical remodeling of the cellulose network controls growth direction in plant cells</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159501/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaei4655. doi: 10.1126/sciadv.aei4655. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cell elongation is a widespread process in living systems and is essential for shaping tissues, organs, and whole organisms. In plants, prevailing models propose that cell elongation requires microtubule-guided cellulose synthesis to produce unidirectionally oriented cellulose microfibrils forcing growth in one direction only. Using a single-cell system to observe the onset of elongation, we found that cellulose is synthesized as a reticulated network and not as oriented arrays. During growth, this network ruptures at its weakest point, causing circumferential stretching that reorients existing cellulose fibers to perpendicular orientation and hence, stabilizes the emerging elongation axis. Microtubules showed no detectable global alignment during this transition, although microtubule perturbation altered cellulose-network architecture. We thus identify a mechanical feedback mechanism of cellulose fiber reorientation that is independent of cellulose synthesis and microtubule orientation, challenging existing growth models.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159501/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159501&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei4655&gt;10.1126/sciadv.aei4655&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159501</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Lukas Hoermayer</dc:creator>
+      <dc:creator>Andrea Meraviglia</dc:creator>
+      <dc:creator>Mateusz Majda</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Mechanical remodeling of the cellulose network controls growth direction in plant cells</dc:title>
+      <dc:identifier>pmid:43159501</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei4655</dc:identifier>
     </item>
     <item>
-      <title>Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155104/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 8;17(1):12309. doi: 10.1038/s41467-026-80183-7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155104/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155104&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80183-7&gt;10.1038/s41467-026-80183-7&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155104</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yijie Zhang</dc:creator>
-      <dc:creator>Yixiao Zou</dc:creator>
-      <dc:creator>Yuan Gao</dc:creator>
-      <dc:creator>Yuhan Sun</dc:creator>
-      <dc:creator>Jinping Li</dc:creator>
-      <dc:creator>Xiaopeng Han</dc:creator>
-      <dc:creator>Guang Liu</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities</dc:title>
-      <dc:identifier>pmid:43155104</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80183-7</dc:identifier>
+      <title>A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159500/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaej4669. doi: 10.1126/sciadv.aej4669. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Predicting the El Niño-Southern Oscillation (ENSO) at multiyear lead times remains challenging, particularly because forecasts must cross several spring predictability barriers (SPBs). Although recent data-driven and physical models have substantially improved ENSO prediction, none can currently provide robust multiyear predictions across consecutive predictability barriers. Here, we introduce DeepENSO, a deep learning model that predicts three-dimensional (3D) temperature fields in the tropical oceans while incorporating the physics of the extended nonlinear recharge oscillator (XRO). DeepENSO produces skillful ENSO forecasts at lead times of up to 24 to 26 months, successfully crossing SPBs twice for all initialization seasons between 1982 and 2025. The model also accurately captures the 3D evolution of upper-ocean temperature. Furthermore, by representing interbasin coupling, the model provides long-lead predictions of other tropical climate modes, including tropical North Atlantic variability (14 months), the Atlantic Niño (6 months), and the Indian Ocean Dipole (8 months). Last, DeepENSO is able to forecast the development of El Niño conditions in 2026 two years in advance.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159500/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159500&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aej4669&gt;10.1126/sciadv.aej4669&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159500</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Tang Li</dc:creator>
+      <dc:creator>Alexey V Fedorov</dc:creator>
+      <dc:creator>Soong-Ki Kim</dc:creator>
+      <dc:creator>Senlin Xie</dc:creator>
+      <dc:creator>Anfeng Hu</dc:creator>
+      <dc:creator>Demetra Yancopoulos</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions</dc:title>
+      <dc:identifier>pmid:43159500</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aej4669</dc:identifier>
     </item>
     <item>
-      <title>Biphasic enzymatic reaction in coacervate-containing droplets</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43155099/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Nov 3;17(1):12324. doi: 10.1038/s41467-026-78998-5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Spatiotemporal compartmentalization is a powerful cellular strategy for concentrating biomolecules, buffering noise, and creating local niches, that enable robust information-processing and reaction cascades. While compartments formed by coacervation are known to modulate catalytic activity, how reaction kinetics and interphase mass transfer between the coacervate and the surrounding phase jointly regulate catalysis within these dynamically evolving compartments remains poorly understood. Here we introduce synthetic coacervate-containing droplets (CCDs)-microfluidically generated arrays of single droplets containing single coacervates in equilibrium with the dilute phase-to investigate coupled reaction-diffusion dynamics under confinement. Using CCDs formed by complex coacervation of oppositely charged polyelectrolytes, we quantify guest molecular partitioning and enzymatic dephosphorylation reactions within single droplets. By integrating spatiotemporal imaging, bulk kinetics, and mathematical modeling, we quantitatively link enzymatic activity to dynamic molecular redistributions across phases, revealing how reaction-driven fluxes regulate enzymatic reactions within biphasic droplets and demonstrating the noise buffering capability of the coacervate phase.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43155099/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209063140&amp;v=2.20.2"&gt;43155099&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-78998-5&gt;10.1038/s41467-026-78998-5&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43155099</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yuhao Geng</dc:creator>
-      <dc:creator>Xude Yu</dc:creator>
-      <dc:creator>Jianhong Xu</dc:creator>
-      <dc:creator>Jing Yu</dc:creator>
-      <dc:creator>Atul N Parikh</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Biphasic enzymatic reaction in coacervate-containing droplets</dc:title>
-      <dc:identifier>pmid:43155099</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-78998-5</dc:identifier>
+      <title>An evolutionarily conserved genetic program patterns root ground tissue across angiosperms</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43159499/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 11;12(50):eaeh5091. doi: 10.1126/sciadv.aeh5091. Epub 2026 Dec 9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding how evolution generates diverse anatomical patterns is a central question in biology. The plant root cortex provides an ideal model for addressing this question because its organization varies widely among species, facilitating adaptation to distinct ecological niches and contributing substantially to the evolutionary success of land plants. Here, we show that, in plants with multiple cortex layers, the hormone cytokinin promotes cortex multiplicity by cooperating with the transcription factor SHORTROOT (SHR) to reinforce expression of the cyclin gene &lt;i&gt;CYCD6;1&lt;/i&gt;. This regulatory circuit is absent in &lt;i&gt;Arabidopsis&lt;/i&gt;, which forms a single cortex layer; however, its reintroduction increases the cortex layer number. Our findings identify the cytokinin-&lt;i&gt;CYCD6;1&lt;/i&gt; module as a core developmental mechanism underlying anatomical diversification during evolution.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43159499/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261209221040&amp;v=2.20.2"&gt;43159499&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeh5091&gt;10.1126/sciadv.aeh5091&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43159499</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>G Bertolotti</dc:creator>
+      <dc:creator>K Toyokura</dc:creator>
+      <dc:creator>S Amati</dc:creator>
+      <dc:creator>K Kinoshita-Tsujimura</dc:creator>
+      <dc:creator>F Vinciarelli</dc:creator>
+      <dc:creator>T Aoyama</dc:creator>
+      <dc:creator>M Sakane</dc:creator>
+      <dc:creator>M De Vivo</dc:creator>
+      <dc:creator>T Goh</dc:creator>
+      <dc:creator>M De Nittis</dc:creator>
+      <dc:creator>F Cazzaniga</dc:creator>
+      <dc:creator>G Kirschner</dc:creator>
+      <dc:creator>A Conti</dc:creator>
+      <dc:creator>S J Unterholzner</dc:creator>
+      <dc:creator>D Scintu</dc:creator>
+      <dc:creator>A Terenzi</dc:creator>
+      <dc:creator>E Salvi</dc:creator>
+      <dc:creator>R Simon</dc:creator>
+      <dc:creator>A Maizel</dc:creator>
+      <dc:creator>F Fornara</dc:creator>
+      <dc:creator>G A Bono</dc:creator>
+      <dc:creator>G Bertagnon</dc:creator>
+      <dc:creator>V Brambilla</dc:creator>
+      <dc:creator>L Moubayidin</dc:creator>
+      <dc:creator>R Di Mambro</dc:creator>
+      <dc:creator>Y Sato</dc:creator>
+      <dc:creator>H Kudoh</dc:creator>
+      <dc:creator>C Presutti</dc:creator>
+      <dc:creator>H Ueda</dc:creator>
+      <dc:creator>M Kusaba</dc:creator>
+      <dc:creator>Y Helariutta</dc:creator>
+      <dc:creator>T Kakimoto</dc:creator>
+      <dc:creator>H Fukaki</dc:creator>
+      <dc:creator>P Costantino</dc:creator>
+      <dc:creator>S Sabatini</dc:creator>
+      <dc:creator>R Dello Ioio</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <dc:source>Science advances</dc:source>
+      <dc:title>An evolutionarily conserved genetic program patterns root ground tissue across angiosperms</dc:title>
+      <dc:identifier>pmid:43159499</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeh5091</dc:identifier>
     </item>
   </channel>
 </rss>
