@@ -2,337 +2,333 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;ff=20261210144545&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;fc=20260827042103</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_source=Other&amp;ff=20261211051850&amp;v=2.20.2&amp;fc=20260827042103</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;ff=20261210144545&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;fc=20260827042103" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_source=Other&amp;ff=20261211051850&amp;v=2.20.2&amp;fc=20260827042103" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:45:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:18:50 +0000</lastBuildDate>
     <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>&amp;lt;sc&amp;gt;d-&amp;lt;/sc&amp;gt;Serine suppresses one-carbon metabolism by competing with mitochondrial &amp;lt;sc&amp;gt;l-&amp;lt;/sc&amp;gt;serine transport</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43164718/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 10;14:RP108562. doi: 10.7554/eLife.108562.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;l-Serine serves as a central metabolic node that integrates glycolytic flux, lipid metabolism, and one-carbon metabolism. In the mature mammalian central nervous system, l-serine is actively stereo-converted to d-serine, which functions as a neurotransmitter. However, the role of d-serine in cellular metabolism remains unclear. Here, we show that d-serine competes with mitochondrial l-serine transport, thereby suppressing one-carbon metabolism. Metabolomic analysis revealed that d-serine reduces intracellular glycine and formate levels, indicating inhibition of the initial step of the one-carbon pathway. Molecular dynamics simulations and enzymatic assays revealed that d-serine has low affinity for serine hydroxymethyltransferase 2 (Shmt2), which catalyzes the first step in mitochondrial one-carbon metabolism, and does not directly inhibit its activity. Instead, membrane transport assays demonstrated that d-serine competes with mitochondrial l-serine transport, depleting the substrate of Shmt2. Functionally, under l-serine poor conditions in vitro and ex vivo, d-serine inhibited the proliferation of immature and undifferentiated neural cells, including glioblastoma stem cells, which depend highly on one-carbon metabolism. Notably, endogenous d-serine levels were low during early neurodevelopment, but increased with maturation, coinciding with a shift in the transcriptional profiles of serine metabolic enzymes at the cellular level. Given that l-serine supports neurodevelopment and d-serine modulates neurotransmission, this developmental shift in serine enantiomer metabolism appears to align with the functional transitions of the maturing nervous system. Thus, our findings reveal that serine chirality can influence mitochondrial substrate availability and one-carbon flux, offering previously unappreciated insight into the stereoselective regulation of cellular metabolism.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43164718/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43164718&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.108562&gt;10.7554/eLife.108562&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43164718</guid>
+      <title>Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43167089/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Genome Res&lt;/b&gt;. 2026 Dec 10:gr.282378.126. doi: 10.1101/gr.282378.126. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cancer arises from an evolutionary process that can be reconstructed from DNA sequencing and modeled by tumor phylogenies. High coverage bulk DNA sequencing (bulk DNA-seq) is widely available, but tumor phylogeny inference requires deconvolution, often resulting in nonuniqueness in the solution space. Single-cell DNA sequencing (scDNA-seq) holds potential to yield higher resolution tumor phylogenies, but the sparsity of emerging low-pass sequencing technologies poses challenges for the study of single-nucleotide variants. Increasing availability of data sequenced with both modalities provides an opportunity to capitalize on the advantages of these technologies. While inference methods exist for bulk DNA-seq and for low-pass scDNA-seq, no joint inference methods currently exist. As a first step, we propose a method named Arborist that prioritizes tumor phylogenies inferred via bulk DNA-seq using low-pass scDNA-seq data. Arborist takes as input a candidate set of trees with corresponding SNV clustering, along with variant and total read count data from scDNA-seq and uses variational inference to approximate a lower bound on the marginal likelihood of each tree in the candidate set. On simulated data matching the characteristics of current scDNA-seq data, Arborist outperforms both bulk and low-pass single-cell reconstruction methods. On a biological dataset, Arborist conclusively resolves the evolutionary relationship between different SNV clusters in a malignant peripheral nerve sheath tumor, which is supported by orthogonal validation via a proxy for copy number. Arborist provides a principled framework for integrating bulk DNA-seq and low-pass scDNA-seq data, improving confidence in tumor phylogeny reconstruction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43167089/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43167089&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1101/gr.282378.126&gt;10.1101/gr.282378.126&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43167089</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Masataka Suzuki</dc:creator>
-      <dc:creator>Kenichiro Adachi</dc:creator>
-      <dc:creator>Pattama Wiriyasermkul</dc:creator>
-      <dc:creator>Mariko Fukumura</dc:creator>
-      <dc:creator>Ryota Tamura</dc:creator>
-      <dc:creator>Yoshinori Hirano</dc:creator>
-      <dc:creator>Yumi Aizawa</dc:creator>
-      <dc:creator>Tetsuya Miyamoto</dc:creator>
-      <dc:creator>Sakiko Taniguchi</dc:creator>
-      <dc:creator>Masahiro Toda</dc:creator>
-      <dc:creator>Hiroshi Homma</dc:creator>
-      <dc:creator>Kohsuke Kanekura</dc:creator>
-      <dc:creator>Kenji Yasuoka</dc:creator>
-      <dc:creator>Takanori Kanai</dc:creator>
-      <dc:creator>Masahiro Sugimoto</dc:creator>
-      <dc:creator>Shushi Nagamori</dc:creator>
-      <dc:creator>Masato Yasui</dc:creator>
-      <dc:creator>Jumpei Sasabe</dc:creator>
+      <dc:creator>Leah Weber</dc:creator>
+      <dc:creator>Chi Yin Ching</dc:creator>
+      <dc:creator>Christopher Ly</dc:creator>
+      <dc:creator>Yidan Pan</dc:creator>
+      <dc:creator>Yixiao Cheng</dc:creator>
+      <dc:creator>Chunxu Gao</dc:creator>
+      <dc:creator>Peter Van Loo</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>eLife</dc:source>
-      <dc:title>&amp;lt;sc&amp;gt;d-&amp;lt;/sc&amp;gt;Serine suppresses one-carbon metabolism by competing with mitochondrial &amp;lt;sc&amp;gt;l-&amp;lt;/sc&amp;gt;serine transport</dc:title>
-      <dc:identifier>pmid:43164718</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.108562</dc:identifier>
+      <dc:source>Genome research</dc:source>
+      <dc:title>Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist</dc:title>
+      <dc:identifier>pmid:43167089</dc:identifier>
+      <dc:identifier>doi:10.1101/gr.282378.126</dc:identifier>
     </item>
     <item>
-      <title>Heteroskedastic multivariate Gaussian process regression for surrogate modeling of stress-strain curves</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163714/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118340. doi: 10.1016/j.isci.2026.118340. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Atomistic simulations of refractory alloys are computationally expensive. We develop a functional surrogate for full stress-strain curves and associated mechanical properties using simulations of representative alloy compositions. Heteroskedastic multivariate Gaussian process regression jointly predicts functional coefficients and log strain at failure, representing curve shape, stress scale, and failure strain while accounting for variability among atomic configurations. The model combines a separable covariance structure with composition-dependent noise. A composition- and loading-aware residual ensemble mixture-of-experts network provides a deep learning benchmark. The Gaussian process model gives more accurate interpolation within binary alloy systems and quantifies uncertainty, whereas the mixture-of-experts network better extrapolates from binary to higher-order alloys. Active learning selects compositions by minimizing integrated mean-squared prediction error. In a retrospective comparison, five higher-order composition additions reduced combined integrated latent posterior variance, while improvements in mechanical-property prediction depended on loading direction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163714/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163714&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849418/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849418&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118340&gt;10.1016/j.isci.2026.118340&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163714</guid>
+      <title>Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165631/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 10;22(12):e1012395. doi: 10.1371/journal.pgen.1012395. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Biosynthetic gene clusters (BGCs) are often found in fungal pathogens and encode secondary metabolites that play crucial roles in host and niche adaptation. However, the regulatory dynamics and functions of these BGCs during infection remain largely unknown. To address this gap, we employed interspecies comparative transcriptomics to identify BGCs involved in host-pathogen interactions mediated by the Fusarium graminearum species complex (FGSC). We conducted joint transcriptomic and metabolomic analyses during wheat infection and in vitro experiments with five members of the FGSC to understand gene regulation during host infection. We show that expression regulation was predominantly species-specific, but we also identified a set of shared upregulated genes that were common to all five FGSC species showing enrichment for metabolic functions. We focused on jointly upregulated BGC during infection and identified the NRPS-like gene cluster C37, which is conserved within FGSC and shared with a more distant species complex. The inactivation of the BGC core gene significantly impairs F. graminearum sensu stricto (s.s.) spore production, reduces fungal spread and Fusarium Head Blight symptoms on wheat kernels. Our results highlight that comparative infection transcriptomes reveal conserved metabolic functions mediating the infection process of a plant pathogen.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165631/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165631&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13855046/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;PMC13855046&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012395&gt;10.1371/journal.pgen.1012395&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165631</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ali Dashti</dc:creator>
-      <dc:creator>Mohammad Younes Araghi</dc:creator>
-      <dc:creator>Tasbirul Alam Zihan</dc:creator>
-      <dc:creator>Joshua Hall</dc:creator>
-      <dc:creator>Ethan Lane</dc:creator>
-      <dc:creator>Aaron Sheffer</dc:creator>
-      <dc:creator>Mark MacNeill</dc:creator>
-      <dc:creator>Marco Borsatto</dc:creator>
-      <dc:creator>Mahshad Fani</dc:creator>
-      <dc:creator>Cesar Ruiz</dc:creator>
-      <dc:creator>Shuozhi Xu</dc:creator>
+      <dc:creator>Sabina Moser Tralamazza</dc:creator>
+      <dc:creator>Mikkel Rank Nielsen</dc:creator>
+      <dc:creator>Leen Nanchira Abraham</dc:creator>
+      <dc:creator>Anna K Atanasoff-Kardjalieff</dc:creator>
+      <dc:creator>Gaetan Glauser</dc:creator>
+      <dc:creator>Jens Laurids Sørensen</dc:creator>
+      <dc:creator>Lena Studt-Reinhold</dc:creator>
+      <dc:creator>Benedito Corrêa</dc:creator>
+      <dc:creator>Daniel Croll</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Heteroskedastic multivariate Gaussian process regression for surrogate modeling of stress-strain curves</dc:title>
-      <dc:identifier>pmid:43163714</dc:identifier>
-      <dc:identifier>pmc:PMC13849418</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118340</dc:identifier>
+      <dc:source>PLoS genetics</dc:source>
+      <dc:title>Wheat infection by Fusarium graminearum is facilitated by a transcriptionally conserved non-ribosomal peptide synthetase gene cluster</dc:title>
+      <dc:identifier>pmid:43165631</dc:identifier>
+      <dc:identifier>pmc:PMC13855046</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pgen.1012395</dc:identifier>
     </item>
     <item>
-      <title>KIF20A coordinates actin-based mechanisms during endosomal sorting</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163595/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118330. doi: 10.1016/j.isci.2026.118330. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The endo-lysosomal system sorts internalized cargoes through the formation and fission of tubulo-vesicular carriers, a process that relies on branched actin and cytoskeletal motors. Here, we show that the microtubule motor KIF20A localizes to early endosomes. Inhibiting or depleting KIF20A causes tubule persistence, endosomal enlargement due to impaired fission rather than increased fusion, and accumulation of endosomal branched actin. KIF20A lies in close proximity to myosin II at early endosomes and promotes Myosin II phosphorylation, which tunes local actomyosin contractility and branched actin levels. KIF20A is required for efficient trafficking of transferrin receptor and β1-integrin, linking endosomal sorting to cell adhesion and migration. These findings establish a mechanism by which a microtubule motor coordinates microtubule and actin cytoskeletons to control endosomal fission and sorting, with implications for cancer cell motility.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163595/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163595&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849157/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849157&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118330&gt;10.1016/j.isci.2026.118330&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163595</guid>
+      <title>Musculoskeletal simulations reveal how kinematic degrees of freedom and effort shape shoulder neuromuscular control</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165617/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 10;22(12):e1015010. doi: 10.1371/journal.pcbi.1015010. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The shoulder complex is a unique musculoskeletal structure capable of versatile motor behaviour yet requiring delicate control. The purpose of our work was to better understand the nature of musculoskeletal redundancy at the shoulder accounting for biomechanical demands and motor control strategies. Using a biomechanical model of the shoulder, we simulated a series of static exertions. Joint moment results from inverse dynamics were combined with an iterative sampling method to survey the landscape of feasible muscle activity patterns. By repeating the sampling process across different numbers of degrees of freedom at the shoulder, we demonstrate how emergent solutions are shaped by the biomechanical demands at each of the shoulder joints. Furthermore, we observed that the degree of musculoskeletal redundancy appears to be higher among the scapulohumeral muscles than the thoracohumeral and thoracoscapular muscles. Finally, we found that many of the muscle activity patterns requiring similar effort costs as the minimal effort solution have similar activation profiles, but there can be a wide range of possibilities especially at greater task intensities. Altogether, the simulations provide insight into neuromuscular control and musculoskeletal model decision-making process for the shoulder.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165617/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165617&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015010&gt;10.1371/journal.pcbi.1015010&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165617</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Juliane Selot</dc:creator>
-      <dc:creator>Savinien Lasbareilles</dc:creator>
-      <dc:creator>Sabrina Colasse</dc:creator>
-      <dc:creator>Cédric Delevoye</dc:creator>
-      <dc:creator>Stéphanie Miserey</dc:creator>
-      <dc:creator>Joëlle Sobczak-Thépot</dc:creator>
-      <dc:creator>Anthi Karaiskou</dc:creator>
+      <dc:creator>Daanish M Mulla</dc:creator>
+      <dc:creator>Dimitra Blana</dc:creator>
+      <dc:creator>Edward K Chadwick</dc:creator>
+      <dc:creator>Peter J Keir</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>KIF20A coordinates actin-based mechanisms during endosomal sorting</dc:title>
-      <dc:identifier>pmid:43163595</dc:identifier>
-      <dc:identifier>pmc:PMC13849157</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118330</dc:identifier>
+      <dc:source>PLoS computational biology</dc:source>
+      <dc:title>Musculoskeletal simulations reveal how kinematic degrees of freedom and effort shape shoulder neuromuscular control</dc:title>
+      <dc:identifier>pmid:43165617</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pcbi.1015010</dc:identifier>
     </item>
     <item>
-      <title>Synergy of accessory and catalytic cofactors in H&lt;sub&gt;2&lt;/sub&gt; oxidation bias of &lt;em&gt;Clostridium pasteurianum&lt;/em&gt; [FeFe]-hydrogenase II</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163511/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Nov 30;29(12):118294. doi: 10.1016/j.isci.2026.118294. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;&lt;i&gt;Clostridium pasteurianum&lt;/i&gt; [FeFe]-hydrogenase II (CpII) is distinguished by having a ∼10&lt;sup&gt;3&lt;/sup&gt;-fold preference for catalyzing the H&lt;sub&gt;2&lt;/sub&gt; oxidation reaction over H&lt;sub&gt;2&lt;/sub&gt; production. Here we used electron paramagnetic resonance (EPR) and infrared spectroscopy to identify catalytic intermediates and define the role of accessory [4Fe-4S] clusters in electron transport. The oxidized resting state of CpII consisted of the H-cluster H&lt;sub&gt;ox&lt;/sub&gt; state and diamagnetic accessory F-clusters. Under reduction with H&lt;sub&gt;2&lt;/sub&gt;, CpII converted to a singly reduced H-cluster, or H&lt;sub&gt;redH+&lt;/sub&gt;, whereas chemical reduction led to a mixture of H&lt;sub&gt;redH+&lt;/sub&gt; and the two-electron, super-reduced, H&lt;sub&gt;sredH+&lt;/sub&gt;, state. Exchange of a conserved proton-transfer cysteine for serine led to increased levels of H&lt;sub&gt;sredH+&lt;/sub&gt; under chemical reduction. The EPR spectrum also revealed spin-spin coupling between the reduced F-clusters and between F-clusters and the H&lt;sub&gt;sredH+&lt;/sub&gt; H-cluster state. We propose that the H&lt;sub&gt;2&lt;/sub&gt; oxidation bias in CpII is a synergistic outcome of H-cluster and F-cluster properties that favor H&lt;sub&gt;2&lt;/sub&gt; binding and oxidation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163511/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163511&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849063/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849063&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118294&gt;10.1016/j.isci.2026.118294&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163511</guid>
+      <title>Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165615/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 10;22(12):e1012398. doi: 10.1371/journal.pgen.1012398. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Osmotic stress provokes a multigenic transcriptional response. RNA Polymerase II (Pol II) pausing, characterized by the regulated release of Pol II into productive elongation, is a transcriptional mechanism underlying the reaction to stress, yet it is unknown whether Pol II pausing contributes to the regulation of transcription in response to changes in the tonicity of the extracellular environment. In this study, we identified hundreds of tonicity-responsive, pause-dependent genes in human fibroblasts and murine kidney cells. Analysis of these gene promoters revealed enrichment of binding sites for the Myocyte Enhancer Factor 2A (MEF2A), the mammalian homolog of the yeast osmoregulatory factor Smp1. There are four MEF2 family members in mammals (MEF2A-D), and in human skin fibroblasts, we found that MEF2A exhibits tonicity-dependent chromatin binding at over 1,200 genomic locations and is required for full expression of genes such as aldose reductase (AKR1B1) and the myoinositol transporter (SLC5A3) in response to hypertonic stress. Using co-immunoprecipitation, we showed that MEF2A physically interacts with the pause-release factor P-TEFb. In contrast, known tonicity-responsive transcription factors, NFAT5 and PAX8, do not bind P-TEFb, indicating a distinct function for MEF2A in transcription regulation. MEF2A function was further confirmed in water-restricted mice, where MEF2A accumulated in the nucleus of renal collecting-duct cells in response to physiologic osmotic stress. Finally, to ask if MEF2A is necessary to defend against osmotic stress, we depleted dMef2 from the Drosophila melanogaster excretory system and observed increased mortality when flies were put on a high-salt diet. Together, these findings show that MEF2 family members are tonicity-responsive transcription factors that are conserved in animal evolution.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165615/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165615&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012398&gt;10.1371/journal.pgen.1012398&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165615</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Effie C Kisgeropoulos</dc:creator>
-      <dc:creator>Ekaterina M Stroeva-Dahl</dc:creator>
-      <dc:creator>Jacob H Artz</dc:creator>
-      <dc:creator>Peter J Dahl</dc:creator>
-      <dc:creator>David W Mulder</dc:creator>
-      <dc:creator>Paul W King</dc:creator>
+      <dc:creator>Winny Soerianto</dc:creator>
+      <dc:creator>Deepti Shrivastava</dc:creator>
+      <dc:creator>Ma Wan</dc:creator>
+      <dc:creator>Don A Delker</dc:creator>
+      <dc:creator>Yvonne Zuchowski</dc:creator>
+      <dc:creator>Joshua T Burdick</dc:creator>
+      <dc:creator>Hyuck-Jin Nam</dc:creator>
+      <dc:creator>Juan Pablo Arroyo</dc:creator>
+      <dc:creator>Aylin R Rodan</dc:creator>
+      <dc:creator>Jason A Watts</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Synergy of accessory and catalytic cofactors in H&lt;sub&gt;2&lt;/sub&gt; oxidation bias of &lt;em&gt;Clostridium pasteurianum&lt;/em&gt; [FeFe]-hydrogenase II</dc:title>
-      <dc:identifier>pmid:43163511</dc:identifier>
-      <dc:identifier>pmc:PMC13849063</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118294</dc:identifier>
+      <dc:source>PLoS genetics</dc:source>
+      <dc:title>Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor</dc:title>
+      <dc:identifier>pmid:43165615</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pgen.1012398</dc:identifier>
     </item>
     <item>
-      <title>Intestinal SAA1 and SAA2 coordinate host responses to inflammatory and metabolic stress</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163505/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118402. doi: 10.1016/j.isci.2026.118402. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Since their discovery as acute phase reactants, the serum amyloid A (SAA) proteins have been an important focus of innate immunity research. Most SAA production is in the liver, and despite recent findings of their roles in promoting intestinal immunity, the broader physiological consequences of intestinal SAA proteins across biological contexts remain incompletely understood. Validating and using an SAA1/2 double-knockout mouse, we found protective effects of SAA1 and SAA2 mitigating local inflammatory challenges, along with gene-, sex-, and location-specific responses to gut microbiota perturbations. SAA1 and SAA2 expression supports immunological protection during homeostasis but prioritizes metabolic activities under stress. From this work, we propose a new model in which SAA helps the host respond appropriately to metabolic and inflammatory stress in a context-dependent manner.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163505/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163505&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849064/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849064&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118402&gt;10.1016/j.isci.2026.118402&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163505</guid>
+      <title>A Bayesian account of line bisection in spatial neglect</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165603/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 10;22(12):e1014930. doi: 10.1371/journal.pcbi.1014930. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical "cross-over" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165603/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165603&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13855048/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;PMC13855048&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014930&gt;10.1371/journal.pcbi.1014930&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165603</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yue Sandra Yin</dc:creator>
-      <dc:creator>Shari Wang</dc:creator>
-      <dc:creator>Liisa Veerus</dc:creator>
-      <dc:creator>Meifan Zhang</dc:creator>
-      <dc:creator>Xue-Song Zhang</dc:creator>
-      <dc:creator>Meliza T Talaue</dc:creator>
-      <dc:creator>Zhan Gao</dc:creator>
-      <dc:creator>Mahmoud Ali</dc:creator>
-      <dc:creator>Kendra L Francis</dc:creator>
-      <dc:creator>Zhongren Zhou</dc:creator>
-      <dc:creator>Tomas Vaisar</dc:creator>
-      <dc:creator>Laura J den Hartigh</dc:creator>
-      <dc:creator>Martin J Blaser</dc:creator>
+      <dc:creator>Tianwei Gong</dc:creator>
+      <dc:creator>Bonan Zhao</dc:creator>
+      <dc:creator>Neil R Bramley</dc:creator>
+      <dc:creator>Christopher G Lucas</dc:creator>
+      <dc:creator>Robert D McIntosh</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Intestinal SAA1 and SAA2 coordinate host responses to inflammatory and metabolic stress</dc:title>
-      <dc:identifier>pmid:43163505</dc:identifier>
-      <dc:identifier>pmc:PMC13849064</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118402</dc:identifier>
+      <dc:source>PLoS computational biology</dc:source>
+      <dc:title>A Bayesian account of line bisection in spatial neglect</dc:title>
+      <dc:identifier>pmid:43165603</dc:identifier>
+      <dc:identifier>pmc:PMC13855048</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pcbi.1014930</dc:identifier>
     </item>
     <item>
-      <title>Corrigendum to "Growth kinetics and defect-mediated texture evolution in electrodeposited Cu&lt;sub&gt;2&lt;/sub&gt;O thin films" [iScience 29 (2026) 118260]</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163477/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Nov 30;29(12):118441. doi: 10.1016/j.isci.2026.118441. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;[This corrects the article DOI: 10.1016/j.isci.2026.118260.].&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163477/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163477&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849060/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849060&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118441&gt;10.1016/j.isci.2026.118441&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163477</guid>
+      <title>Epstein-Barr virus type influences natural killer cell anti-tumor activity in Burkitt lymphoma</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165602/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Biol&lt;/b&gt;. 2026 Dec 10;24(12):e3004150. doi: 10.1371/journal.pbio.3004150. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Terminally differentiated CD56negCD16pos NK cells have been described after chronic viral and malaria infections, and in children diagnosed with Burkitt lymphoma (BL). Despite CD56neg NK cells appearing to be poor at direct cytotoxicity, they express high levels of cytotoxic granules (i.e., granzymes, perforin), activation markers, and Fc-γ receptors (CD32 and CD16) that are typically engaged in antibody-dependent cell cytotoxicity (ADCC). In addition, the abundance of CD56neg NK cells strongly correlates with IgG1 and IgG3 plasma levels, which are essential subclasses for ADCC. To determine whether CD56neg NK cells have superior ADCC capacity relative to CD56dim NK cells, we performed ADCC assays using effector cells from pediatric cancer patients and healthy children from malaria-endemic regions of Kenya, targeting in vitro rituximab-treated commercial and newly established BL cell lines. We found that CD56neg NK cells were indeed capable of in vitro ADCC, showing a significant increase of CD107a-mediated degranulation in the presence of rituximab; however, they were not as efficient as CD56dim NK cells. Moreover, we found that the ADCC magnitude was significantly lower against EBV-Type 2 (EBV-T2) BL lines compared to EBV-Type 1 (EBV-T1). EBV-T2 tumor cell lines expressed significantly more lytic viral proteins than EBV-T1, making them more sensitive to direct cytotoxicity. Results from this study highlight the importance of assessing inter-patient variation in NK cell profiles in conjunction with ADCC sensitivity and EBV type within tumor cells when evaluating clinical outcomes for NK-mediated immunotherapies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165602/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165602&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pbio.3004150&gt;10.1371/journal.pbio.3004150&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165602</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Abdelghani Rahal</dc:creator>
-      <dc:creator>Idris Bouchama</dc:creator>
-      <dc:creator>M R Khalladi</dc:creator>
-      <dc:creator>M A Ghebouli</dc:creator>
-      <dc:creator>M Fatmi</dc:creator>
-      <dc:creator>Talal M Althagafi</dc:creator>
-      <dc:creator>Samah Saidi</dc:creator>
-      <dc:creator>F Benlakhdar</dc:creator>
-      <dc:creator>Aseel Smerat</dc:creator>
-      <dc:creator>Murat Yaylacı</dc:creator>
+      <dc:creator>Catherine S Forconi</dc:creator>
+      <dc:creator>Lauren Shumate</dc:creator>
+      <dc:creator>Zachary Racenet</dc:creator>
+      <dc:creator>Viriato M'Bana</dc:creator>
+      <dc:creator>Cliff I Oduor</dc:creator>
+      <dc:creator>Angela Matta</dc:creator>
+      <dc:creator>Jeni Melo</dc:creator>
+      <dc:creator>Peter O Oluoch</dc:creator>
+      <dc:creator>Boaz Odwar</dc:creator>
+      <dc:creator>Juliana Otieno</dc:creator>
+      <dc:creator>Terry A Vik</dc:creator>
+      <dc:creator>Festus Njuguna</dc:creator>
+      <dc:creator>Ann W Kinyua</dc:creator>
+      <dc:creator>Jeffrey A Bailey</dc:creator>
+      <dc:creator>Christian Münz</dc:creator>
+      <dc:creator>Ann M Moormann</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Corrigendum to "Growth kinetics and defect-mediated texture evolution in electrodeposited Cu&lt;sub&gt;2&lt;/sub&gt;O thin films" [iScience 29 (2026) 118260]</dc:title>
-      <dc:identifier>pmid:43163477</dc:identifier>
-      <dc:identifier>pmc:PMC13849060</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118441</dc:identifier>
+      <dc:source>PLoS biology</dc:source>
+      <dc:title>Epstein-Barr virus type influences natural killer cell anti-tumor activity in Burkitt lymphoma</dc:title>
+      <dc:identifier>pmid:43165602</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pbio.3004150</dc:identifier>
     </item>
     <item>
-      <title>Multidimensional analysis of ADODs burden in China compared with G20 countries using GBD 2023</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163192/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Nov 30;29(12):118411. doi: 10.1016/j.isci.2026.118411. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Alzheimer's disease and other dementias (ADODs) impose a growing burden in China relative to G20 countries overall, with markedly higher age-standardized rates in 2023, especially among females. Age-standardized prevalence and incidence in China rose significantly from 1990 to 2023, accelerating after 2010, whereas age-standardized mortality remained relatively stable. Decomposition analysis attributed the larger increases in case numbers mainly to population growth and aging. Projections indicate that China's age-standardized prevalence will rise by nearly 49% by 2050, versus 13% in G20 countries overall. Mendelian randomization identified more years of schooling (odds ratio [OR] = 0.685) and higher 25-hydroxyvitamin D levels (OR = 0.871) as protective factors, while tea intake increased the risk of Alzheimer's disease (OR = 1.403). These findings suggest that prevention and policy efforts targeting modifiable lifestyle factors could help relieve the growing dementia burden in aging regions in China.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163192/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163192&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849156/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849156&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118411&gt;10.1016/j.isci.2026.118411&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163192</guid>
+      <title>Pathogenicity scores and deep learning for somatic variants of uncertain significance interpretation in molecular tumour boards</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165569/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag681. doi: 10.1093/bib/bbag681.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Molecular tumour boards increasingly encounter somatic variants of uncertain significance (VUSs) for which computational scores, oncogenicity calls, and treatment implications do not line up. That mismatch can slow trial referral and make it hard to justify a decision from the same evidence table. This narrative review asks how classical, ensemble, and deep-learning predictors can support and not replace the board review of somatic missense VUSs. We keep four questions separate: germline significance, somatic oncogenicity, clinical actionability, and management. A six-step template is illustrated with Kelch-like ECH-associated protein in advanced non-small cell lung cancer as a public teaching example, not as a clinically validated reclassification. Deep-learning models, including AlphaMissense, are positioned as prioritization aids rather than direct classifiers of oncogenicity or treatment response. Clinical value, in this framing, is whether documented evidence changes trial referral, surveillance, or a somatic tier rather than whether a predictor provides marginal improvements in benchmark area under the receiver operating characteristic curve.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165569/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165569&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag681&gt;10.1093/bib/bbag681&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165569</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Wenchong Zou</dc:creator>
-      <dc:creator>Jing Yang</dc:creator>
-      <dc:creator>Zhoufeng Zhu</dc:creator>
-      <dc:creator>Zhongyuan Li</dc:creator>
-      <dc:creator>Ying Huang</dc:creator>
-      <dc:creator>Na Zhang</dc:creator>
-      <dc:creator>Mingqiang Lai</dc:creator>
+      <dc:creator>Senol Dogan</dc:creator>
+      <dc:creator>Bahriye Aktas</dc:creator>
+      <dc:creator>Gunay Karli</dc:creator>
+      <dc:creator>Anis Cilic</dc:creator>
+      <dc:creator>Toralf Kirsten</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Multidimensional analysis of ADODs burden in China compared with G20 countries using GBD 2023</dc:title>
-      <dc:identifier>pmid:43163192</dc:identifier>
-      <dc:identifier>pmc:PMC13849156</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118411</dc:identifier>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>Pathogenicity scores and deep learning for somatic variants of uncertain significance interpretation in molecular tumour boards</dc:title>
+      <dc:identifier>pmid:43165569</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag681</dc:identifier>
     </item>
     <item>
-      <title>Developmental changes in zebrafish behavioral response to animate motion</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163174/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118392. doi: 10.1016/j.isci.2026.118392. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Self-propelled motion is an important cue for animacy perception across species, apparent from birth in chicks and humans. However, behavioral responses change during development at least in humans. Using zebrafish as a comparative model, we investigated animate-inanimate discrimination at different developmental stages. Zebrafish were simultaneously presented with self-propelled and ambiguous motion of dots. Subjects showed no differential response at 1-2 weeks post-fertilization (wpf). At 3 wpf, zebrafish spent more time near the ambiguous stimulus, whereas at 6 wpf, they increased time near the self-propelled motion despite similar overall proximity to both. At 4-7 months post-fertilization (mpf), zebrafish showed greater proximity to self-propelled motion, but at 8 mpf, self-propelled-bias shifted over time toward the ambiguous stimulus. Thus, sensitivity to animacy-related motion cues emerges at least at late larval stage, while behavioral responses to the same cue change across development. These patterns parallel developmental changes in humans and support zebrafish model for investigating developmental responses to animacy-related motion.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163174/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163174&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849148/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849148&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118392&gt;10.1016/j.isci.2026.118392&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163174</guid>
+      <title>Evaluating batch correction methods for cross-platform integration of microarray and bulk RNA-seq data</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165568/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag677. doi: 10.1093/bib/bbag677.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;For complex human diseases, integrated analysis of gene expression across studies is needed to improve statistical power and develop robust risk-prediction models. However, harmonizing microarray and RNA-seq data remains challenging due to platform-related technical differences and other batch effects. We evaluated 13 batch-effect correction methods for integrating microarray and bulk RNA-seq data, classified from least to most data processing as unsupervised subject-wise, unsupervised gene-wise, and supervised methods. Performance was assessed in terms of distribution alignment, clustering, outcome prediction, and differential expression (DE) analysis using four paired real microarray-RNA-seq datasets and simulation studies. Supervised methods achieved strong alignment and clustering but introduced information leakage and inflated Type I error, making them unsuitable for unbiased discovery. For DE analysis, the performance of unsupervised methods varied with case-control sample-size imbalance. Unsupervised gene-wise methods generally maintained appropriate Type I error control and achieved higher power than subject-wise methods, which were conservative under balanced designs and lost Type I error control under severe imbalance. Meta-analysis combining study-specific $P$-values also controlled Type I error well and provided competitive power. For outcome prediction, gene-wise and subject-wise methods performed comparably, with ComBat performing best overall. Quantile normalization (QN) offers a practical advantage for prospective prediction because new samples can be normalized without re-normalizing existing samples or refitting the model. Overall, our results support unsupervised gene-wise methods, particularly XPN, limma, and RNABC, for DE and clustering, and ComBat and limma for prediction, with QN as a practical option for prospective prediction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165568/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165568&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag677&gt;10.1093/bib/bbag677&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165568</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Judit Abdai</dc:creator>
-      <dc:creator>Andrea Messina</dc:creator>
-      <dc:creator>Giorgio Vallortigara</dc:creator>
+      <dc:creator>Xuejun Sun</dc:creator>
+      <dc:creator>Yu Zhang</dc:creator>
+      <dc:creator>Chuwen Liu</dc:creator>
+      <dc:creator>Xiaojing Zheng</dc:creator>
+      <dc:creator>Fei Zou</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Developmental changes in zebrafish behavioral response to animate motion</dc:title>
-      <dc:identifier>pmid:43163174</dc:identifier>
-      <dc:identifier>pmc:PMC13849148</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118392</dc:identifier>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>Evaluating batch correction methods for cross-platform integration of microarray and bulk RNA-seq data</dc:title>
+      <dc:identifier>pmid:43165568</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag677</dc:identifier>
     </item>
     <item>
-      <title>Mouse Fc-FcγRIV structure guides Fc engineering for cross-species FcγR recognition</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163162/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118354. doi: 10.1016/j.isci.2026.118354. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Evaluation of antibody-dependent cellular cytotoxicity (ADCC) mediated by human antibodies in syngeneic mouse models is complicated by differences in how human and mouse IgG Fc regions engage with mouse Fcγ receptors (FcγRs). Here, we determined the crystal structure of mouse FcγRIV alone and in complex with mouse IgG2a Fc. The complex shared key features with the human IgG1 Fc-hFcγRIIIa interface, including salt bridges, hydrogen bonds, and a proline sandwich. Structural comparisons and modeling of human IgG1 Fc-mouse FcγRIV interface suggested that differences in receptor orientation, electrostatic interactions, and glycan positionings could limit binding of human IgG1 Fc with mouse FcγRIV. Guided by these findings, we engineered the human IgG1 Fc variant Fc&lt;sub&gt;humo&lt;/sub&gt;, which enhanced FcγRIV activation while maintaining human FcγRIIIa activation compared to wild-type human IgG1 Fc. These findings provide a structural basis for engineering cross-species FcγR interactions to streamline preclinical evaluation of human antibodies in mice.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163162/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163162&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849067/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849067&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118354&gt;10.1016/j.isci.2026.118354&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163162</guid>
+      <title>Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165517/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Biol&lt;/b&gt;. 2026 Dec 10;24(12):e3004097. doi: 10.1371/journal.pbio.3004097. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Goal-directed visual behaviors arise from the coordinated interplay of attention, memory, and visual representations within high-dimensional neural populations. However, how these interacting cognitive variables are jointly encoded and dynamically transformed at the population level to support efficient, goal-directed behavior remains largely unclear. Here, using single-neuron recordings from neurosurgical patients, we simultaneously sampled activity from the medial temporal lobe (MTL) and medial frontal cortex (MFC) while participants performed visual search tasks. We found that both visual category and attentional information were robustly embedded in neural manifolds (i.e., low-dimensional geometric structures within a high-dimensional neural state space) in both the MTL and MFC. Stimulus manifold geometry underwent dynamic transformation: target compression during re-fixation and distractor expansion following target fixation occurred with ongoing sampling across fixations in both the MTL and MFC; target separability was greater in the MFC, particularly within an orthogonal latent subspace, during fast search; and stimulus dispersion decreased from the cue period to the search period in both the MTL and MFC. Target and distractor trajectories exhibited robust separation across tasks within the attention manifold in both the MTL and MFC, indicating a core attentional selection signal that generalizes across contexts. Finally, neural geometry revealed a functional dissociation: the MTL maintained stable representations independent of working memory demands but was modulated by decision execution, whereas the MFC representations supporting the joint encoding of category and attention were modulated by working memory demands. Together, these findings identify neural manifolds as a fundamental population-level mechanism underlying adaptive, goal-directed behaviors.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165517/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165517&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pbio.3004097&gt;10.1371/journal.pbio.3004097&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165517</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yakendra Bajgain</dc:creator>
-      <dc:creator>Mo Guo</dc:creator>
-      <dc:creator>Kelli M Hager</dc:creator>
-      <dc:creator>Annalee W Nguyen</dc:creator>
-      <dc:creator>Y Jessie Zhang</dc:creator>
-      <dc:creator>Jennifer A Maynard</dc:creator>
+      <dc:creator>Jie Zhang</dc:creator>
+      <dc:creator>Shuo Wang</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Mouse Fc-FcγRIV structure guides Fc engineering for cross-species FcγR recognition</dc:title>
-      <dc:identifier>pmid:43163162</dc:identifier>
-      <dc:identifier>pmc:PMC13849067</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118354</dc:identifier>
+      <dc:source>PLoS biology</dc:source>
+      <dc:title>Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search</dc:title>
+      <dc:identifier>pmid:43165517</dc:identifier>
+      <dc:identifier>doi:10.1371/journal.pbio.3004097</dc:identifier>
     </item>
     <item>
-      <title>Biochemical determinants of antiviral dysfunction in human MxA variants associated with H7N9 infection</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43163160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Nov 30;29(12):118406. doi: 10.1016/j.isci.2026.118406. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Interferon-induced human myxovirus resistance protein A (MxA) is a dynamin-like GTPase with broad antiviral activity, including against influenza A virus. Naturally occurring &lt;i&gt;MX1&lt;/i&gt; missense variants associated with zoonotic H7N9 infection abolish antiviral activity, but the biochemical lesions remain unclear. Using integrated biochemical approaches and structure-based modeling, we show these variants exhibited distinct biochemical features. In the M527D background, BSE variants R50H and I53V showed increased apparent affinity for GMPPNP, whereas G-domain variant Q147K showed increased apparent affinity for GDP. GTPase activity was reduced in multiple variants across distinct domains. Antiviral-inactive variants consistently showed impaired GMPPNP-responsive assembly remodeling, with additional variant-specific defects. Reduced lipid association was particularly evident for the L4 variant L542S and the stalk variants R402Q and I530S. These findings reveal heterogeneous biochemical effects of H7N9-associated &lt;i&gt;MX1&lt;/i&gt; variants and suggest MxA antiviral function relies on coordinated nucleotide handling, catalytic cycling, assembly remodeling, and membrane engagement.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43163160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43163160&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13849074/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13849074&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118406&gt;10.1016/j.isci.2026.118406&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43163160</guid>
+      <title>Two outer retinal nonlinearities shape primate retinal responses to naturalistic visual stimuli</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165433/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 10;45(12):118436. doi: 10.1016/j.celrep.2026.118436. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Neuronal responses to visual stimulation become increasingly nonlinear as visual signals progress from the photoreceptors to the retinal ganglion cells. Raval et al.&lt;sup&gt;1&lt;/sup&gt; show that already at the first signaling stage, spatiotemporal nonlinearity impacts the visual representation substantially.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165433/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165433&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118436&gt;10.1016/j.celrep.2026.118436&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165433</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Guancheng Liao</dc:creator>
-      <dc:creator>Yan Chen</dc:creator>
-      <dc:creator>Can Cai</dc:creator>
-      <dc:creator>Minqi Liang</dc:creator>
-      <dc:creator>Tingting Jia</dc:creator>
-      <dc:creator>Qian Xie</dc:creator>
-      <dc:creator>Yifan Zhao</dc:creator>
-      <dc:creator>Huanle Luo</dc:creator>
-      <dc:creator>Song Gao</dc:creator>
-      <dc:creator>Yuelong Shu</dc:creator>
-      <dc:creator>Yongkun Chen</dc:creator>
+      <dc:creator>Bart G Borghuis</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Biochemical determinants of antiviral dysfunction in human MxA variants associated with H7N9 infection</dc:title>
-      <dc:identifier>pmid:43163160</dc:identifier>
-      <dc:identifier>pmc:PMC13849074</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118406</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>Two outer retinal nonlinearities shape primate retinal responses to naturalistic visual stimuli</dc:title>
+      <dc:identifier>pmid:43165433</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118436</dc:identifier>
     </item>
     <item>
-      <title>Trajectory matching-random walk feasibility sampling for simulating heterogeneous dynamics in mechanistic models</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43162803/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Nov 30;29(12):118362. doi: 10.1016/j.isci.2026.118362. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Heterogeneity in complex biological systems makes it challenging to investigate individual outcomes experimentally and clinically. Mechanistic mathematical models, particularly virtual patient cohorts and virtual clinical trials, offer valuable tools for exploring such variability. Approximate Bayesian computation (ABC) is an attractive method for generating virtual patient cohorts. However, ABC-based approaches can become computationally demanding when stringent acceptance criteria are imposed. In response, we developed trajectory matching-random walk feasibility sampling (TM-RWFS), a method that captures biological heterogeneity by constraining simulated trajectories within the upper and lower bounds of observed data. By testing the method's performance on existing mechanistic models, we show that TM-RWFS generates parameter sets whose simulated trajectories reproduce the observed variability in biological systems of varying complexity while maintaining computational efficiency. Thus, TM-RWFS is a fast, novel approach to generating heterogeneity in mechanistic mathematical models, with implications for model-based experimental design, virtual patient cohorts, and virtual clinical trials.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43162803/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43162803&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13847978/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13847978&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118362&gt;10.1016/j.isci.2026.118362&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43162803</guid>
+      <title>PARP1 β-hydroxybutyrylation drives hepatocellular carcinoma progression and therapeutic resistance</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165432/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 9;45(12):118483. doi: 10.1016/j.celrep.2026.118483. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Lysine β-hydroxybutyrylation (Kbhb) is a post-translational modification derived from the ketone body β-hydroxybutyrate (BHB). While the ketogenic diet (KD) exhibits tumor-suppressive effects in multiple cancers, we found that KD increased tumor burden in two hepatocellular carcinoma (HCC) mouse models, accompanied by elevated circulating BHB and tumor Kbhb. Integrated proteomics identified PARP1 as a Kbhb substrate at lysine 940 (K940). PARP1-K940bhb enhances poly(ADP-ribosyl)ation activity, promotes DNA repair, and confers chemoradiotherapy resistance. Our findings suggest that HDAC1/2/3 promote PARP1-K940bhb formation through reverse HDAC activity, whereas SIRT5 removes this modification. In the tested models, interventions targeting this pathway increased treatment sensitivity, suggesting that PARP1-K940bhb may provide a therapeutic opportunity in HCC.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165432/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165432&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118483&gt;10.1016/j.celrep.2026.118483&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165432</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Fatemeh Beigmohammadi</dc:creator>
-      <dc:creator>Jordan J A Weaver</dc:creator>
-      <dc:creator>Solène Hegarty-Cremer</dc:creator>
-      <dc:creator>Cailan Jeynes-Smith</dc:creator>
-      <dc:creator>Amber M Smith</dc:creator>
-      <dc:creator>Morgan Craig</dc:creator>
+      <dc:creator>Guanghou Chen</dc:creator>
+      <dc:creator>Qifei Guan</dc:creator>
+      <dc:creator>Endi Zhang</dc:creator>
+      <dc:creator>Xiaoliang Xu</dc:creator>
+      <dc:creator>Junjie Dong</dc:creator>
+      <dc:creator>Bowen Wang</dc:creator>
+      <dc:creator>Jianbo He</dc:creator>
+      <dc:creator>Hongyao Yan</dc:creator>
+      <dc:creator>Zetao Ji</dc:creator>
+      <dc:creator>Biao Li</dc:creator>
+      <dc:creator>Yuhang Zhang</dc:creator>
+      <dc:creator>Jiahui Li</dc:creator>
+      <dc:creator>Yijun Lu</dc:creator>
+      <dc:creator>Mingming Zhu</dc:creator>
+      <dc:creator>Longpo Geng</dc:creator>
+      <dc:creator>Jian Qiu</dc:creator>
+      <dc:creator>Song Ge</dc:creator>
+      <dc:creator>Rundi Zhou</dc:creator>
+      <dc:creator>Feifei Li</dc:creator>
+      <dc:creator>Zechuan Zhang</dc:creator>
+      <dc:creator>Beicheng Sun</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Trajectory matching-random walk feasibility sampling for simulating heterogeneous dynamics in mechanistic models</dc:title>
-      <dc:identifier>pmid:43162803</dc:identifier>
-      <dc:identifier>pmc:PMC13847978</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118362</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>PARP1 β-hydroxybutyrylation drives hepatocellular carcinoma progression and therapeutic resistance</dc:title>
+      <dc:identifier>pmid:43165432</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118483</dc:identifier>
     </item>
     <item>
-      <title>A stochastic assessment of projected future fusion power costs</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43162799/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118318. doi: 10.1016/j.isci.2026.118318. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Despite recently increasing attention and investment, both public and private, the deployment of fusion technologies in commercial power plants remains decades away. Regardless, many cost projections for future fusion plants exist, but so far there is no systematic and harmonized assessment. Therefore, this study conducts a stochastic analysis of future fusion power plant costs and implied learning rates for three distinct technology lines: magnetic confinement, inertial confinement, and magneto-inertial confinement fusion. Mean 10&lt;sup&gt;th&lt;/sup&gt;-of-a-kind-LCOE are determined at 114.5, 109.8, and 143.9 USD per MWh for magnetic, inertial, and magneto-inertial confinement devices, respectively. This implies learning rates averaging 17% for fusion. The projected values are optimistic when compared to other literature or comparable technologies like fission. Future research should therefore investigate potential systemic overestimation and bias within literature, and policymakers should exercise caution when fusion is presented as an economically competitive technology of the future.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43162799/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43162799&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13847969/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13847969&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118318&gt;10.1016/j.isci.2026.118318&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43162799</guid>
+      <title>A phylogenetically inferred multivalent Sarbecovirus spike protein vaccine confers protection across the betacoronavirus genus</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165431/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 10;45(12):118452. doi: 10.1016/j.celrep.2026.118452. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The development of vaccines that elicit broad immunity across multiple virus strains or genera is a challenging goal for pre-emergent or rapidly changing RNA viruses. Here, we designed a multivalent, adenoviral-vectored vaccine encoding inferred reconstructions of ancestral spike (S) proteins from three distinct Sarbecovirus clades and the nucleocapsid (N) protein from SARS-CoV-2 to enhance T cell responses. Mice immunized intramuscularly and boosted mucosally with this pan-Sarbecovirus S vaccine were protected against infection by historical and contemporary SARS-CoV-2 strains, pre-emergent bat SHC014, and a cross-subgenus mouse-adapted MERS-CoV strain. Using cell depletion and passive transfer approaches, we demonstrate that the mechanism of vaccine-induced protection is virus-clade dependent. For SHC014, virus-neutralizing immune serum was sufficient to confer protection, whereas for a recently dominant SARS-CoV-2 variant, KP.3.3, CD4&lt;sup&gt;+&lt;/sup&gt; and CD8&lt;sup&gt;+&lt;/sup&gt; T cells were required. Our data establish the potential of inferred S protein designs for broad protection against emerging viruses in the betacoronavirus genus.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165431/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165431&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118452&gt;10.1016/j.celrep.2026.118452&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165431</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Stefania Böhnlein</dc:creator>
-      <dc:creator>Fanny Böse</dc:creator>
-      <dc:creator>Christian von Hirschhausen</dc:creator>
-      <dc:creator>Claudia Kemfert</dc:creator>
-      <dc:creator>Alexander Wimmers</dc:creator>
+      <dc:creator>James Brett Case</dc:creator>
+      <dc:creator>Shilpa Sanapala</dc:creator>
+      <dc:creator>Carly Dillen</dc:creator>
+      <dc:creator>Nadia Soudani</dc:creator>
+      <dc:creator>Louis Taylor</dc:creator>
+      <dc:creator>Elena A Kashentseva</dc:creator>
+      <dc:creator>Ziyin Wang</dc:creator>
+      <dc:creator>Houda H Harastani</dc:creator>
+      <dc:creator>Reed F Trende</dc:creator>
+      <dc:creator>Jeremy Ardanuy</dc:creator>
+      <dc:creator>Sean Hui</dc:creator>
+      <dc:creator>Lucas J Adams</dc:creator>
+      <dc:creator>Zhuoming Liu</dc:creator>
+      <dc:creator>Yuhao Li</dc:creator>
+      <dc:creator>Tamarand L Darling</dc:creator>
+      <dc:creator>Alessandro Sette</dc:creator>
+      <dc:creator>Igor P Dmitriev</dc:creator>
+      <dc:creator>Christian Zmasek</dc:creator>
+      <dc:creator>Richard H Scheuermann</dc:creator>
+      <dc:creator>David T Curiel</dc:creator>
+      <dc:creator>Daved H Fremont</dc:creator>
+      <dc:creator>Sean P J Whelan</dc:creator>
+      <dc:creator>Alba Grifoni</dc:creator>
+      <dc:creator>Adrianus C M Boon</dc:creator>
+      <dc:creator>Matthew B Frieman</dc:creator>
+      <dc:creator>Michael S Diamond</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>A stochastic assessment of projected future fusion power costs</dc:title>
-      <dc:identifier>pmid:43162799</dc:identifier>
-      <dc:identifier>pmc:PMC13847969</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118318</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>A phylogenetically inferred multivalent Sarbecovirus spike protein vaccine confers protection across the betacoronavirus genus</dc:title>
+      <dc:identifier>pmid:43165431</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118452</dc:identifier>
     </item>
     <item>
-      <title>Globally constrained microbiomes with minimal evidence of human pathogens in bed bugs</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43162791/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118326. doi: 10.1016/j.isci.2026.118326. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bed bugs (&lt;i&gt;Cimex lectularius&lt;/i&gt; and &lt;i&gt;Cimex hemipterus&lt;/i&gt;) are globally resurgent blood-feeding human ectoparasites. Though intimately associated with humans and demonstrated competent vectors under laboratory conditions, they have not been found to transmit pathogens in nature. To better understand this discrepancy, we conducted a global investigation of the bed bug microbiome using newly generated and publicly available metatranscriptomic and 16S rRNA sequencing datasets. The study encompasses field-collected bed bugs from Africa, Asia, Europe, and North America, sampled from residential and healthcare environments, representing the most geographically and environmentally diverse investigation to date. Across all populations, microbiomes showed low complexity, lacked a consistent core beyond the dominant endosymbiont &lt;i&gt;Wolbachia&lt;/i&gt;, exhibited limited geographic structuring, and showed minimal evidence of human pathogens. Neutral model analyses suggest that ecological constraints and host filtering restrict the stable establishment of diverse microbial communities, providing an ecological framework for understanding the absence of pathogen transmission by bed bugs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43162791/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43162791&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13847972/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13847972&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118326&gt;10.1016/j.isci.2026.118326&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43162791</guid>
+      <title>BLMP-1 is a critical temporal regulator of dietary-restriction-induced response in Caenorhabditis elegans</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165430/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 10;45(12):118522. doi: 10.1016/j.celrep.2026.118522. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165430/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165430&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118522&gt;10.1016/j.celrep.2026.118522&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165430</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Diing Agany</dc:creator>
-      <dc:creator>Rashaun Potts</dc:creator>
-      <dc:creator>Johnathan M Sheele</dc:creator>
-      <dc:creator>Jose E Pietri</dc:creator>
+      <dc:creator>Qingyuan Hu</dc:creator>
+      <dc:creator>Yunpeng Xu</dc:creator>
+      <dc:creator>Mengjiao Song</dc:creator>
+      <dc:creator>Yumin Dai</dc:creator>
+      <dc:creator>Adam Antebi</dc:creator>
+      <dc:creator>Yidong Shen</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Globally constrained microbiomes with minimal evidence of human pathogens in bed bugs</dc:title>
-      <dc:identifier>pmid:43162791</dc:identifier>
-      <dc:identifier>pmc:PMC13847972</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118326</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>BLMP-1 is a critical temporal regulator of dietary-restriction-induced response in Caenorhabditis elegans</dc:title>
+      <dc:identifier>pmid:43165430</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118522</dc:identifier>
     </item>
     <item>
-      <title>A synthetic data generation pipeline to reproducibly mirror high-resolution multi-variable peptidomics and real-patient clinical data</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43162638/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118315. doi: 10.1016/j.isci.2026.118315. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;High-quality clinical and molecular datasets should be openly shared but carry the risk of privacy breaches. Herein, we present a Gaussian copula pipeline that generates synthetic data by jointly modeling high-dimensional non-sparse urinary peptides and clinical variables. Using 3,881 patient datasets (&amp;gt;21,500 peptides), clinical variables, and outcome data on major adverse kidney events (MAKE) and heart failure (HF) events, we generated 2,000 synthetic datasets with a Gaussian copula, adversarial random forests, and conditional tabular generative adversarial networks. The Gaussian copula showed the highest fidelity and utility. Peptide correlations with estimated glomerular filtration rate were reproduced in 2,964 independent real-patient datasets (rho = 0.445; &lt;i&gt;p&lt;/i&gt; = 1.35 × 10&lt;sup&gt;-104&lt;/sup&gt;). Support vector machine models trained exclusively on the synthetic data resulted in highly predictive values when validated in independent real-patient cohorts (AUC&lt;sub&gt;HF&lt;/sub&gt; = 0.98; AUC&lt;sub&gt;MAKE&lt;/sub&gt; = 0.89). This pipeline is proposed as a solution for sharing high-dimensional clinical and omics data.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43162638/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43162638&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13847977/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13847977&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118315&gt;10.1016/j.isci.2026.118315&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43162638</guid>
+      <title>The cellular microenvironment actively remodels the proteome of HIV-1 virions, influencing virus-host interactions</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165429/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 10;45(12):118466. doi: 10.1016/j.celrep.2026.118466. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;HIV-1 cure is hampered by life-long viral reservoirs in persons with HIV (PWH), with limited knowledge of critical tissues supporting persistence. This study presents a new paradigm for understanding the tissue origins of HIV-1 by examining the repertoire of virion-incorporated cellular proteins. We compare the human proteome on HIV-1 produced by diverse cell types, and confirm proteins present on virions circulating in vivo within blood and seminal samples. We identify virions from donor-matched cell types carrying distinct protein fingerprints, with compartmentalization of virion-incorporated proteins across donor-matched tissues. Next, we modeled interactions between virus particles and various leukocyte subsets, showing predicted functional interactions enabled by distinct viral protein repertoires. Our findings highlight that cellular context can shape HIV-1 protein incorporation, whereby viral surface proteins can be dynamically influenced by the microenvironments from which they arise. This study highlights tangible new approaches for biomarker analyses in novel HIV treatment and cure strategies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165429/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165429&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118466&gt;10.1016/j.celrep.2026.118466&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165429</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mayra Alejandra Jaimes-Campos</dc:creator>
-      <dc:creator>Stipe Kabić</dc:creator>
-      <dc:creator>Agnieszka Latosinska</dc:creator>
-      <dc:creator>Ena Anicic</dc:creator>
-      <dc:creator>Justyna Siwy</dc:creator>
-      <dc:creator>Vinko Dragušica</dc:creator>
-      <dc:creator>Filip Mirković</dc:creator>
-      <dc:creator>Ana Vrabec</dc:creator>
-      <dc:creator>Harald Rupprecht</dc:creator>
-      <dc:creator>Lorenzo Catanese</dc:creator>
-      <dc:creator>Felix Keller</dc:creator>
-      <dc:creator>Paul Perco</dc:creator>
-      <dc:creator>Enrique Gomez-Gomez</dc:creator>
-      <dc:creator>Joachim Beige</dc:creator>
-      <dc:creator>Antonia Vlahou</dc:creator>
-      <dc:creator>Harald Mischak</dc:creator>
-      <dc:creator>Davorin Vukelić</dc:creator>
-      <dc:creator>Tomislav Križan</dc:creator>
-      <dc:creator>Maria Frantzi</dc:creator>
+      <dc:creator>Arvin T Persaud</dc:creator>
+      <dc:creator>Deepa Chaphekar</dc:creator>
+      <dc:creator>Claire Fernandes</dc:creator>
+      <dc:creator>Dale Archer</dc:creator>
+      <dc:creator>Renee Wagner</dc:creator>
+      <dc:creator>Aiman Farheen</dc:creator>
+      <dc:creator>Mario Ostrowski</dc:creator>
+      <dc:creator>M John Gill</dc:creator>
+      <dc:creator>Rupert Kaul</dc:creator>
+      <dc:creator>Christopher Power</dc:creator>
+      <dc:creator>Jason A McAlister</dc:creator>
+      <dc:creator>Jennifer Geddes-McAlister</dc:creator>
+      <dc:creator>Christina Guzzo</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>A synthetic data generation pipeline to reproducibly mirror high-resolution multi-variable peptidomics and real-patient clinical data</dc:title>
-      <dc:identifier>pmid:43162638</dc:identifier>
-      <dc:identifier>pmc:PMC13847977</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118315</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>The cellular microenvironment actively remodels the proteome of HIV-1 virions, influencing virus-host interactions</dc:title>
+      <dc:identifier>pmid:43165429</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118466</dc:identifier>
     </item>
     <item>
-      <title>Solvent-dependent pre-organisation of L-serine with functional monomers: Atomistic insights for residue-level molecular imprinting</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43162624/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 1;29(12):118342. doi: 10.1016/j.isci.2026.118342. eCollection 2026 Dec 22.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding pre-polymerization organization is important for developing molecularly imprinted polymers as synthetic recognition elements. Here, atomistic molecular dynamics simulations examined how four functional monomers (acrylic acid, methacrylic acid, 1-vinylimidazole, and 4-vinylpyridine) and the crosslinker ethylene glycol dimethacrylate organize around free L-serine in water and Cyrene. Radial distribution functions and coordination numbers quantified local organization and solvent competition. In water, spatial heterogeneity produced compositionally enriched regions in which local analyses revealed monomer-serine organization partly obscured by whole-cell averaging. Acrylic acid exhibited the broadest complementary donor-acceptor interactions with L-serine, while methacrylic acid and the vinyl monomers showed more limited interaction patterns. In Cyrene, competitive solvation altered direct monomer-serine association, particularly for methacrylic acid. These findings show how monomer chemistry, solvent environment and local composition jointly shape residue-level pre-polymerization organization, informing formulation selection for experimental evaluation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43162624/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;43162624&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13847987/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261210144545&amp;v=2.20.2"&gt;PMC13847987&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118342&gt;10.1016/j.isci.2026.118342&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43162624</guid>
+      <title>PERK-ATF4 activation in neutrophils mediates T cell exclusion during lenvatinib treatment in hepatocellular carcinoma</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43165428/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 9;45(12):118399. doi: 10.1016/j.celrep.2026.118399. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Durable clinical benefit from lenvatinib is limited in advanced hepatocellular carcinoma (HCC), yet the immune microenvironmental mechanisms that consolidate under anti-angiogenic pressure remain unclear. Here, we identify a therapy-induced stress-immunosuppression circuit that reprograms tumor-associated neutrophils (TANs). Lenvatinib remodels the tumor microenvironment toward a neutrophil-dominant, T cell-excluded architecture associated with poor clinical benefit. Using immunocompetent orthotopic HCC models, single-cell and bulk transcriptomics, high-dimensional cytometry, and spatial mapping, we find that anti-angiogenic pressure induces a chemokine milieu that promotes neutrophil recruitment and retains TANs in an immature, immunosuppressive state. Mechanistically, this reprogramming is driven by PERK-ATF4 activation in TANs. Both conditional genetic ablation and pharmacologic blockade of PERK reverse suppressive neutrophil programming, restore intratumoral CD8&lt;sup&gt;+&lt;/sup&gt; T cell accumulation, and enhance lenvatinib efficacy. Together, our findings define a therapy-induced myeloid checkpoint linking anti-angiogenic stress to immune exclusion and provide a rationale for targeting PERK to enhance lenvatinib efficacy in HCC.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43165428/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261211051850&amp;v=2.20.2"&gt;43165428&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118399&gt;10.1016/j.celrep.2026.118399&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43165428</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Callum Donaldson</dc:creator>
-      <dc:creator>Hannah S Leese</dc:creator>
-      <dc:creator>Carmelo Herdes</dc:creator>
+      <dc:creator>Huiling Lin</dc:creator>
+      <dc:creator>Kai-Bo Zhao</dc:creator>
+      <dc:creator>Lu Wang</dc:creator>
+      <dc:creator>Xueying Lin</dc:creator>
+      <dc:creator>Zongqian Li</dc:creator>
+      <dc:creator>Chong Wu</dc:creator>
+      <dc:creator>Limin Zheng</dc:creator>
       <dc:date>2026-12-10</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Solvent-dependent pre-organisation of L-serine with functional monomers: Atomistic insights for residue-level molecular imprinting</dc:title>
-      <dc:identifier>pmid:43162624</dc:identifier>
-      <dc:identifier>pmc:PMC13847987</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118342</dc:identifier>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>PERK-ATF4 activation in neutrophils mediates T cell exclusion during lenvatinib treatment in hepatocellular carcinoma</dc:title>
+      <dc:identifier>pmid:43165428</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118399</dc:identifier>
     </item>
   </channel>
 </rss>
