@@ -2,859 +2,359 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;ff=20261212191219&amp;utm_medium=rss&amp;utm_source=Other&amp;v=2.20.2&amp;fc=20260827042103</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;utm_source=Other&amp;ff=20261213083143&amp;v=2.20.2</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;ff=20261212191219&amp;utm_medium=rss&amp;utm_source=Other&amp;v=2.20.2&amp;fc=20260827042103" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;utm_source=Other&amp;ff=20261213083143&amp;v=2.20.2" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:12:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:31:43 +0000</lastBuildDate>
     <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43177858/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Dec 12:gkag1161. doi: 10.1093/nar/gkag1161. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Natural products, also known as specialized metabolites or secondary metabolites, often confer a competitive advantage to the producing organism through specific and potent biological activities. The biosynthesis of these structurally and functionally diverse molecules can be leveraged for a wide variety of applications in drug discovery, biotechnology, and agriculture through increasingly sustainable and scalable methods. Natural product biosynthesis is frequently governed by sets of genes that are physically clustered, commonly known as biosynthetic gene clusters (BGCs). There is an ever-expanding need to have machine readable data that can be utilized for bioinformatic analysis, genome mining efforts, and to guide synthetic biology efforts. To achieve this end, the Minimum Information about a Biosynthetic Gene Cluster (MIBiG) data standard was developed in 2015, which has set the standard for data deposition for BGCs. With biennial community annotation events, the repository has been expanded and updated to reflect the growing number of identified BGCs linked to secondary metabolites as well as the ever-advancing technology that is bolstering discovery efforts. Here, we describe the extensive community curation efforts to create MIBiG version 5.0, in which 411 scientists joined globally to input 1279 edits, creating 724 new entries, and modifying 555 existing entries, of which a total of 158 new and 149 updated BGC entries were thus far peer-reviewed and validated to be added to the repository. Additionally, substantial improvements were made to the workflow, including a more streamlined submission portal and an additional layer of expert review before release of new and updated entries. MIBiG 5.0 is accessible online at https://mibig.secondarymetabolites.org/.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43177858/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43177858&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1161&gt;10.1093/nar/gkag1161&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43177858</guid>
+      <title>Time-locked activities of resting-state networks that transiently occur in human resting-state brain activities</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43180437/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Oct 12;9(1):1680. doi: 10.1038/s42003-026-11060-8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Spontaneous brain activities at rest are organized into resting-state networks, such as the default mode network. While the default mode network is assumed to interact with other networks to integrate distributed information, its fine-scale temporal dynamics remain unclear. Here, we demonstrate how the default mode network interacts with other networks at millisecond-scale temporal resolution. Using a large dataset of resting-state magnetoencephalography and our recently proposed method, we estimated the spatiotemporal patterns that recur in resting-state brain activity and then examined the interactions across the resting-state networks in these patterns. In the alpha/beta band component of the spatiotemporal patterns, the default mode network and the visual/sensorimotor network alternately appear with a lag of about 24/13 ms, corresponding to about π/2 rad in the alpha/beta oscillation. These alternating and orthogonal activities of the resting-state networks may reflect the brain's strategy to achieve both the integration and separation of visual and sensorimotor information via the default mode network. Furthermore, we reveal how these activities consecutively move between the default mode network and the visual/sensorimotor network in tens of milliseconds. They move in different ways depending on their direction, suggesting that distinct mechanisms generate the movements in different directions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43180437/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43180437&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11060-8&gt;10.1038/s42003-026-11060-8&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43180437</guid>
       <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Nicole E Avalon</dc:creator>
-      <dc:creator>Kai Blin</dc:creator>
-      <dc:creator>Arjan Draisma</dc:creator>
-      <dc:creator>Barbara R Terlouw</dc:creator>
-      <dc:creator>Nico L L Louwen</dc:creator>
-      <dc:creator>César Aguilar</dc:creator>
-      <dc:creator>Catarina Loureiro</dc:creator>
-      <dc:creator>Martina Adamek</dc:creator>
-      <dc:creator>Suhad A A Al-Salihi</dc:creator>
-      <dc:creator>Fabrizio Alberti</dc:creator>
-      <dc:creator>Redouan A Anaia</dc:creator>
-      <dc:creator>Hannah E Augustijn</dc:creator>
-      <dc:creator>Chantal D Bader</dc:creator>
-      <dc:creator>Constance B Bailey</dc:creator>
-      <dc:creator>Martin Baunach</dc:creator>
-      <dc:creator>Christine Beemelmanns</dc:creator>
-      <dc:creator>Matthew J Bertin</dc:creator>
-      <dc:creator>Friederike Biermann</dc:creator>
-      <dc:creator>Kenan A J Bozhüyük</dc:creator>
-      <dc:creator>Victor J Carrion</dc:creator>
-      <dc:creator>Gabriel Castro-Falcón</dc:creator>
-      <dc:creator>José D D Cediel-Becerra</dc:creator>
-      <dc:creator>Esteban Charria-Girón</dc:creator>
-      <dc:creator>Yit-Heng Chooi</dc:creator>
-      <dc:creator>Max Crüsemann</dc:creator>
-      <dc:creator>Andres Cumsille</dc:creator>
-      <dc:creator>Paul M D'Agostino</dc:creator>
-      <dc:creator>Tristan de Rond</dc:creator>
-      <dc:creator>Elena Del Pup</dc:creator>
-      <dc:creator>Katherine R Duncan</dc:creator>
-      <dc:creator>Jack G Ganley</dc:creator>
-      <dc:creator>Rachel Gregor</dc:creator>
-      <dc:creator>Novriyandi Hanif</dc:creator>
-      <dc:creator>Lauren N Hart</dc:creator>
-      <dc:creator>Ruolin He</dc:creator>
-      <dc:creator>Darren C Holland</dc:creator>
-      <dc:creator>Edward Kalkreuter</dc:creator>
-      <dc:creator>Kyo Bin Kang</dc:creator>
-      <dc:creator>Vincent Libis</dc:creator>
-      <dc:creator>Cuauhtemoc Licona-Cassani</dc:creator>
-      <dc:creator>Julius Adam V Lopez</dc:creator>
-      <dc:creator>George A Lund</dc:creator>
-      <dc:creator>Shrikant Mantri</dc:creator>
-      <dc:creator>Yvonne Mast</dc:creator>
-      <dc:creator>Monica E McCallum</dc:creator>
-      <dc:creator>Chrats Melkonian</dc:creator>
-      <dc:creator>Joelle Mergola Greef</dc:creator>
-      <dc:creator>Kalindi D Morgan</dc:creator>
-      <dc:creator>Jonathan Parra</dc:creator>
-      <dc:creator>Benjamin Philmus</dc:creator>
-      <dc:creator>Sacha J Pidot</dc:creator>
-      <dc:creator>Serina L Robinson</dc:creator>
-      <dc:creator>Marie-Désirée Schlemper-Scheidt</dc:creator>
-      <dc:creator>Joshua D Smith</dc:creator>
-      <dc:creator>Evi Stegmann</dc:creator>
-      <dc:creator>Robin Teufel</dc:creator>
-      <dc:creator>Kira Tiedge</dc:creator>
-      <dc:creator>Yaojun Tong</dc:creator>
-      <dc:creator>Fidele Tugizimana</dc:creator>
-      <dc:creator>Dana Ulanova</dc:creator>
-      <dc:creator>José M Villalobos Escobedo</dc:creator>
-      <dc:creator>Jaclyn M Winter</dc:creator>
-      <dc:creator>Dong Yang</dc:creator>
-      <dc:creator>Nadine Ziemert</dc:creator>
-      <dc:creator>Ghaeath S K Abbas</dc:creator>
-      <dc:creator>Nida Ahmed</dc:creator>
-      <dc:creator>Daniel Y Akiyama</dc:creator>
-      <dc:creator>Josué Alegría Gómez</dc:creator>
-      <dc:creator>Gajender Aleti</dc:creator>
-      <dc:creator>Tahir Ali</dc:creator>
-      <dc:creator>Muhammad Alsherbiny</dc:creator>
-      <dc:creator>Josiel N Amazonas</dc:creator>
-      <dc:creator>Jhon Wilson A Antido</dc:creator>
-      <dc:creator>Amr A Arishi</dc:creator>
-      <dc:creator>Céline Aubry</dc:creator>
-      <dc:creator>Alya T Augustine</dc:creator>
-      <dc:creator>Mariah J Avila</dc:creator>
-      <dc:creator>Caner Bagci</dc:creator>
-      <dc:creator>Julio C J Barbosa</dc:creator>
-      <dc:creator>Nathan A Bayardo</dc:creator>
-      <dc:creator>Aodhan W Beattie</dc:creator>
-      <dc:creator>Riley P Benedict</dc:creator>
-      <dc:creator>Dardan Beqaj</dc:creator>
-      <dc:creator>Anita Berg</dc:creator>
-      <dc:creator>Tim Berger</dc:creator>
-      <dc:creator>Jordan E Bernaldo-Agüero</dc:creator>
-      <dc:creator>Hellen Bertoletti Barbieri</dc:creator>
-      <dc:creator>Sandra M Bettenbühl</dc:creator>
-      <dc:creator>Tobias Svend-Aage B Beyer-Pedersen</dc:creator>
-      <dc:creator>Joy Birkelbach</dc:creator>
-      <dc:creator>Alexander Bogdanov</dc:creator>
-      <dc:creator>Paul J N Böhm</dc:creator>
-      <dc:creator>Shreyash P Borkar</dc:creator>
-      <dc:creator>Rainer Borriss</dc:creator>
-      <dc:creator>Giulio M Braatz</dc:creator>
-      <dc:creator>Bastian Brand</dc:creator>
-      <dc:creator>Milena Breitenbach</dc:creator>
-      <dc:creator>Andreas Bremges</dc:creator>
-      <dc:creator>Kevin M Bretscher</dc:creator>
-      <dc:creator>Michael W Brigham</dc:creator>
-      <dc:creator>Sebastian Brockmann</dc:creator>
-      <dc:creator>Corinna Brungs</dc:creator>
-      <dc:creator>Brodie W Bulcock</dc:creator>
-      <dc:creator>Fatma Bursali</dc:creator>
-      <dc:creator>Timothy J Bushman</dc:creator>
-      <dc:creator>Ana Calheiros de Carvalho</dc:creator>
-      <dc:creator>Beatriz Cámara</dc:creator>
-      <dc:creator>Carolina Cano-Prieto</dc:creator>
-      <dc:creator>Gabriela Canto-Encalada</dc:creator>
-      <dc:creator>Fausto Carnevale Neto</dc:creator>
-      <dc:creator>Raquel Castelo-Branco</dc:creator>
-      <dc:creator>Fernanda O Chagas</dc:creator>
-      <dc:creator>Ardhendu Chakrabortty</dc:creator>
-      <dc:creator>Ayesha Ahmed Chaudhri</dc:creator>
-      <dc:creator>Vasvi Chaudhry</dc:creator>
-      <dc:creator>Ling Chen</dc:creator>
-      <dc:creator>Simin Chen</dc:creator>
-      <dc:creator>Yuchuan Chen</dc:creator>
-      <dc:creator>Marc G Chevrette</dc:creator>
-      <dc:creator>Maxwell O Chibuogwu</dc:creator>
-      <dc:creator>Luis A Chicoma Rojas</dc:creator>
-      <dc:creator>Hyukjae Choi</dc:creator>
-      <dc:creator>Inyoung Choi</dc:creator>
-      <dc:creator>Jin Won Choi</dc:creator>
-      <dc:creator>Yukyung Choi</dc:creator>
-      <dc:creator>John Chu</dc:creator>
-      <dc:creator>Jeremy Chua</dc:creator>
-      <dc:creator>Melinda S Chue Donahey</dc:creator>
-      <dc:creator>Nayoung Chung</dc:creator>
-      <dc:creator>Jérôme Collemare</dc:creator>
-      <dc:creator>Julian B Cosner</dc:creator>
-      <dc:creator>Kaitlin E Creamer</dc:creator>
-      <dc:creator>Marine Cuau</dc:creator>
-      <dc:creator>Thomas D Dacal-Barahona</dc:creator>
-      <dc:creator>Jean-Félix Dallery</dc:creator>
-      <dc:creator>Luis Caleb Damas-Ramos</dc:creator>
-      <dc:creator>Yousef Dashti</dc:creator>
-      <dc:creator>Illona David-Belgacem</dc:creator>
-      <dc:creator>Marie Dayras</dc:creator>
-      <dc:creator>Paula De França</dc:creator>
-      <dc:creator>Tanya Decker</dc:creator>
-      <dc:creator>Nicola U Defour</dc:creator>
-      <dc:creator>David A Delgadillo</dc:creator>
-      <dc:creator>Gerardo Della Sala</dc:creator>
-      <dc:creator>Axelle E Deroubaix</dc:creator>
-      <dc:creator>Domenico Di Cosmo</dc:creator>
-      <dc:creator>Viviana Di Matteo</dc:creator>
-      <dc:creator>Jelle Dillen</dc:creator>
-      <dc:creator>Yousong Ding</dc:creator>
-      <dc:creator>Saoirse Disney-McKeethen</dc:creator>
-      <dc:creator>Drew T Doering</dc:creator>
-      <dc:creator>Shravan R Dommaraju</dc:creator>
-      <dc:creator>Teresa M Dreckmann</dc:creator>
-      <dc:creator>Qingrong Du</dc:creator>
-      <dc:creator>Suhan Durusu</dc:creator>
-      <dc:creator>Campbell W Eckhardt</dc:creator>
-      <dc:creator>Susan Egbert</dc:creator>
-      <dc:creator>Guillermo Fernandez-Bunster</dc:creator>
-      <dc:creator>Dora Ferreira</dc:creator>
-      <dc:creator>Jonathan Foldi</dc:creator>
-      <dc:creator>Amy E Fraley</dc:creator>
-      <dc:creator>Mario E E Franco</dc:creator>
-      <dc:creator>Romain M M François</dc:creator>
-      <dc:creator>Andri Frediansyah</dc:creator>
-      <dc:creator>Marco Gabrielli</dc:creator>
-      <dc:creator>Adrian E Gadar-Lopez</dc:creator>
-      <dc:creator>Alexander Gale</dc:creator>
-      <dc:creator>Marco V Gallardo Camarena</dc:creator>
-      <dc:creator>Carlos García-Ausencio</dc:creator>
-      <dc:creator>Sanzhima Garmaeva</dc:creator>
-      <dc:creator>Athina Gavriilidou</dc:creator>
-      <dc:creator>Ololade S Gbadebo</dc:creator>
-      <dc:creator>Andrea Gentile</dc:creator>
-      <dc:creator>John D Georgiades</dc:creator>
-      <dc:creator>Felipe Geremia</dc:creator>
-      <dc:creator>Hans Gerstmans</dc:creator>
-      <dc:creator>Luz A González-Salazar</dc:creator>
-      <dc:creator>Melissa González-Sanabria</dc:creator>
-      <dc:creator>Claudio Greco</dc:creator>
-      <dc:creator>Abraham Guerra</dc:creator>
-      <dc:creator>Shaday Guerrero-Flores</dc:creator>
-      <dc:creator>Chun Gui</dc:creator>
-      <dc:creator>Tobias A M Gulder</dc:creator>
-      <dc:creator>Karina Gutiérrez García</dc:creator>
-      <dc:creator>Magnus Haahr</dc:creator>
-      <dc:creator>F P J Haeckl</dc:creator>
-      <dc:creator>Sten Hagen</dc:creator>
-      <dc:creator>Tom J Harryvan</dc:creator>
-      <dc:creator>Karl S Hasberg</dc:creator>
-      <dc:creator>Kristina Haslinger</dc:creator>
-      <dc:creator>Lina Haverney</dc:creator>
-      <dc:creator>Jethro L Hemmann</dc:creator>
-      <dc:creator>Héctor A Hernández-González</dc:creator>
-      <dc:creator>Yusuke Hioki</dc:creator>
-      <dc:creator>Florian Hubrich</dc:creator>
-      <dc:creator>Ji-Yeon Hwang</dc:creator>
-      <dc:creator>Riccardo Iacovelli</dc:creator>
-      <dc:creator>Dumitrita Iftime</dc:creator>
-      <dc:creator>Manoj Jangra</dc:creator>
-      <dc:creator>Daniel J Janzen</dc:creator>
-      <dc:creator>Scott A Jarmusch</dc:creator>
-      <dc:creator>Eunah Jeong</dc:creator>
-      <dc:creator>Pradhuman Jetha</dc:creator>
-      <dc:creator>Clément C Jeunehomme</dc:creator>
-      <dc:creator>Hawook Ji</dc:creator>
-      <dc:creator>Sophie Jin</dc:creator>
-      <dc:creator>Jiayi Jing</dc:creator>
-      <dc:creator>Rachel A Johnson</dc:creator>
-      <dc:creator>Sophie Juenger</dc:creator>
-      <dc:creator>Kartik Juyal</dc:creator>
-      <dc:creator>Sangwook Kang</dc:creator>
-      <dc:creator>Alexander K Kania</dc:creator>
-      <dc:creator>Babanpreet Kaur</dc:creator>
-      <dc:creator>Manpreet Kaur</dc:creator>
-      <dc:creator>Ammara Khalid</dc:creator>
-      <dc:creator>Abujunaid Habib Khan</dc:creator>
-      <dc:creator>Alexander F Kiefer</dc:creator>
-      <dc:creator>Geum Jin Kim</dc:creator>
-      <dc:creator>Hyun Uk Kim</dc:creator>
-      <dc:creator>Jinha Kim</dc:creator>
-      <dc:creator>Sangbeom Kim</dc:creator>
-      <dc:creator>Wonyong Kim</dc:creator>
-      <dc:creator>Martin Klapper</dc:creator>
-      <dc:creator>Cassandra Kollten</dc:creator>
-      <dc:creator>Aleksandra Korenskaia</dc:creator>
-      <dc:creator>Stanislava Kralova</dc:creator>
-      <dc:creator>Malin Kretzschmar</dc:creator>
-      <dc:creator>Monisha Krishnan</dc:creator>
-      <dc:creator>Yelyzaveta Kriukova</dc:creator>
-      <dc:creator>Christian Kronborg Cantalapiedra</dc:creator>
-      <dc:creator>Joon Young Kwon</dc:creator>
-      <dc:creator>Christopher Lambert</dc:creator>
-      <dc:creator>Martin Larralde</dc:creator>
-      <dc:creator>Niels J Larsen</dc:creator>
-      <dc:creator>Ngoc-Thao-Hien Le</dc:creator>
-      <dc:creator>Sarah Lebeer</dc:creator>
-      <dc:creator>Beomsu Lee</dc:creator>
-      <dc:creator>Byeongsub Lee</dc:creator>
-      <dc:creator>Byung Tae Lee</dc:creator>
-      <dc:creator>Hyunbin Lee</dc:creator>
-      <dc:creator>Kyungha Lee</dc:creator>
-      <dc:creator>Brunno C Lemos Araujo</dc:creator>
-      <dc:creator>Shu-Ming Li</dc:creator>
-      <dc:creator>Tina X Li</dc:creator>
-      <dc:creator>Yuze Li</dc:creator>
-      <dc:creator>Annette Lien</dc:creator>
-      <dc:creator>Anne Liong</dc:creator>
-      <dc:creator>Jing Liu</dc:creator>
-      <dc:creator>Lilu Liu</dc:creator>
-      <dc:creator>Isaiah J Lopez</dc:creator>
-      <dc:creator>Shahrzad Lotfi</dc:creator>
-      <dc:creator>Jose Abel Lovaco Flores</dc:creator>
-      <dc:creator>Nataliia V Machushynets</dc:creator>
-      <dc:creator>Sarolt Magyari</dc:creator>
-      <dc:creator>Jessie James L Malit</dc:creator>
-      <dc:creator>Monserrat Manzo-Ruiz</dc:creator>
-      <dc:creator>Filipe Marques</dc:creator>
-      <dc:creator>Marielle V Martin</dc:creator>
-      <dc:creator>Eduardo Martínez-Matus</dc:creator>
-      <dc:creator>Julian A Masloub</dc:creator>
-      <dc:creator>Joleen Masschelein</dc:creator>
-      <dc:creator>Zacharie A Maw</dc:creator>
-      <dc:creator>Marina Maximo</dc:creator>
-      <dc:creator>Daniel S May</dc:creator>
-      <dc:creator>Christina M McBride</dc:creator>
-      <dc:creator>Sydney A McCauslin</dc:creator>
-      <dc:creator>William B Medeiros</dc:creator>
-      <dc:creator>Sofiia Melnyk</dc:creator>
-      <dc:creator>Jeremiah Meloch</dc:creator>
-      <dc:creator>Aske Merrild</dc:creator>
-      <dc:creator>Sarah R Messenger</dc:creator>
-      <dc:creator>Nerea Miró-García</dc:creator>
-      <dc:creator>Jana A Mitrevska</dc:creator>
-      <dc:creator>Ryan Moreira</dc:creator>
-      <dc:creator>Raed Nachawati</dc:creator>
-      <dc:creator>Jiwoo Nam</dc:creator>
-      <dc:creator>Julia F Nepper</dc:creator>
-      <dc:creator>Dinh T Nguyen</dc:creator>
-      <dc:creator>Giang-Son Nguyen</dc:creator>
-      <dc:creator>Hera T Nguyen</dc:creator>
-      <dc:creator>Miriam C Nötzel</dc:creator>
-      <dc:creator>Pascal Nuijten</dc:creator>
-      <dc:creator>Julia O'Hare</dc:creator>
-      <dc:creator>Steven O Orito</dc:creator>
-      <dc:creator>Adam Ossowicki</dc:creator>
-      <dc:creator>Bohdan Ostash</dc:creator>
-      <dc:creator>Hiroshi Otani</dc:creator>
-      <dc:creator>Daniel J Otto</dc:creator>
-      <dc:creator>Sunaina Paliyal</dc:creator>
-      <dc:creator>Fortunato Palma Esposito</dc:creator>
-      <dc:creator>Socorro U Palmon</dc:creator>
-      <dc:creator>Xinya Pan</dc:creator>
-      <dc:creator>Dana S Parade</dc:creator>
-      <dc:creator>Byungho Park</dc:creator>
-      <dc:creator>Eun Jin Park</dc:creator>
-      <dc:creator>Jiyoon Park</dc:creator>
-      <dc:creator>Macy K L Pascual</dc:creator>
-      <dc:creator>Marcos Pedraza Rubio</dc:creator>
-      <dc:creator>Karla A Pentón Delgado</dc:creator>
-      <dc:creator>Huong T Pham</dc:creator>
-      <dc:creator>Thao N Phan</dc:creator>
-      <dc:creator>Victoria Pommer</dc:creator>
-      <dc:creator>Bita Pourmohsenin</dc:creator>
-      <dc:creator>Kridsadakorn Prakinee</dc:creator>
-      <dc:creator>Josephine H I Putnam</dc:creator>
-      <dc:creator>Malik Rakhmanov</dc:creator>
-      <dc:creator>Sangeetha Ramesh</dc:creator>
-      <dc:creator>Josseline Ramos-Figueroa</dc:creator>
-      <dc:creator>Raphael Reher</dc:creator>
-      <dc:creator>Diana R Reis de Sousa</dc:creator>
-      <dc:creator>Thomas Rey</dc:creator>
-      <dc:creator>Silvia Ribeiro Monteiro</dc:creator>
-      <dc:creator>Sébastien Rigali</dc:creator>
-      <dc:creator>Augustin Rigolet</dc:creator>
-      <dc:creator>Lorena Rodriguez Orduña</dc:creator>
-      <dc:creator>Blanca Ruiz-Muñoz</dc:creator>
-      <dc:creator>Adriano Rutz</dc:creator>
-      <dc:creator>Byeol Ryu</dc:creator>
-      <dc:creator>Samuele Sala</dc:creator>
-      <dc:creator>Murrel Saldanha</dc:creator>
-      <dc:creator>Luca Salvi</dc:creator>
-      <dc:creator>Sergio Sanchez</dc:creator>
-      <dc:creator>Eduardo Sánchez-Carvajal</dc:creator>
-      <dc:creator>Cristina Sarmiento Castañeda</dc:creator>
-      <dc:creator>Alessa K Sauter</dc:creator>
-      <dc:creator>Nicolau Sbaraini</dc:creator>
-      <dc:creator>Adéla Schandl</dc:creator>
-      <dc:creator>Ana P M Schiavo</dc:creator>
-      <dc:creator>Pia S Schilling</dc:creator>
-      <dc:creator>Abigail F Scott</dc:creator>
-      <dc:creator>Ludek Sehnal</dc:creator>
-      <dc:creator>Gijs Selten</dc:creator>
-      <dc:creator>Bohyeon Seo</dc:creator>
-      <dc:creator>Néstor Serna-Cardona</dc:creator>
-      <dc:creator>Angela Sester</dc:creator>
-      <dc:creator>Anjali D Shah</dc:creator>
-      <dc:creator>Adilia Shakirova</dc:creator>
-      <dc:creator>Zhuo Shang</dc:creator>
-      <dc:creator>Kyubin Shim</dc:creator>
-      <dc:creator>Tania K Shishido</dc:creator>
-      <dc:creator>Simon Sieber</dc:creator>
-      <dc:creator>Garima Singh</dc:creator>
-      <dc:creator>Kumar Saurabh Singh</dc:creator>
-      <dc:creator>Lovepreet Singh</dc:creator>
-      <dc:creator>Elizabeth Skellam</dc:creator>
-      <dc:creator>Nika Sokolova</dc:creator>
-      <dc:creator>Margherita Sosio</dc:creator>
-      <dc:creator>Cristina I F Sousa</dc:creator>
-      <dc:creator>Julia Spies</dc:creator>
-      <dc:creator>Ivana Staiano</dc:creator>
-      <dc:creator>Matthias G Steiger</dc:creator>
-      <dc:creator>Alena Strüder</dc:creator>
-      <dc:creator>Reed M Stubbendieck</dc:creator>
-      <dc:creator>Tiziana Svenningsen</dc:creator>
-      <dc:creator>Douglas Sweeney</dc:creator>
-      <dc:creator>Judit Szenei</dc:creator>
-      <dc:creator>Sarah Szwarc</dc:creator>
-      <dc:creator>Belay T Tadesse</dc:creator>
-      <dc:creator>Azat Tagirdzhanov</dc:creator>
-      <dc:creator>Babalwa Tembeni</dc:creator>
-      <dc:creator>Roberta Teta</dc:creator>
-      <dc:creator>Anjali Thakur</dc:creator>
-      <dc:creator>Samuel Thamm</dc:creator>
-      <dc:creator>Stepan Tistechok</dc:creator>
-      <dc:creator>Laura R Torres Ortega</dc:creator>
-      <dc:creator>Mustapha Touray</dc:creator>
-      <dc:creator>Nhi N H Tran</dc:creator>
-      <dc:creator>Hsin-Ying Tsai</dc:creator>
-      <dc:creator>Hayama Tsutsumi</dc:creator>
-      <dc:creator>Valdet Uka</dc:creator>
-      <dc:creator>Willow R Ungaro</dc:creator>
-      <dc:creator>Usha Usha</dc:creator>
-      <dc:creator>Lisa Vader</dc:creator>
-      <dc:creator>Anna Vaiana</dc:creator>
-      <dc:creator>Stefhany Valdeiglesias Ichillumpa</dc:creator>
-      <dc:creator>Matisse Van Hee</dc:creator>
-      <dc:creator>Gilles P van Wezel</dc:creator>
-      <dc:creator>Thomas Vernay</dc:creator>
-      <dc:creator>Lana Vianey</dc:creator>
-      <dc:creator>Kristiina Vind</dc:creator>
-      <dc:creator>Sebastian Walesch</dc:creator>
-      <dc:creator>Rime Walieddine</dc:creator>
-      <dc:creator>Rosalie G Wang</dc:creator>
-      <dc:creator>Heiner G Weddeling</dc:creator>
-      <dc:creator>C Valentin Westphal</dc:creator>
-      <dc:creator>Christopher M Whitford</dc:creator>
-      <dc:creator>Wisnu A Wicaksono</dc:creator>
-      <dc:creator>Carsten Wieder</dc:creator>
-      <dc:creator>Fabian Willenborg</dc:creator>
-      <dc:creator>Katherine Williams</dc:creator>
-      <dc:creator>Sam E Williams</dc:creator>
-      <dc:creator>Thomas E Witte</dc:creator>
-      <dc:creator>Dongsoo Yang</dc:creator>
-      <dc:creator>Xinrun Yang</dc:creator>
-      <dc:creator>Jihi Yeom</dc:creator>
-      <dc:creator>Zhiyong Yin</dc:creator>
-      <dc:creator>Hyunji Yoon</dc:creator>
-      <dc:creator>Ian S Yunus</dc:creator>
-      <dc:creator>Oleksandr Yushchuk</dc:creator>
-      <dc:creator>Leonardo Zamora-Leiva</dc:creator>
-      <dc:creator>Susana Zapata-García</dc:creator>
-      <dc:creator>Alina Zimmermann</dc:creator>
-      <dc:creator>Christian Zimmermann</dc:creator>
-      <dc:creator>Yutong Zou</dc:creator>
-      <dc:creator>Cristal Zuniga</dc:creator>
-      <dc:creator>Nelly Sélem-Mojica</dc:creator>
-      <dc:creator>Roger G Linington</dc:creator>
-      <dc:creator>Justin J J van der Hooft</dc:creator>
-      <dc:creator>Mitja M Zdouc</dc:creator>
-      <dc:creator>Tilmann Weber</dc:creator>
-      <dc:creator>Marnix H Medema</dc:creator>
+      <dc:creator>Yusuke Takeda</dc:creator>
+      <dc:creator>Nobuo Hiroe</dc:creator>
+      <dc:creator>Okito Yamashita</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Time-locked activities of resting-state networks that transiently occur in human resting-state brain activities</dc:title>
+      <dc:identifier>pmid:43180437</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-11060-8</dc:identifier>
+    </item>
+    <item>
+      <title>Structural insights into late-stage photosystem II assembly by Psb32</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43180393/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 12;17(1):12393. doi: 10.1038/s41467-026-79774-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Photosystem II (PSII) assembly is a stepwise process in which intermediate complexes with auxiliary proteins are transiently formed to allow efficient de novo biogenesis or repair of damaged PSII. In particular, the role of extrinsic PSII subunits (PsbO, PsbU, PsbV) and auxiliary proteins such as Psb27 for the formation and photoactivation of the Mn&lt;sub&gt;4&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;Ca cluster, which catalyzes the unique water splitting reaction in mature PSII, remains unclear. In this work, we have determined the cryo-EM structure of two late-stage PSII assembly intermediates from Thermosynechococcus vestitus BP-1. In contrast to previous studies, the resulting monomeric PSII complexes contain both PsbJ and Psb27 and exhibit a fully mature acceptor side, while the oxygen evolving complex (OEC) is still in an immature state. The second complex additionally associates with the late-acting assembly factor Psb32 and the extrinsic subunit PsbV. While Psb32 has received little attention, its proposed role in the complex challenges the previous assumption that all extrinsic subunits associate spontaneously, as well as the notion that PsbO initiates binding and solely drives OEC formation. Our structures of the Psb27-PSII and Psb32-PSII intermediates provide novel insights into how structural changes of C-termini of the D1 and D2 core proteins regulate maturation of the OEC and how the catalytic side is prepared for binding of the Mn&lt;sub&gt;4&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;Ca cluster. The Psb32-PSII complex potentially represents the final PSII assembly intermediate that precedes the incorporation and photoactivation of the Mn&lt;sub&gt;4&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;Ca cluster, allowing us to explain the final steps in the PSII biogenesis and assembly pipeline in great detail, as only the two extrinsic subunits PsbO and PsbU are missing.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43180393/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43180393&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79774-1&gt;10.1038/s41467-026-79774-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43180393</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Stefan Bohn</dc:creator>
+      <dc:creator>Yat Kei Lo</dc:creator>
+      <dc:creator>Jan Lambertz</dc:creator>
+      <dc:creator>Gyana Prakash Mahapatra</dc:creator>
+      <dc:creator>Jakob Meier-Credo</dc:creator>
+      <dc:creator>Torben Fürtges</dc:creator>
+      <dc:creator>Pasqual Liauw</dc:creator>
+      <dc:creator>Raphael Gasper</dc:creator>
+      <dc:creator>Dennis Wiens</dc:creator>
+      <dc:creator>Julian D Langer</dc:creator>
+      <dc:creator>Georg Hochberg</dc:creator>
+      <dc:creator>Eckhard Hofmann</dc:creator>
+      <dc:creator>Till Rudack</dc:creator>
+      <dc:creator>Marc M Nowaczyk</dc:creator>
+      <dc:creator>Jan M Schuller</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nature communications</dc:source>
+      <dc:title>Structural insights into late-stage photosystem II assembly by Psb32</dc:title>
+      <dc:identifier>pmid:43180393</dc:identifier>
+      <dc:identifier>doi:10.1038/s41467-026-79774-1</dc:identifier>
+    </item>
+    <item>
+      <title>Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43180388/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 12;17(1):12392. doi: 10.1038/s41467-026-81062-x.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43180388/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43180388&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-81062-x&gt;10.1038/s41467-026-81062-x&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43180388</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Isabel Manrique-Gil</dc:creator>
+      <dc:creator>Charlene Dambire</dc:creator>
+      <dc:creator>Susana Ubeda-Tomás</dc:creator>
+      <dc:creator>Gunjan Sharma</dc:creator>
+      <dc:creator>Mohamad Abbas</dc:creator>
+      <dc:creator>Cristina Sousa Correia</dc:creator>
+      <dc:creator>Andrea Bombana</dc:creator>
+      <dc:creator>Ranjan Swarup</dc:creator>
+      <dc:creator>Nicholas J Mitchell</dc:creator>
+      <dc:creator>Neil J Oldham</dc:creator>
+      <dc:creator>Michael J Holdsworth</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nature communications</dc:source>
+      <dc:title>Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana</dc:title>
+      <dc:identifier>pmid:43180388</dc:identifier>
+      <dc:identifier>doi:10.1038/s41467-026-81062-x</dc:identifier>
+    </item>
+    <item>
+      <title>ZFP4 and ZFP7 regulate gibberellin biosynthesis and environmental signals to control plant development</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179522/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 11;45(12):118457. doi: 10.1016/j.celrep.2026.118457. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The transition from vegetative to reproductive development is regulated by both endogenous and environmental cues, but the mechanisms controlling these signals remain incompletely understood. We show that closely related C2H2 zinc finger proteins, ZFP4 and ZFP7, act redundantly to repress flowering. Genome-wide binding analysis revealed that ZFP7 binds to GA20OX2, which encodes a rate-limiting gibberellin biosynthetic enzyme, and COR28, a light- and cold-induced gene. RT-qPCR showed that ZFP4 and ZFP7 redundantly repress GA20OX2, COR28, and its partner gene COR27. Genetic interaction analyses further support that these genes act downstream of ZFP4 and ZFP7 in the regulation of flowering, hypocotyl development, and freezing tolerance. Together, our results suggest that ZFP4 and ZFP7 function redundantly to regulate hormonal and environmental inputs to control growth and flowering time. In addition, these proteins remain relatively stable during cold acclimation, limiting excessive upregulation of COR27 and COR28 while contributing to freezing tolerance.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179522/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179522&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118457&gt;10.1016/j.celrep.2026.118457&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179522</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Tieqiang Hu</dc:creator>
+      <dc:creator>Veronica Crista Perez</dc:creator>
+      <dc:creator>Hongliang Zhang</dc:creator>
+      <dc:creator>Yi Zou</dc:creator>
+      <dc:creator>Korri S Weldon</dc:creator>
+      <dc:creator>Mandy R Hinojosa</dc:creator>
+      <dc:creator>Yifei Liao</dc:creator>
+      <dc:creator>Liren Du</dc:creator>
+      <dc:creator>Zhao Lai</dc:creator>
+      <dc:creator>Jian Hua</dc:creator>
+      <dc:creator>Zhiyong Wang</dc:creator>
+      <dc:creator>Mingli Xu</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>ZFP4 and ZFP7 regulate gibberellin biosynthesis and environmental signals to control plant development</dc:title>
+      <dc:identifier>pmid:43179522</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118457</dc:identifier>
+    </item>
+    <item>
+      <title>CD40 agonism and checkpoint blockade reshape myeloid-T cell communication networks in melanoma</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179521/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 11;45(12):118423. doi: 10.1016/j.celrep.2026.118423. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Myeloid-targeted immunotherapies aim to rescue responses to immune checkpoint blockade (ICB) in resistant tumors but the required underlying myeloid-T cell communication networks are unknown. Resolving these networks from single-cell RNA-sequencing data has been challenging because standard inference methods average ligand-receptor expression across cell-type clusters and disregard the heterogeneous immune cell responses induced by therapy. Pairing single-cell-resolved cell-cell communication inference with differential abundance testing, we predicted how agonistic CD40 antibody plus ICB rewires the YUMMER1.7 melanoma microenvironment along two parallel programs. Macrophage heterogeneity resolves within 24 h into spatially distinct niches: an enriched CXCL9/10/IL-18 effector axis to CD8&lt;sup&gt;+&lt;/sup&gt; T cells and a depleted IL-10 suppressive axis. Dendritic cell heterogeneity resolves over 72 h, consolidating into a durable mregDC-T cell antigen-presentation hub built around IL-15, IL-27, and CXCL16, a signature with concordant support in human CD40ag-treated tumors. More broadly, single-cell-resolved communication inference can identify treatment-associated signaling programs for mechanistic investigation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179521/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179521&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118423&gt;10.1016/j.celrep.2026.118423&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179521</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Kate Bridges</dc:creator>
+      <dc:creator>Gabriela A Pizzurro</dc:creator>
+      <dc:creator>Alev Baysoy</dc:creator>
+      <dc:creator>Janani P Baskaran</dc:creator>
+      <dc:creator>Ziyan Xu</dc:creator>
+      <dc:creator>Varsha Mathew</dc:creator>
+      <dc:creator>Victoria Tripple</dc:creator>
+      <dc:creator>Michael LaPorte</dc:creator>
+      <dc:creator>Koonam Park</dc:creator>
+      <dc:creator>William Damsky</dc:creator>
+      <dc:creator>Harriet M Kluger</dc:creator>
+      <dc:creator>Rong Fan</dc:creator>
+      <dc:creator>Susan M Kaech</dc:creator>
+      <dc:creator>Marcus W Bosenberg</dc:creator>
+      <dc:creator>Kathryn Miller-Jensen</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>CD40 agonism and checkpoint blockade reshape myeloid-T cell communication networks in melanoma</dc:title>
+      <dc:identifier>pmid:43179521</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118423</dc:identifier>
+    </item>
+    <item>
+      <title>Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179520/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 11;45(12):118391. doi: 10.1016/j.celrep.2026.118391. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Although Staphylococcus aureus colonization is a recognized contributor to atopic dermatitis (AD) pathogenesis, the genetic determinants underlying bacterial colonization on AD-affected skin remain incompletely defined. Through an integrated analysis of microbiome and phenotypic characterization of S. aureus isolates from patients with AD, we establish an association between bacterial biofilm proficiency and disease severity. This hyper-biofilm formation is associated with a significant reduction in SaeRS activity, which is a key mediator of S. aureus adaptation to cutaneous stressors. Comprehensive transcriptomic and proteomic analyses demonstrate that SaeRS downregulation promotes cutaneous colonization via upregulation of SdrC, thereby promoting bacterial adherence on inflamed skin. Single-cell RNA sequencing further confirms that SdrC amplifies IL-33-driven inflammation in a murine AD model. Collectively, these findings establish the SaeRS-SdrC regulatory axis as a critical mediator of crosstalk between S. aureus and host in AD pathophysiology, highlighting SdrC as a promising therapeutic target for inflammatory skin disorders.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179520/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179520&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118391&gt;10.1016/j.celrep.2026.118391&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179520</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Nadira Nurxat</dc:creator>
+      <dc:creator>Na Zhao</dc:creator>
+      <dc:creator>Shucui Wang</dc:creator>
+      <dc:creator>Xilong Zhang</dc:creator>
+      <dc:creator>Yanan Guo</dc:creator>
+      <dc:creator>Qin Zeng</dc:creator>
+      <dc:creator>Xing Han</dc:creator>
+      <dc:creator>Hanlu Wang</dc:creator>
+      <dc:creator>Yanan Zhao</dc:creator>
+      <dc:creator>Peng Guo</dc:creator>
+      <dc:creator>Ying Jian</dc:creator>
+      <dc:creator>Hua Wang</dc:creator>
+      <dc:creator>Yali Yang</dc:creator>
+      <dc:creator>Min Li</dc:creator>
+      <dc:creator>Ming Li</dc:creator>
+      <dc:creator>Qian Liu</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC</dc:title>
+      <dc:identifier>pmid:43179520</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118391</dc:identifier>
+    </item>
+    <item>
+      <title>Multicellular niche engineering promotes vascular and endocrine maturation in stem cell-derived islets</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 11;45(12):118429. doi: 10.1016/j.celrep.2026.118429. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Pancreatic islet maturation depends on coordinated interactions between endocrine, endothelial, stromal, and extracellular matrix (ECM) compartments. However, current stem cell-derived islet (SC-islet) culture systems incompletely reproduce this multicellular microenvironment in vitro. Here, we engineered vascularized SC-islets (vSC-islets) by combining SC-islets, stem cell-derived endothelial cells, and stromal cells within a hydrogel-based 3D culture system that supports vascular self-organization. vSC-islets exhibited enhanced glucose-responsive insulin secretion, increased insulin content, and improved suppression of basal insulin release despite limited transcriptional remodeling of SC-β cells, suggesting niche-dependent enhancement of β cell function without broad transcriptional maturation. In contrast, SC-α cells acquired maturation-associated metabolic gene programs and exhibited improved glucose-dependent glucagon regulation. Endothelial and stromal cells acquired islet niche-associated transcriptional programs linked to ECM remodeling, angiogenic signaling, and smooth muscle-associated gene expression. Together, these findings demonstrate that multicellular niche engineering promotes vascular and endocrine maturation in human SC-islets and establishes a platform for studying islet niche biology in vitro.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179519/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179519&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118429&gt;10.1016/j.celrep.2026.118429&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179519</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Caroline Remmert</dc:creator>
+      <dc:creator>Sandra Wiedenmann</dc:creator>
+      <dc:creator>Nicole Katarina Rogers</dc:creator>
+      <dc:creator>Alina Platen</dc:creator>
+      <dc:creator>Kei Kozawa</dc:creator>
+      <dc:creator>Moritz Schrottenholzer</dc:creator>
+      <dc:creator>Eunike Sawitning Ayu Setyono</dc:creator>
+      <dc:creator>Maren Marder</dc:creator>
+      <dc:creator>Henrik Semb</dc:creator>
+      <dc:creator>Heiko Lickert</dc:creator>
+      <dc:creator>Matthias Meier</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>Multicellular niche engineering promotes vascular and endocrine maturation in stem cell-derived islets</dc:title>
+      <dc:identifier>pmid:43179519</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118429</dc:identifier>
+    </item>
+    <item>
+      <title>NOP2 selectively promotes rRNA maturation to drive 60S ribosome biogenesis and nucleolar hypertrophy in kidney cancer cells</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179516/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 12;46(1):118476. doi: 10.1016/j.celrep.2026.118476. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Enlarged nucleoli are a hallmark of clear cell renal cell carcinoma (ccRCC), yet the mechanisms driving nucleolar enlargement and increased activity remain unclear. Here, we identify NOP2 as a cancer-selective driver of 60S ribosomal subunit biogenesis, translation, and ccRCC growth. NOP2 depletion disrupts nucleolar structure and suppresses translation and growth in ccRCC cells while minimally affecting normal kidney cells, whereas NOP2 overexpression expands nucleolar area and increases translation and cell growth. The NOP2 interactome revealed previously unrecognized associations with ribosome biogenesis factors NOP56, NOP58, and DDX21, which are coordinately elevated with NOP2 in ccRCC tumors and required for nucleolar structure, protein synthesis, and growth. NOP2 selectively controls 28S and 5.8S rRNA processing and 60S assembly, whereas NOP56 and NOP58 support maturation of both ribosomal subunits. NOP2 depletion more profoundly affects ribosome biogenesis and ccRCC growth than NOP56 or NOP58 depletion, identifying NOP2 as a selective therapeutic vulnerability in ccRCC.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179516/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179516&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118476&gt;10.1016/j.celrep.2026.118476&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179516</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Isabella N DePasquale</dc:creator>
+      <dc:creator>Shun Fang</dc:creator>
+      <dc:creator>Arlene P Levario</dc:creator>
+      <dc:creator>Nishara S Yapa</dc:creator>
+      <dc:creator>Yi-Heng Hao</dc:creator>
+      <dc:creator>Afshan F Nawas</dc:creator>
+      <dc:creator>Tolga Cagatay</dc:creator>
+      <dc:creator>Stephan Daetwyler</dc:creator>
+      <dc:creator>Gabriella Herrera</dc:creator>
+      <dc:creator>Li Li</dc:creator>
+      <dc:creator>Komal Sethia</dc:creator>
+      <dc:creator>Prema L Mallipeddi</dc:creator>
+      <dc:creator>Jeffrey Miyata</dc:creator>
+      <dc:creator>Jong-Sun Lee</dc:creator>
+      <dc:creator>Xiaoqiang Zhu</dc:creator>
+      <dc:creator>Marcel Mettlen</dc:creator>
+      <dc:creator>Chunhui Jiang</dc:creator>
+      <dc:creator>Hua Zhong</dc:creator>
+      <dc:creator>Reto Fiolka</dc:creator>
+      <dc:creator>Jinfan Wang</dc:creator>
+      <dc:creator>Nicholas K Conrad</dc:creator>
+      <dc:creator>Joshua Mendell</dc:creator>
+      <dc:creator>Bruce Posner</dc:creator>
+      <dc:creator>Satwik Rajaram</dc:creator>
+      <dc:creator>Beatriz M A Fontoura</dc:creator>
+      <dc:creator>James Brugarolas</dc:creator>
+      <dc:creator>Payal Kapur</dc:creator>
+      <dc:creator>Maralice Conacci-Sorrell</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>NOP2 selectively promotes rRNA maturation to drive 60S ribosome biogenesis and nucleolar hypertrophy in kidney cancer cells</dc:title>
+      <dc:identifier>pmid:43179516</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118476</dc:identifier>
+    </item>
+    <item>
+      <title>Chromatin licenses microglial mitochondria to inflame the Alzheimer's brain</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179515/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 12;46(1):118499. doi: 10.1016/j.celrep.2026.118499. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Published in Neuron, Liu et al.&lt;sup&gt;1&lt;/sup&gt; identify the histone acetyltransferase KAT7 as an epigenetic driver of mitochondrial DNA-dependent inflammation in microglia. Inhibiting KAT7 limits neuroinflammation, lowers amyloid burden, and rescues cognition in Alzheimer's mice.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179515/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179515&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118499&gt;10.1016/j.celrep.2026.118499&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179515</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Stefano Pluchino</dc:creator>
+      <dc:creator>Luca Peruzzotti-Jametti</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Cell reports</dc:source>
+      <dc:title>Chromatin licenses microglial mitochondria to inflame the Alzheimer's brain</dc:title>
+      <dc:identifier>pmid:43179515</dc:identifier>
+      <dc:identifier>doi:10.1016/j.celrep.2026.118499</dc:identifier>
+    </item>
+    <item>
+      <title>GIFE-HGT: a genome-wide identifier for eukaryote horizontal gene transfer</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179286/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Brief Bioinform&lt;/b&gt;. 2026 Nov 2;27(6):bbag506. doi: 10.1093/bib/bbag506.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Horizontal gene transfer (HGT) is increasingly recognized as a pivotal driver of eukaryotic genome evolution, yet its genome-wide detection remains challenging due to the vast size and complexity of eukaryotic genomes. Current methods for identifying HGT regions (HGTs) in eukaryotes are limited in protein-coding regions only. Here, we present GIFE-HGT, a systematic method for the genome-wide identification of HGTs in eukaryotes. Unlike existing approaches, our method detects not only HGTs in protein-coding regions but also HGTs in non-coding regions, enabling a more comprehensive analysis of HGT events. We categorized reference species into three taxonomy-aware groups: self-group (SG), closely related group (CRG), and distantly related group (DRG), which allows GIFE-HGT to identify HGTs occurred to the common ancestor of all species in SG. By systematic configuring the three groups, GIFE-HGT can identify both ancient and recent HGTs. Additionally, GIFE-HGT incorporates an optional sequence composition-based screening module to accelerate HGT detection without sacrificing precision, significantly reducing computational overhead. Rigorous validation using both simulated and real datasets demonstrates that GIFE-HGT achieves high accuracy while maintaining computational efficiency, making it a robust tool for large-scale HGT analysis in eukaryotes. GIFE-HGT is freely available at https://github.com/SJTU-CGM/GIFE-HGT.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179286/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179286&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13863230/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13863230&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bib/bbag506&gt;10.1093/bib/bbag506&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179286</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Kun Li</dc:creator>
+      <dc:creator>Fazhe Yan</dc:creator>
+      <dc:creator>Zhongqu Duan</dc:creator>
+      <dc:creator>Chaochun Wei</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Briefings in bioinformatics</dc:source>
+      <dc:title>GIFE-HGT: a genome-wide identifier for eukaryote horizontal gene transfer</dc:title>
+      <dc:identifier>pmid:43179286</dc:identifier>
+      <dc:identifier>pmc:PMC13863230</dc:identifier>
+      <dc:identifier>doi:10.1093/bib/bbag506</dc:identifier>
+    </item>
+    <item>
+      <title>DNA replication and recovery from replication stress are regulated by PARG catalytic activity and PARG-PCNA condensate formation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179139/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1355. doi: 10.1093/nar/gkag1355.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Poly(ADP-ribosyl)ation (PARylation) is a post-translational protein modification implicated in all processes that take place on DNA: DNA replication, transcription, and DNA damage response. PARylation is dynamically regulated by the PAR-degrading enzyme PARG and perturbation of PARylation dynamics through PARG depletion or inhibition impairs replication fork speed and fork restart after replication stress. PARG strongly associates with the replication scaffolding protein proliferating cell nuclear antigen (PCNA) through a PCNA-interacting protein motif (PIP-box) within its disordered regulatory region. Here we show that PARG-PCNA interaction triggers condensate formation of PARG and PCNA in vitro. Individually, full length PARG and PCNA do not form condensates in vitro. When combined, they form highly dynamic condensates, which exhibit liquid-like properties as revealed by fluorescence recovery after photobleaching experiments. The PIP-box motif in PARG drives PARG-PCNA condensate formation, while the adjacent charged patch upstream of this motif regulates condensate size. DNA fibre assays show that both PARG-PCNA condensation and PARG catalytic activity promote replication fork progression, and that PARG catalytic activity is additionally required for recovery from prolonged hydroxyurea-induced replication stress. PAR accumulation increases condensate size in vitro and replication foci in cells. This study represents the first characterization of molecular features that could drive clustering within replication factories through interactions between PCNA and PCNA-interacting proteins such as PARG.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179139/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179139&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13862897/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13862897&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1355&gt;10.1093/nar/gkag1355&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179139</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Rebecca Schneeweiss</dc:creator>
+      <dc:creator>Rodrigo Martín-Rufo</dc:creator>
+      <dc:creator>Lena Walch</dc:creator>
+      <dc:creator>Lisa-Marie Appel</dc:creator>
+      <dc:creator>Tanja Kaufmann</dc:creator>
+      <dc:creator>Alexandra Ingrassia</dc:creator>
+      <dc:creator>Maranda R McDonald</dc:creator>
+      <dc:creator>Anton Polyansky</dc:creator>
+      <dc:creator>Bojan Žagrović</dc:creator>
+      <dc:creator>Anthony Leung</dc:creator>
+      <dc:creator>Emilio Lecona</dc:creator>
+      <dc:creator>Dea Slade</dc:creator>
       <dc:date>2026-12-12</dc:date>
       <dc:source>Nucleic acids research</dc:source>
-      <dc:title>MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration</dc:title>
-      <dc:identifier>pmid:43177858</dc:identifier>
-      <dc:identifier>doi:10.1093/nar/gkag1161</dc:identifier>
+      <dc:title>DNA replication and recovery from replication stress are regulated by PARG catalytic activity and PARG-PCNA condensate formation</dc:title>
+      <dc:identifier>pmid:43179139</dc:identifier>
+      <dc:identifier>pmc:PMC13862897</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1355</dc:identifier>
     </item>
     <item>
-      <title>A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173249/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12385. doi: 10.1038/s41467-026-80286-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Advances in targeted protein degradation have driven the development of proteolysis-targeting chimera (PROTAC) prodrugs to improve tissue selectivity. However, the potential biological consequences of PROTAC molecules that are released from dying cells following treatment with conventional PROTACs, or their prodrugs remain largely unexplored. Herein, we demonstrate that the released PROTAC molecules can diffuse into neighboring healthy cells, eliciting a "bystander effect", analogous to that known for antibody-drug conjugates (ADCs), leading to off-tissue toxicity. To address potential safety concerns, we develop a class of PROTACs termed fully life cycle-regulated PROTACs (FLCR-PROTACs), which are precisely regulated by dual stimuli before and after tumor cells death, enabling control over their entire pharmacological life cycle-from activation, targeted action to cleavage deactivation-thereby achieving spatiotemporal precision in therapeutic action. The target compound P4-1, a VHL-recruiting BRD4 degrader incorporating a nitroreductase (NTR)-responsive moiety and a cathepsin B (CTB)-cleavable dipeptide sequence, is identified as a highly potent FLCR-PROTAC, exhibiting high tumor selectivity and minimal off-tissue toxicity. This work provides a potential approach for developing safer and more precisely controlled PROTACs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173249/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173249&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80286-1&gt;10.1038/s41467-026-80286-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173249</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Shi Shi</dc:creator>
-      <dc:creator>Yu Du</dc:creator>
-      <dc:creator>Xiaojie Zhang</dc:creator>
-      <dc:creator>Jianmin Liu</dc:creator>
-      <dc:creator>Biao Chen</dc:creator>
-      <dc:creator>Yijia Qiu</dc:creator>
-      <dc:creator>Xinran Wang</dc:creator>
-      <dc:creator>Wenxin Yan</dc:creator>
-      <dc:creator>Yiting Xiao</dc:creator>
-      <dc:creator>Yi Zou</dc:creator>
-      <dc:creator>Hongfeng Gu</dc:creator>
-      <dc:creator>Ping Wei</dc:creator>
-      <dc:creator>Roderich D Süssmuth</dc:creator>
-      <dc:creator>Yungen Xu</dc:creator>
-      <dc:creator>Qihua Zhu</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation</dc:title>
-      <dc:identifier>pmid:43173249</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80286-1</dc:identifier>
+      <title>Increased competition for eIF4 factors or 40S ribosomal subunits disfavors translation preinitiation complex assembly on poorly translated mRNAs with high G/A nucleotide ratios in 5' leaders</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179138/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1305. doi: 10.1093/nar/gkag1305.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;The ribosome concentration model (RCM) posits that deprivation of ribosomal subunits reprograms translation to favor mRNAs with high initiation rates. We tested the RCM using the yeast reconstituted initiation system by measuring preinitiation complex (PIC) assembly on all native mRNAs in parallel (Rec-Seq) at different 40S subunit concentrations. We found broad agreement with the RCM, as mRNAs showing the largest decreases in PIC assembly on reducing [40S] tend to be the least efficient at the lowest [40S]/[mRNA] ratio tested and to display low translational efficiencies (TEs) in wild-type yeast. Conclusions in line with the RCM also emerged from Rec-Seq conducted in the absence of mRNA-recruitment factors eIF4E-eIF4G or eIF4B, and by ribosome profiling analysis of a tif3Δ mutant lacking eIF4B, wherein mRNAs least efficient in PIC assembly or translation in the absence of factor tend to show the greatest impairment when factor is withdrawn and to exhibit low TEs in yeast. Remarkably, occurrence of G nucleotides in 5'UTRs is associated with low PIC assembly and TE in vivo and with heightened sensitivity to limiting 40S and initiation factors. We propose that G residues impede processive ribosomal scanning in a manner mitigated by eIF4 factors and high rates of PIC recruitment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179138/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179138&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13862895/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13862895&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1305&gt;10.1093/nar/gkag1305&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179138</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Fujun Zhou</dc:creator>
+      <dc:creator>Meizhen Hou</dc:creator>
+      <dc:creator>Jon R Lorsch</dc:creator>
+      <dc:creator>Alan G Hinnebusch</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Increased competition for eIF4 factors or 40S ribosomal subunits disfavors translation preinitiation complex assembly on poorly translated mRNAs with high G/A nucleotide ratios in 5' leaders</dc:title>
+      <dc:identifier>pmid:43179138</dc:identifier>
+      <dc:identifier>pmc:PMC13862895</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1305</dc:identifier>
     </item>
     <item>
-      <title>Medical imaging utilization in preterm and term infants and associated cancer risk</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173241/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):11922. doi: 10.1038/s41467-026-79682-4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Medical imaging using ionizing radiation may be necessary in early infancy, particularly for preterm infants, but its long-term cancer risks are uncertain. We follow a cohort of 1,073,995 infants born between 1996 and 2024 across five U.S. healthcare systems. During the first 6 months of life, 96.5% of extremely preterm infants undergo radiation-based imaging compared with 12.3% of term infants. Here we show higher cancer risk among those with higher cumulative radiation dose from medical imaging, with an excess relative risk of 1.55 (95% CI, 0.42 to 3.08) per 100 mGy increase in organ dose. Cancer incidence by age 21 years is 14.9 per 10,000 higher among children who undergo radiation-based imaging than among those who do not (41.6 versus 26.7 cancers per 10,000 children). These findings support clinical justification, protocol optimization, dose minimization, and use of non-ionizing imaging modalities when clinically appropriate.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173241/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173241&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79682-4&gt;10.1038/s41467-026-79682-4&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173241</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Diana L Miglioretti</dc:creator>
-      <dc:creator>Susan Alber</dc:creator>
-      <dc:creator>Marilyn L Kwan</dc:creator>
-      <dc:creator>Malini Mahendra</dc:creator>
-      <dc:creator>Carly Stewart</dc:creator>
-      <dc:creator>Wesley E Bolch</dc:creator>
-      <dc:creator>Trung Tran</dc:creator>
-      <dc:creator>Cameron Kofler</dc:creator>
-      <dc:creator>Erin J A Bowles</dc:creator>
-      <dc:creator>Robert T Greenlee</dc:creator>
-      <dc:creator>Jason D Pole</dc:creator>
-      <dc:creator>Sheila Weinmann</dc:creator>
-      <dc:creator>Rebecca Smith-Bindman</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Medical imaging utilization in preterm and term infants and associated cancer risk</dc:title>
-      <dc:identifier>pmid:43173241</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79682-4</dc:identifier>
+      <title>Maintenance of an episomal viral genome through imperfect replication and segregation mechanisms</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179137/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1219. doi: 10.1093/nar/gkag1219.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Kaposi's sarcoma herpesvirus (KSHV) persists in latently infected cells as a multicopy, extrachromosomal episome. Episome replication is facilitated by the viral protein "latency-associated nuclear antigen" (LANA), which also tethers KSHV terminal repeat (TR) DNA to mitotic chromosomes so that episomes segregate to progeny nuclei. LANA concentrates at episomes, appearing microscopically as "dots." Using GFP-LANA dots as episome indicators, here we investigate the efficiency of LANA-mediated KSHV replication and segregation. In fixed and live cells, we studied episomes containing eight TR elements or full-length KSHV. We developed an algorithm to extract episome counts from imperfectly resolved GFP-LANA dots and a mathematical model of replication and segregation with a statistical inference framework to infer viral dynamics. We found that nuclear partitioning was nonrandom and that KSHV replication and segregation efficiencies were ∼80%-90%. Simulations of persistence (also applicable to other episomal systems, including viral or extrachromosomal DNAs (ecDNAs)) showed that replication is the primary determinant of episome loss, while segregation influences copy number variance. Our projections preclude lifelong KSHV persistence without mechanisms such as cell-survival benefits to infection or periodic lytic replication. Lastly, we identify the minimal replication efficiency required to sustain growth of KSHV-dependent malignancies, offering insights into potential treatment strategies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179137/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179137&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13862900/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13862900&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1219&gt;10.1093/nar/gkag1219&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179137</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Franceline Juillard</dc:creator>
+      <dc:creator>Madeleine S Gastonguay</dc:creator>
+      <dc:creator>Agnieszka Szymula</dc:creator>
+      <dc:creator>Komal Raina</dc:creator>
+      <dc:creator>Julie Tram</dc:creator>
+      <dc:creator>Jeffrey M Gerold</dc:creator>
+      <dc:creator>Shijun Li</dc:creator>
+      <dc:creator>Patrick Lomonte</dc:creator>
+      <dc:creator>João Pedro Simas</dc:creator>
+      <dc:creator>Alison L Hill</dc:creator>
+      <dc:creator>Kenneth M Kaye</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Maintenance of an episomal viral genome through imperfect replication and segregation mechanisms</dc:title>
+      <dc:identifier>pmid:43179137</dc:identifier>
+      <dc:identifier>pmc:PMC13862900</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1219</dc:identifier>
     </item>
     <item>
-      <title>Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173225/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12386. doi: 10.1038/s41467-026-79861-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Chronic inflammation and loss of Foxp3&lt;sup&gt;+&lt;/sup&gt; regulatory T (Treg) cells in the visceral adipose tissue (VAT) are hallmarks of the pathogenesis of insulin resistance and obesity. This study explores the roles of VAT Treg cells from thymic (tTreg) and peripheral (pTreg) developmental origin, revealing their opposing roles in metabolic inflammation. Obesity selectively destabilizes VAT tTreg cells, but not pTreg cells, through pro-inflammatory cytokine signaling known to downregulate Foxp3 expression, thereby driving their clonal expansion into obesogenic Foxp3⁻IFN-γ⁺ effector T cells and enhancing pro-inflammatory type 1 responses. Genetic tTreg ablation prevents this shift, promoting anti-inflammatory type 2 responses, reduced body weight, and improved insulin resistance. Compared to their tTreg counterpart, pTreg cells are functionally well adapted to maintain VAT homeostasis and protect against obesity. Genetic pTreg ablation promotes spontaneous obesity symptoms even with physiological calorie intake, and worsened VAT inflammation and liver steatosis on a high-calorie diet. These findings highlight tTreg instability as a pathogenic threat and pTreg cells as crucial regulators of metabolic homeostasis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173225/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173225&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79861-3&gt;10.1038/s41467-026-79861-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173225</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Acelya Yilmazer</dc:creator>
-      <dc:creator>Dimitra Maria Zevla</dc:creator>
-      <dc:creator>Anika Aderhold</dc:creator>
-      <dc:creator>Anne Eugster</dc:creator>
-      <dc:creator>Sara Salome Helbich</dc:creator>
-      <dc:creator>Marie Boernert</dc:creator>
-      <dc:creator>Basak Torun</dc:creator>
-      <dc:creator>Elda Marsela</dc:creator>
-      <dc:creator>Emre Kirgin</dc:creator>
-      <dc:creator>Bettina Gercken</dc:creator>
-      <dc:creator>Emma Anastasia Semmer</dc:creator>
-      <dc:creator>Susanne Weiche</dc:creator>
-      <dc:creator>Andreas Dahl</dc:creator>
-      <dc:creator>Andreas Petzold</dc:creator>
-      <dc:creator>Olivia Kershaw</dc:creator>
-      <dc:creator>Antonios Chatzigeorgiou</dc:creator>
-      <dc:creator>Michael Delacher</dc:creator>
-      <dc:creator>Susan Schlenner</dc:creator>
-      <dc:creator>Vasileia Ismini Alexaki</dc:creator>
-      <dc:creator>Karsten Kretschmer</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice</dc:title>
-      <dc:identifier>pmid:43173225</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79861-3</dc:identifier>
+      <title>Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179136/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1344. doi: 10.1093/nar/gkag1344.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;DNA helicases perform numerous roles in eukaryotic cells, yet their sites of action in vivo remain difficult to define. Here, we describe a sequencing-based strategy to map helicase activity genome-wide via coupling to the single-stranded DNA-specific activation-induced cytidine deaminase (AID), generating strand-specific mutational footprints with near-nucleotide resolution. We generated the first genome-wide activity map for the Saccharomyces cerevisiae helicase Hrq1, a functional homolog of human RECQL4. Hrq1-dependent deaminations were highly enriched at RNA polymerase III (RNAPIII)-transcribed genes, where they occurred predominantly on the transcriptional template strand. This localization was reproducible using both overexpressed Hrq1-AID fusions and an inducible dimerization system that recruited AID to endogenously expressed Hrq1, and was markedly reduced by helicase-inactivating mutation, consistent with a requirement for active DNA unwinding. Hrq1 associated with nearly all tRNA genes, yet deletion or overexpression of Hrq1 did not alter pre-tRNA abundance or RNA polymerase III recycling during exponential growth. Application of the same approach to the PIF1-family helicase Rrm3 recovered its established enrichment at a subset of highly transcribed, head-on tRNA genes. Together, these findings establish AID-mediated mutational footprinting as an approach for mapping helicase activity and reveal an unexpected, widespread association of the RecQ4-family helicase Hrq1 with RNAPIII-transcribed genes.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179136/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179136&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13862904/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13862904&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1344&gt;10.1093/nar/gkag1344&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179136</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Shaili Regmi</dc:creator>
+      <dc:creator>Noof Alsulaiti</dc:creator>
+      <dc:creator>Daniel Darling</dc:creator>
+      <dc:creator>Anastasiya Bolgova</dc:creator>
+      <dc:creator>Bertrand Theulot</dc:creator>
+      <dc:creator>Spencer J Gray</dc:creator>
+      <dc:creator>Matthew L Bochman</dc:creator>
+      <dc:creator>Duncan J Smith</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes</dc:title>
+      <dc:identifier>pmid:43179136</dc:identifier>
+      <dc:identifier>pmc:PMC13862904</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1344</dc:identifier>
     </item>
     <item>
-      <title>Private forest owners prefer public involvement in financing biodiversity conservation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173223/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12391. doi: 10.1038/s41467-026-80047-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Halting biodiversity loss requires substantial additional financing, yet fiscal pressures and competing priorities constrain public spending. We examine whether financing sources influence private forest owners' willingness to supply conservation, using a discrete choice experiment with 1,674 Swedish forest owners. We test preferences for contract design, conservation measures, and financing sources in a high-productivity land-use setting where conservation entails substantial opportunity costs. Financing with public involvement is preferred to purely private financing. Depending on model specification, private schemes must offer USD30.5-77.3 more per hectare per year to match the acceptability of public financing. Preferences for public-only and blended financing do not differ significantly. In open-ended responses, owners associate public funders with trust and reliability. These findings suggest that public funds could be targeted toward costly, high-impact conservation practices, such as forest rewetting and enhancing bird diversity. Blended financing and government de-risking may also help scale conservation efforts.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173223/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173223&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80047-0&gt;10.1038/s41467-026-80047-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173223</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jesper Svensson</dc:creator>
-      <dc:creator>Thomas Lundhede</dc:creator>
-      <dc:creator>Nils Droste</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Private forest owners prefer public involvement in financing biodiversity conservation</dc:title>
-      <dc:identifier>pmid:43173223</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80047-0</dc:identifier>
-    </item>
-    <item>
-      <title>Cold-induced structural remodeling of the translation machinery in a thermophilic eukaryote</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173222/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12387. doi: 10.1038/s41467-026-80062-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Translation is a complex process during which ribosomes iteratively cycle through differentially populated functional states and interact with multiple translation factors. How this process is fine-tuned to life at high temperatures in thermophilic organisms remains enigmatic. Here, we used cellular cryo-electron tomography to quantitatively assess the translation process in the thermophilic eukaryote Chaetomium thermophilum, natively growing at 50-55 °C. Comparison to published data demonstrated that the overall distribution of translation states in C. thermophilum was comparable to mesophilic organisms, indicating deep conservation of the translation mechanism across a vast range of physiological temperatures. When exposed to cold temperatures, we observed re-equilibration in the relative abundance of translation states and elevated levels of the translation-promoting factor eIF5A on ribosomes. Under extended periods of cold stress, this was accompanied by a strong enrichment of eEF2-bound hibernating ribosomes, reflecting partial shutdown of translational activity. Collectively, this study provides a molecular resolution quantitative view on translation in a thermophilic eukaryote and how it is remodeled in response to cold stress at the single-cell level.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173222/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173222&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80062-1&gt;10.1038/s41467-026-80062-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173222</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Sophie Kopetschke</dc:creator>
-      <dc:creator>Sebastian Filbeck</dc:creator>
-      <dc:creator>Ilgin Kotan</dc:creator>
-      <dc:creator>Marcin Luzarowski</dc:creator>
-      <dc:creator>Günter Kramer</dc:creator>
-      <dc:creator>Simon Anders</dc:creator>
-      <dc:creator>Stefan Pfeffer</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Cold-induced structural remodeling of the translation machinery in a thermophilic eukaryote</dc:title>
-      <dc:identifier>pmid:43173222</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80062-1</dc:identifier>
-    </item>
-    <item>
-      <title>An optimisation model of the economic burden and countermeasure investments for two Mexican cartels</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173217/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12177. doi: 10.1038/s41467-026-79728-7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Organized crime in Mexico threatens societal stability and public safety, driving pervasive violence and economic disruption. Despite security investments and social programs (designed in part to reduce involvement in crime), cartel power and violence continue to persist. This study analyzes cartel dynamics and evaluates existing policies using optimal control theory. Specifically, by modeling resource allocation between security measures and social programs, we identify optimal strategies to mitigate the impacts of cartels. Findings reveal that Mexico's largest cartel imposes an annual economic burden exceeding US$ 19 billion (2.5 times the government's investment in science and technology). We further demonstrate that current budget allocations between social and security programs are nearly optimal (meaning that reallocating funds between them yields only small gains) but insufficient to reduce cartel violence. The model is limited in a number of ways, for example, in its focus on only two cartels and its reliance on many simplifying assumptions. Yet, the core message is that achieving meaningful harm reduction would require a larger budget and take over a decade, even with increased funding.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173217/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173217&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79728-7&gt;10.1038/s41467-026-79728-7&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173217</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Rafael Prieto-Curiel</dc:creator>
-      <dc:creator>Dieter Grass</dc:creator>
-      <dc:creator>Stefan Wrzaczek</dc:creator>
-      <dc:creator>Gian Maria Campedelli</dc:creator>
-      <dc:creator>Gernot Tragler</dc:creator>
-      <dc:creator>Gustav Feichtinger</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>An optimisation model of the economic burden and countermeasure investments for two Mexican cartels</dc:title>
-      <dc:identifier>pmid:43173217</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79728-7</dc:identifier>
-    </item>
-    <item>
-      <title>High-order tensor neural network for iteration-free structure relaxation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173214/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12388. doi: 10.1038/s41467-026-79929-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173214/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173214&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79929-0&gt;10.1038/s41467-026-79929-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173214</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Shaobo Yu</dc:creator>
-      <dc:creator>Haoting Zhang</dc:creator>
-      <dc:creator>Yu Han</dc:creator>
-      <dc:creator>Zhennan Zhang</dc:creator>
-      <dc:creator>Zhiyue Guo</dc:creator>
-      <dc:creator>Junjie Wang</dc:creator>
-      <dc:creator>Hao Gao</dc:creator>
-      <dc:creator>Jian Sun</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>High-order tensor neural network for iteration-free structure relaxation</dc:title>
-      <dc:identifier>pmid:43173214</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79929-0</dc:identifier>
-    </item>
-    <item>
-      <title>Practical guidance for multi-omics machine learning modelling</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173209/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 11;9(1):1679. doi: 10.1038/s42003-026-11413-3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The rapid progress in machine learning (ML) and multi-omics technologies offers unprecedented promise to model complex diseases and improve clinical decision-making, but without a clear principled framework, we risk building models that are inconsistent and unusable in scientific discovery. The real hurdle is robust integration of heterogeneous data layers, including genomics, proteomics, and others, which are often high-dimensional, sparse, noisy and difficult to align. When analyzing, common pitfalls like small sample sizes, missing data, and technical variability can lead to model overfitting, poor generalization, and irreproducible results. This shows the practical need to carefully align ML methods with clearly defined biological questions and rigorous analytics principles from the start. Here, we present ten practical guidelines for building robust and interpretable multi-omics ML models. Our guidelines cover the full analytical workflow from defining a biological question and aligning samples to selecting ML integration strategies, validating across independent studies, and interpreting model results. We emphasize principles that prevent data leakage, improve model generalizability, and prioritize actual biological insight, not just benchmark performance. Together, these guidelines aim to promote better science that will help researchers develop models that provide trustworthy biological understanding and have a real impact on biomedical and clinical decisions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173209/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173209&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11413-3&gt;10.1038/s42003-026-11413-3&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173209</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Md Mamunur Rashid</dc:creator>
-      <dc:creator>Kumar Selvarajoo</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Practical guidance for multi-omics machine learning modelling</dc:title>
-      <dc:identifier>pmid:43173209</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-11413-3</dc:identifier>
-    </item>
-    <item>
-      <title>Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173206/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12235. doi: 10.1038/s41467-026-78663-x.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173206/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173206&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-78663-x&gt;10.1038/s41467-026-78663-x&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173206</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Sayan Dutta</dc:creator>
-      <dc:creator>Jennifer A Hensel</dc:creator>
-      <dc:creator>Alicia N Scott</dc:creator>
-      <dc:creator>Rodrigo Mohallem</dc:creator>
-      <dc:creator>Leigh-Ana M Rossitto</dc:creator>
-      <dc:creator>Hammad F Khan</dc:creator>
-      <dc:creator>Luke A Diehl</dc:creator>
-      <dc:creator>Teshawn Johnson</dc:creator>
-      <dc:creator>Bryce D Colón</dc:creator>
-      <dc:creator>Jacob E Gold</dc:creator>
-      <dc:creator>Christina R Ferreira</dc:creator>
-      <dc:creator>Jackeline Franco</dc:creator>
-      <dc:creator>Xu Chen</dc:creator>
-      <dc:creator>Krishna Jayant</dc:creator>
-      <dc:creator>Uma K Aryal</dc:creator>
-      <dc:creator>Laura A Volpicelli-Daley</dc:creator>
-      <dc:creator>Jean-Christophe Rochet</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation</dc:title>
-      <dc:identifier>pmid:43173206</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-78663-x</dc:identifier>
-    </item>
-    <item>
-      <title>TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173199/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12381. doi: 10.1038/s41467-026-79725-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Respiratory syncytial virus (RSV) is a main cause of infant morbidity and mortality. Susceptibility factors for severe RSV bronchiolitis in previously healthy children are unclear. We analyze genetic variants in 5,141 genes involved in virus sensing, interferon (IFN) signaling and effector functions in a population of n = 101 previously healthy infants with severe RSV bronchiolitis. Comparing the allele frequencies of the patient cohort with the Exome Aggregation Consortium (ExAC) dataset our analysis reveals 94 non-synonymous coding single nucleotide polymorphisms (SNPs) mapping to 79 potential risk genes. Follow up of genes expressed in human lung cells show that TMEM259 (also known as membralin), a protein involved in regulating endoplasmic reticulum (ER) stress and neuronal cell survival, restricts RSV infection. Analysis of engineered human airway cells endogenously expressing the TMEM259 major allele or the rs77868901 minor variant shows allele-dependent modulation of RSV infection and ER-stress induced apoptosis, but not IFN activity nor induction of IFN stimulated genes. TMEM259 abundance and polymorphisms modulate RSV infection likely by modulating the ER stress response and apoptosis. This data may aid future risk stratification and development of prevention and treatment strategies for RSV.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173199/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173199&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79725-w&gt;10.1038/s41467-026-79725-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173199</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Sibylle Haid</dc:creator>
-      <dc:creator>Martin Wetzke</dc:creator>
-      <dc:creator>Isra Nurhassen</dc:creator>
-      <dc:creator>Vanessa Milke</dc:creator>
-      <dc:creator>Daniel Todt</dc:creator>
-      <dc:creator>Melle Holwerda</dc:creator>
-      <dc:creator>Ronald Dijkman</dc:creator>
-      <dc:creator>Thomas Zillinger</dc:creator>
-      <dc:creator>Danny Jonigk</dc:creator>
-      <dc:creator>Matthias Lange</dc:creator>
-      <dc:creator>Christina Grethe</dc:creator>
-      <dc:creator>Jessica Wenzl</dc:creator>
-      <dc:creator>Bianca Klee</dc:creator>
-      <dc:creator>Cornelia Gottschick</dc:creator>
-      <dc:creator>Rafael Mikolajczyk</dc:creator>
-      <dc:creator>Lars Kaderali</dc:creator>
-      <dc:creator>Robert Geffers</dc:creator>
-      <dc:creator>Yeremia Gunawan Adhisantoso</dc:creator>
-      <dc:creator>Jan Voges</dc:creator>
-      <dc:creator>Jörn Ostermann</dc:creator>
-      <dc:creator>Gesine Hansen</dc:creator>
-      <dc:creator>Chris Lauber</dc:creator>
-      <dc:creator>Thomas Pietschmann</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>TMEM259 alleles modulate respiratory syncytial virus infection and ER-stress-triggered apoptosis</dc:title>
-      <dc:identifier>pmid:43173199</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79725-w</dc:identifier>
-    </item>
-    <item>
-      <title>Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173169/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12358. doi: 10.1038/s41467-026-79684-2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Genetic studies on idiopathic nephrotic syndrome (INS) have predominantly focused on Europeans with drug-resistant response without addressing the genetic predisposition to complications. We study 2004 INS cases and 54,119 controls by performing exome-based multi-tier clinical genetic testing, and polygenic risk scores (PRS) calculations for thromboembolic and cardiovascular complications. Analysis for focal segmental glomerulosclerosis genes provides a diagnostic rate of 13.0%, 5.3% have high-risk APOL1 genotypes. Mendelian variant burden is higher in non-African ancestries, and COL4A3-5 variants are predominant, especially in adults. High-risk APOL1 genotypes are linked to steroid resistance but also to progression to kidney failure in steroid-sensitive cases. PRS analyses show potential for improving risk prediction for venous thromboembolism and coronary artery disease. Overall, potentially meaningful genetic findings are identified in 28.1% of cases. This study describes a roadmap for individual-level genetic-driven precision medicine approaches and highlights the need for efforts in generating sequencing data for African nephrotic individuals.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173169/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173169&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79684-2&gt;10.1038/s41467-026-79684-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173169</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Juntao Ke</dc:creator>
-      <dc:creator>Adele Mitrotti</dc:creator>
-      <dc:creator>Dina F Ahram</dc:creator>
-      <dc:creator>Yask Gupta</dc:creator>
-      <dc:creator>Tze Y Lim</dc:creator>
-      <dc:creator>Mark D Elliott</dc:creator>
-      <dc:creator>Elena Martinelli</dc:creator>
-      <dc:creator>Benjamin Wooden</dc:creator>
-      <dc:creator>Monica Bodria</dc:creator>
-      <dc:creator>Rik Westland</dc:creator>
-      <dc:creator>Gundula Povysil</dc:creator>
-      <dc:creator>Isabella Pisani</dc:creator>
-      <dc:creator>Francesca Guglielmi</dc:creator>
-      <dc:creator>Pietro Canetta</dc:creator>
-      <dc:creator>Byum H Kil</dc:creator>
-      <dc:creator>Maddalena Marasa</dc:creator>
-      <dc:creator>Atlas Khan</dc:creator>
-      <dc:creator>Gianluca Caridi</dc:creator>
-      <dc:creator>Enrico Cocchi</dc:creator>
-      <dc:creator>Avinash V Dharmadhikari</dc:creator>
-      <dc:creator>Claudia Izzi</dc:creator>
-      <dc:creator>William Morello</dc:creator>
-      <dc:creator>Federica Collino</dc:creator>
-      <dc:creator>Zoran Gucev</dc:creator>
-      <dc:creator>Vladimir J Lozanovski</dc:creator>
-      <dc:creator>Daniel Turudic</dc:creator>
-      <dc:creator>Paola Pontrelli</dc:creator>
-      <dc:creator>Adela Arapović</dc:creator>
-      <dc:creator>Patricia L Weng</dc:creator>
-      <dc:creator>Ana Simicic Majce</dc:creator>
-      <dc:creator>Nausicaa Clemente</dc:creator>
-      <dc:creator>Licia Peruzzi</dc:creator>
-      <dc:creator>Namrata G Jain</dc:creator>
-      <dc:creator>Stacy Piva</dc:creator>
-      <dc:creator>Hilda E Fernandez</dc:creator>
-      <dc:creator>Natalie S Uy</dc:creator>
-      <dc:creator>Debanjana Chatterjee</dc:creator>
-      <dc:creator>Gerald B Appel</dc:creator>
-      <dc:creator>Jai Radhakrishnan</dc:creator>
-      <dc:creator>Dominick Santoriello</dc:creator>
-      <dc:creator>Glen Markowitz</dc:creator>
-      <dc:creator>Ibrahim Batal</dc:creator>
-      <dc:creator>Lada Zibar</dc:creator>
-      <dc:creator>Pasquale Esposito</dc:creator>
-      <dc:creator>Alessandro Pezzuto</dc:creator>
-      <dc:creator>Mario Bonomini</dc:creator>
-      <dc:creator>Bruce A Julian</dc:creator>
-      <dc:creator>Jan Novak</dc:creator>
-      <dc:creator>Sikora Przemyslaw</dc:creator>
-      <dc:creator>Beata Bienias</dc:creator>
-      <dc:creator>Charles E Alpers</dc:creator>
-      <dc:creator>Antonello Pani</dc:creator>
-      <dc:creator>Nicola Lepori</dc:creator>
-      <dc:creator>Giuseppe Masnata</dc:creator>
-      <dc:creator>Gaetano La Manna</dc:creator>
-      <dc:creator>Barbara Infante</dc:creator>
-      <dc:creator>Giovanni Stallone</dc:creator>
-      <dc:creator>Maddalena Gigante</dc:creator>
-      <dc:creator>Silvio Maringhini</dc:creator>
-      <dc:creator>Eimear E Kenny</dc:creator>
-      <dc:creator>Ruth J F Loos</dc:creator>
-      <dc:creator>Izabella Kuźmiuk-Glembin</dc:creator>
-      <dc:creator>Diana Taheri</dc:creator>
-      <dc:creator>Katarina Vukojevic</dc:creator>
-      <dc:creator>Mirna Saraga-Babic</dc:creator>
-      <dc:creator>Marijan Saraga</dc:creator>
-      <dc:creator>Bartosz Foroncewicz</dc:creator>
-      <dc:creator>Krzysztof Mucha</dc:creator>
-      <dc:creator>Corrado Murtas</dc:creator>
-      <dc:creator>Sandro Feriozzi</dc:creator>
-      <dc:creator>Francesca Zanoni</dc:creator>
-      <dc:creator>Piergiorgio Messa</dc:creator>
-      <dc:creator>Giuseppe Castellano</dc:creator>
-      <dc:creator>Gianluigi Zaza</dc:creator>
-      <dc:creator>Danko Milosevic</dc:creator>
-      <dc:creator>Giovanni Conti</dc:creator>
-      <dc:creator>Sérgio Veloso Brant Pinheiro</dc:creator>
-      <dc:creator>Eduardo Araújo Oliveira</dc:creator>
-      <dc:creator>Valentina Capone</dc:creator>
-      <dc:creator>Giovanni Montini</dc:creator>
-      <dc:creator>Antonio Amoroso</dc:creator>
-      <dc:creator>Joanna A E van Wijk</dc:creator>
-      <dc:creator>Jana Reiterova</dc:creator>
-      <dc:creator>Velibor Tasic</dc:creator>
-      <dc:creator>Landino Allegri</dc:creator>
-      <dc:creator>Marida Martino</dc:creator>
-      <dc:creator>Mario Giordano</dc:creator>
-      <dc:creator>Francesco Scolari</dc:creator>
-      <dc:creator>Riccardo Magistroni</dc:creator>
-      <dc:creator>Andrew Bomback</dc:creator>
-      <dc:creator>Vimla S Aggarwal</dc:creator>
-      <dc:creator>Krzysztof Kiryluk</dc:creator>
-      <dc:creator>Ana Cristina Simoes E Silva</dc:creator>
-      <dc:creator>Umberto Maggiore</dc:creator>
-      <dc:creator>Enrico Fiaccadori</dc:creator>
-      <dc:creator>Fangming Lin</dc:creator>
-      <dc:creator>Yasar Caliskan</dc:creator>
-      <dc:creator>Joshua E Motelow</dc:creator>
-      <dc:creator>Christine K Garcia</dc:creator>
-      <dc:creator>Vivette D D'Agati</dc:creator>
-      <dc:creator>Loreto Gesualdo</dc:creator>
-      <dc:creator>Gian Marco Ghiggeri</dc:creator>
-      <dc:creator>Slavé Petrovski</dc:creator>
-      <dc:creator>Ali G Gharavi</dc:creator>
-      <dc:creator>Columbia Genomics Consortium</dc:creator>
-      <dc:creator>Dirk S Paul</dc:creator>
-      <dc:creator>David B Goldstein</dc:creator>
-      <dc:creator>Simone Sanna-Cherchi</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response</dc:title>
-      <dc:identifier>pmid:43173169</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79684-2</dc:identifier>
-    </item>
-    <item>
-      <title>Spin orientation switching in anion-ordered layered perovskite Pb&lt;sub&gt;3&lt;/sub&gt;Fe&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;F&lt;sub&gt;2&lt;/sub&gt;</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43173166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 11;17(1):12076. doi: 10.1038/s41467-026-79717-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Control of spin alignment in magnetic materials is crucial for developing switching devices. In molecular magnets, magnetic anisotropy can be rationally changed by varying their ligands, which modify the ligand field splitting energy. Yet, control of magnetic anisotropy by external stimuli has not been achieved. Here, we show that a new anion-ordered layered perovskite oxyfluoride Pb&lt;sub&gt;3&lt;/sub&gt;Fe&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;F&lt;sub&gt;2&lt;/sub&gt; exhibits a spin reorientation (SR) transition at 380 K, with the magnetic moments changing from perpendicular to parallel to the c-axis on cooling. Experimental and theoretical results have revealed that the SR is caused by an antiferroelectric-like structural transition, where the magnetic HOMO-LUMO interaction changes upon the structural transition due to the concerted effect of the heteroleptic FeO&lt;sub&gt;5&lt;/sub&gt;F coordination and the stereochemical effect of Pb. Our finding demonstrates that the emergence of new functions through manipulation of the local coordination, which is common in molecular magnets, can be extended to solid-state oxides by introducing different anions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43173166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43173166&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79717-w&gt;10.1038/s41467-026-79717-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43173166</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kengo Oka</dc:creator>
-      <dc:creator>Yusuke Nambu</dc:creator>
-      <dc:creator>Masayuki Ochi</dc:creator>
-      <dc:creator>Naoaki Hayashi</dc:creator>
-      <dc:creator>Yoshihiro Kusano</dc:creator>
-      <dc:creator>Morito Namba</dc:creator>
-      <dc:creator>Akihiro Yamaji</dc:creator>
-      <dc:creator>Shunsuke Kurosawa</dc:creator>
-      <dc:creator>Takuya Aoyama</dc:creator>
-      <dc:creator>Yui Ishii</dc:creator>
-      <dc:creator>Shigeo Mori</dc:creator>
-      <dc:creator>Kazuhiko Kuroki</dc:creator>
-      <dc:creator>Mikio Takano</dc:creator>
-      <dc:creator>Hiroshi Takatsu</dc:creator>
-      <dc:creator>Taka-Hisa Arima</dc:creator>
-      <dc:creator>Itaru Oikawa</dc:creator>
-      <dc:creator>Hitoshi Takamura</dc:creator>
-      <dc:creator>Masayuki Murata</dc:creator>
-      <dc:creator>Naoki Noma</dc:creator>
-      <dc:creator>Mitsunobu Iwasaki</dc:creator>
-      <dc:creator>Hiroyuki Asakura</dc:creator>
-      <dc:creator>Hiroshi Kageyama</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Spin orientation switching in anion-ordered layered perovskite Pb&lt;sub&gt;3&lt;/sub&gt;Fe&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;5&lt;/sub&gt;F&lt;sub&gt;2&lt;/sub&gt;</dc:title>
-      <dc:identifier>pmid:43173166</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79717-w</dc:identifier>
-    </item>
-    <item>
-      <title>Pretraining context length yields task- and architecture-dependent effects in genomic foundation models</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43172875/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Genome Res&lt;/b&gt;. 2026 Dec 11. doi: 10.1101/gr.281731.125. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Genomic foundation models (GFMs) aim to learn generalizable representations from vast genomic sequences, enabling effective transfer across diverse downstream tasks. A key challenge for GFMs, analogous to natural language processing (NLP), is handling long-range dependencies, often addressed by extending the pretraining context length. However, the relationship between pretraining context length and downstream performance in genomics remains underexplored. This is a challenging issue because of two main factors: the biological intricacy of genomic tasks and the differing abilities of model architectures to capture long-range dependencies. In this work, we present a comprehensive empirical study to investigate the effect of context length across various genomic tasks and different architectures. Our results reveal several insightful findings into how context length interacts with model architectures and task properties. These findings enhance understanding of long-context modeling in genomics and provide critical guidance for the innovation of GFMs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43172875/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43172875&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1101/gr.281731.125&gt;10.1101/gr.281731.125&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43172875</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Li Liu</dc:creator>
-      <dc:creator>Xiangxiang Zeng</dc:creator>
-      <dc:creator>Yeyun Gong</dc:creator>
-      <dc:creator>Chen Lin</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Genome research</dc:source>
-      <dc:title>Pretraining context length yields task- and architecture-dependent effects in genomic foundation models</dc:title>
-      <dc:identifier>pmid:43172875</dc:identifier>
-      <dc:identifier>doi:10.1101/gr.281731.125</dc:identifier>
-    </item>
-    <item>
-      <title>Constrained diffusion as a paradigm for evolution with DiffEvol</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43172874/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Genome Res&lt;/b&gt;. 2026 Dec 11:gr.282259.126. doi: 10.1101/gr.282259.126. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;A foundational question in computational biology is how to infer the forces shaping evolution from observed genomic data. Here, we view evolution as a diffusion process constrained by many biological, physical, and environmental factors that affect the viability of organisms over time. We introduce DiffEvol, a framework that models evolution as constrained diffusion over a discrete genotype space. Using only real-world genomic sequence data, DiffEvol estimates complex evolutionary constraints by inverting the diffusion dynamics to recover a constrained subspace representing the viable genotype manifold, as well as its evolution over time. Applied to SARS-CoV-2 viral sequence data from 2020-2023, DiffEvol reconstructs time-varying constraints that recapitulate known viral fitness trends, including a pronounced constraint transition that coincides with the widespread adoption of the SARS-CoV-2 vaccine. These results illustrate how the inferred constraint subspace can reveal changes in evolutionary dynamics from sequence data alone. By linking observed mutations to an evolving fitness landscape, DiffEvol provides a framework for studying evolutionary trajectories with potential applications such as forecasting of emergent pathogenic strains, reconstructing ancestral variants, and investigating the forces shaping pathogen evolution. More generally, this formulation provides a method for linking observed sequence mutations to an evolving fitness landscape. Constrained subspace diffusion offers a mathematical language for evolutionary dynamics in any system where random variation interacts with slowly-changing structural or global constraints and can be applied to more complex evolutionary phenomena such as vaccine resistance, viral escape, and protein evolution.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43172874/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261212191219&amp;v=2.20.2"&gt;43172874&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1101/gr.282259.126&gt;10.1101/gr.282259.126&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43172874</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Daniel Lazarev</dc:creator>
-      <dc:creator>Anna Sappington</dc:creator>
-      <dc:creator>Grant Chau</dc:creator>
-      <dc:creator>Benjamin Neale</dc:creator>
-      <dc:creator>Ruochi Zhang</dc:creator>
-      <dc:creator>Bonnie Berger</dc:creator>
-      <dc:date>2026-12-11</dc:date>
-      <dc:source>Genome research</dc:source>
-      <dc:title>Constrained diffusion as a paradigm for evolution with DiffEvol</dc:title>
-      <dc:identifier>pmid:43172874</dc:identifier>
-      <dc:identifier>doi:10.1101/gr.282259.126</dc:identifier>
+      <title>Insights into the AAV packaging mechanism: CryoEM structure of the AAV2 Rep-capsid packaging complex</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179135/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1363. doi: 10.1093/nar/gkag1363.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adeno-associated virus (AAV), the predominant vector for gene therapy of monogenic diseases, contains a single-stranded DNA genome within a 60-subunit icosahedral capsid. Empty capsids assemble in the nucleus, where AAV Rep proteins package the genome, likely through a channel at one of the five-fold symmetry axes. However, the molecular contacts, stoichiometry, and translocation mechanism of Rep-capsid interactions remain unclear. Using single-particle cryo-electron microscopy, we found that Rep proteins assemble within the five-fold capsid pore as pentameric or hexameric rings. Both ring types dock via their post-sensor1 β-hairpin2 motif (pos1βh2), which triggers folding of the capsid HI loop and extension of the pos1βh2 β-sheet. Only hexameric rings appear compatible with DNA translocation, as shown by the structure of the hexameric Rep-capsid complex with single-stranded DNA in the inner channel. Comparison of free and capsid-bound ssDNA complexes show that binding to the capsid induces conformational changes in the hexameric ring, optimizing it for DNA translocation. These findings suggest that Rep-capsid interactions may be conserved across parvoviruses, clarify the mechanism of AAV genome encapsidation, and may guide strategies to improve recombinant AAV packaging efficiency.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43179135/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;43179135&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13862902/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261213083143&amp;v=2.20.2"&gt;PMC13862902&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1363&gt;10.1093/nar/gkag1363&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43179135</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jason T Kaelber</dc:creator>
+      <dc:creator>Vadim Barnakov</dc:creator>
+      <dc:creator>Jiayu Shen</dc:creator>
+      <dc:creator>Karen C Hernandez-Ramirez</dc:creator>
+      <dc:creator>Harrison J Tarbox</dc:creator>
+      <dc:creator>Areeba Khan</dc:creator>
+      <dc:creator>Carlos R Escalante</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Insights into the AAV packaging mechanism: CryoEM structure of the AAV2 Rep-capsid packaging complex</dc:title>
+      <dc:identifier>pmid:43179135</dc:identifier>
+      <dc:identifier>pmc:PMC13862902</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1363</dc:identifier>
     </item>
   </channel>
 </rss>
