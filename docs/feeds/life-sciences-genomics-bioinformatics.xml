@@ -2,19 +2,305 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261216102642&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;fc=20260827042103&amp;v=2.20.2&amp;ff=20261216180613&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261216102642&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;utm_source=Other&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;fc=20260827042103&amp;v=2.20.2&amp;ff=20261216180613&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_campaign=pubmed-2" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:26:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:06:14 +0000</lastBuildDate>
     <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
+      <title>A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 16;15:RP111725. doi: 10.7554/eLife.111725.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Humans categorize objects at multiple levels of abstraction-animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human primates, without language, perform such categorization? Although basic object-recognition behavior in monkeys, such as similarity judgment, has been extensively studied, their ability to classify objects across diverse rules remains poorly characterized. Here, we developed a task paradigm that enabled us to train monkeys on a large battery of binary classification tasks using natural object images, spanning more than 10 rules, such as animate versus inanimate, natural versus man-made objects, and mammalian versus non-mammalian animals. We then evaluated their performance on novel, generalization stimuli. Monkeys acquired each rule in a few days, generalized it well, and exhibited error patterns consistent with human judgments. At the same time, their classification performance correlated more strongly with that of visual DNNs trained without language input, whereas human performance was better explained by language-informed DNNs. These results provide an important benchmark for the capacity of biological neural networks to perform image classification without language and human-specific knowledge.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196820&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.111725&gt;10.7554/eLife.111725&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196820</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Han Zhang</dc:creator>
+      <dc:creator>Zhihao Zheng</dc:creator>
+      <dc:creator>Jiaqi Hu</dc:creator>
+      <dc:creator>Qiao Wang</dc:creator>
+      <dc:creator>Mengya Xu</dc:creator>
+      <dc:creator>Zhaojiayi Zhou</dc:creator>
+      <dc:creator>Zixuan Li</dc:creator>
+      <dc:creator>Gouki Okazawa</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>eLife</dc:source>
+      <dc:title>A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks</dc:title>
+      <dc:identifier>pmid:43196820</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.111725</dc:identifier>
+    </item>
+    <item>
+      <title>The structure of Egalitarian in complex with the &lt;em&gt;K10&lt;/em&gt; TLS reveals a modular binding surface required for function</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196476/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 16;15:RP110988. doi: 10.7554/eLife.110988.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in &lt;i&gt;Drosophila&lt;/i&gt; and recruits them to the dynein-dynactin complex for microtubule-based transport. We determined the crystal structure of Egalitarian in complex with the localization signal of the &lt;i&gt;K10&lt;/i&gt; mRNA. Three structural units of Egalitarian, a 3'-5' exonuclease domain, a linker, and a C-terminal domain form shape-specific, base-directed, and backbone interactions with the RNA. Based on the structure, we identified conserved residues recognizing RNA in vitro. Genome-edited flies with mutations in these residues have deficits in Egalitarian function that are congruent with changes in in vitro RNA-binding affinities. Our work demonstrates how a minimal RNA localization signal is recognized by an RNA localization factor.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196476/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196476&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.110988&gt;10.7554/eLife.110988&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196476</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zebin Hong</dc:creator>
+      <dc:creator>Li Jin</dc:creator>
+      <dc:creator>Jonas Muehle</dc:creator>
+      <dc:creator>Fulvia Bono</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>eLife</dc:source>
+      <dc:title>The structure of Egalitarian in complex with the &lt;em&gt;K10&lt;/em&gt; TLS reveals a modular binding surface required for function</dc:title>
+      <dc:identifier>pmid:43196476</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.110988</dc:identifier>
+    </item>
+    <item>
+      <title>Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196400/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 16;15:RP111113. doi: 10.7554/eLife.111113.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;GPR52 is an orphan G protein-coupled receptor implicated in psychiatric and neurodegenerative disorders, but its endogenous ligand remains unidentified, limiting the exploration of its physiological functions and therapeutic potential. We pioneered a novel methodology for orphan GPCR ligand discovery utilizing the GPCR-activation-based (GRAB) strategy by developing GPR52-1.0, a genetically encoded fluorescent sensor. GPR52-1.0 exhibits excellent membrane trafficking and high sensitivity in HEK293T cells, cultured neurons, and acute mouse brain slices. Notably, it detects neuronal activity-dependent endogenous ligand release in the striatum, with responses abolished by a specific antagonist. This sensor provides a powerful tool for identifying GPR52's endogenous ligand(s) and enables real-time monitoring of its activation. Our work lays the foundation for uncovering GPR52's physiological roles and supports future efforts to develop GPR52-targeted therapeutics.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196400/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196400&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.111113&gt;10.7554/eLife.111113&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196400</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Guangyi Lan</dc:creator>
+      <dc:creator>Huan Wang</dc:creator>
+      <dc:creator>Tongrui Qian</dc:creator>
+      <dc:creator>Shu Xie</dc:creator>
+      <dc:creator>Cheng Qian</dc:creator>
+      <dc:creator>Daniel Ursu</dc:creator>
+      <dc:creator>Klaus D Bornemann</dc:creator>
+      <dc:creator>Bastian Hengerer</dc:creator>
+      <dc:creator>Yulong Li</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>eLife</dc:source>
+      <dc:title>Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation</dc:title>
+      <dc:identifier>pmid:43196400</dc:identifier>
+      <dc:identifier>doi:10.7554/eLife.111113</dc:identifier>
+    </item>
+    <item>
+      <title>MAT1 actively regulates RNA polymerase II phosphorylation during transcription initiation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196342/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1350. doi: 10.1093/nar/gkag1350.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The cyclin-dependent kinase (CDK)-activating kinase (CAK) complex, comprising CDK7, Cyclin H, and MAT1, is vital for the regulation of the cell cycle and transcription. Targeting the C-terminal domain (CTD) of RNA polymerase II (RNAP II) by the CAK is an essential process in transcription initiation. Within CAK, CDK7 activation by Cyclin H follows a canonical CDK-Cyclin mechanism, whereas MAT1 was shown to further stabilize the complex, thereby contributing to CAK activation. Here, using a combination of functional mutagenesis, biochemical analysis, and cryo-EM, we delineate an effect of MAT1 residues on the catalytic efficiency of CAK in processing heptad repeats of RNAP II suggesting a direct effect on transcription. Curiously, the A292E variant also affects phosphorylation of the cell-cycle substrate CDK2 although to a lesser extent. We further show that both T-loop phosphorylation and MAT1 stabilization contribute toward adopting an active T-loop conformation. Our data thus demonstrate MAT1's involvement in CAK complex and T-loop stabilization but additionally indicate an unanticipated more direct function of MAT1 in CTD phosphorylation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196342/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196342&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1350&gt;10.1093/nar/gkag1350&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196342</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Ann-Katrin I Fuchs</dc:creator>
+      <dc:creator>Amélie Zachayus</dc:creator>
+      <dc:creator>Robert Häusler</dc:creator>
+      <dc:creator>Chawin Hoernel</dc:creator>
+      <dc:creator>Sarah Nguyen</dc:creator>
+      <dc:creator>Jules Loup-Forest</dc:creator>
+      <dc:creator>Sarah Cianférani</dc:creator>
+      <dc:creator>Gabor Papai</dc:creator>
+      <dc:creator>Emmanuel Compe</dc:creator>
+      <dc:creator>Jochen Kuper</dc:creator>
+      <dc:creator>Arnaud Poterszman</dc:creator>
+      <dc:creator>Caroline Kisker</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>MAT1 actively regulates RNA polymerase II phosphorylation during transcription initiation</dc:title>
+      <dc:identifier>pmid:43196342</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1350</dc:identifier>
+    </item>
+    <item>
+      <title>Split-and-invert: a novel strategy for leak-proof inducible gene expression</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196341/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1322. doi: 10.1093/nar/gkag1322.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Inducible expression systems are essential tools in molecular biology; however, basal leakiness remains an inherent limitation. We demonstrated that any inducible system inevitably exhibits background expression if an intact coding sequence (CDS) is present. To eliminate this leak, we developed a novel system, Induction by Inversion (IBI), in which a single CDS is split into two exons arranged in opposite orientations. This design prevents full-length protein expression in the uninduced state, whereas Cre recombinase-mediated inversion restores the correct promoter-exon1-intron-exon2 structure to activate expression. Unexpectedly, CreERT2 displayed substantial basal recombination in stable cell lines, causing inversion even without 4-hydroxytamoxifen treatment. Here, we engineered ER50CreERT2, a variant that retains inducible activity but exhibits reduced basal activity. Polyclonal HEK293T, HeLa, and B16F10 cells transduced with IBI3-EGFP and ER50CreERT2 lentiviruses showed EGFP(+) populations of 0.5%-1.7% uninduced and 76-96% induced, and clonal lines with 0.03% leak and 100% induction were readily obtained. The IBI system maintained an extremely low leak over long periods and enabled successful applications in inducible suicidal gene expression and CRISPR/Cas9 genome editing. Compared with Tet3G, lox-stop-lox, and flip-excision systems, IBI-Luc achieved 5-800-fold higher induction ratios, establishing IBI as a superior platform for precise, leak-free gene control.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196341/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196341&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1322&gt;10.1093/nar/gkag1322&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196341</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Yun Jeong Seong</dc:creator>
+      <dc:creator>DongJin Oh</dc:creator>
+      <dc:creator>Ji Hye Woo</dc:creator>
+      <dc:creator>Mongjun Jung</dc:creator>
+      <dc:creator>Jinu Lee</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Split-and-invert: a novel strategy for leak-proof inducible gene expression</dc:title>
+      <dc:identifier>pmid:43196341</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1322</dc:identifier>
+    </item>
+    <item>
+      <title>mRNAfold: co-optimization of global stability, local structure, and codon choice via suboptimal folding</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196340/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1255. doi: 10.1093/nar/gkag1255.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;mRNA medicines hold great promise, but designing sequences with high translation efficiency, robust stability, and manufacturability remains challenging due to the vast combinatorial space of synonymous coding sequences. Computational approaches like mRNA folding algorithms have emerged as powerful tools for co-optimizing stability and translation efficiency, yet current methods face limitations. Here, we present "mRNAfold", an improved mRNA folding algorithm and software package that addresses these gaps by enabling efficient exploration of diverse near-optimal solutions, incorporating untranslated regions, parallel execution, and control over local structural features. Thermodynamically optimized mRNAs from mRNAfold demonstrated 30%-40% lower degradation rates in-solution than those generated by simple GC maximization for the same encoded protein. Additionally, mRNAs designed to vary local structure near the start codon while maintaining consistent structure and codon optimality elsewhere revealed a complex relationship between local structure near the start codon and protein production in cells. We observed no impact of start codon region structure for mRNAs with high codon optimality, but it did impact protein production for mRNAs with lower codon optimality. Together, these results underscore the potential of structure-aware, multiobjective design to improve mRNA medicines and offer a framework for exploring how sequence, structure, and expression are interrelated.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196340/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196340&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1255&gt;10.1093/nar/gkag1255&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196340</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Max Ward</dc:creator>
+      <dc:creator>Mary Richardson</dc:creator>
+      <dc:creator>Haining Lin</dc:creator>
+      <dc:creator>Michael Stamm</dc:creator>
+      <dc:creator>Kathryn Wright</dc:creator>
+      <dc:creator>Angie Kim</dc:creator>
+      <dc:creator>Alicia Bicknell</dc:creator>
+      <dc:creator>Nabeel Ahmed</dc:creator>
+      <dc:creator>Adriana Jones</dc:creator>
+      <dc:creator>J Wade Davis</dc:creator>
+      <dc:creator>Mihir Metkar</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>mRNAfold: co-optimization of global stability, local structure, and codon choice via suboptimal folding</dc:title>
+      <dc:identifier>pmid:43196340</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1255</dc:identifier>
+    </item>
+    <item>
+      <title>Identification of cis-acting elements that regulate influenza A virus segment 7 differential mRNA splicing</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196339/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1347. doi: 10.1093/nar/gkag1347.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Influenza A virus segment 7 encodes the M1 matrix protein and M2 ion channel from an unspliced primary transcript (mRNA1) and spliced mRNA2, respectively. Both proteins are essential for efficient virus replication, but the intrinsic sequences that determine segment 7 splicing balance are not fully defined. Here, we systematically investigated how conserved cis-acting splicing elements regulate segment splicing. We found that while the splice acceptor sequence is optimal, both potential upstream polypyrimidine tracts regulate splicing, with the 5' region acting positively and the 3' region negatively to maintain M1 expression. Nucleotide A713 is the most likely mRNA2 branch point, but potentially with redundancy from other local adenosines. Mutagenesis of the mRNA2 splice donor sequence showed that it is nearly optimal but that nucleotides 51 and 55 modestly downregulate splicing efficiency. Most introduced mutations that change splicing balance are nonsynonymous in M1. Nevertheless, polypyrimidine tract and branch point mutations that significantly perturbed M1:M2 balance resulted in viable viruses. In contrast, the splice donor sequence was largely intolerant of mutation. We conclude that M1:M2 balance is maintained via suboptimal splice donor and polypyrimidine tract splicing signals, with the latter allowing more evolutionary flexibility to vary the ratio and/or M1 sequence.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196339/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196339&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1347&gt;10.1093/nar/gkag1347&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196339</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Shu Zhou</dc:creator>
+      <dc:creator>Rute Maria Pinto</dc:creator>
+      <dc:creator>Hou Wei Chook</dc:creator>
+      <dc:creator>Hui Min Lee</dc:creator>
+      <dc:creator>Eleanor R Gaunt</dc:creator>
+      <dc:creator>Paul Digard</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Identification of cis-acting elements that regulate influenza A virus segment 7 differential mRNA splicing</dc:title>
+      <dc:identifier>pmid:43196339</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1347</dc:identifier>
+    </item>
+    <item>
+      <title>KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196338/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1387. doi: 10.1093/nar/gkag1387.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Motif discovery and binding-site prediction in DNA and RNA are central to regulatory genomics, yet methods are split between interpretable but rigid position weight matrices and high-performing but opaque machine-learning models. We present KDM, a unifying framework representing both motifs and sequences as probability distributions over a shared k-mer dictionary, embedded via the Hellinger transformation. This common geometry enables motif-sequence scoring, motif-motif comparison, de novo discovery, and binding prediction with a single primitive, the Bhattacharyya coefficient. On this representation, we build KDMMap for positional enrichment, KDMMatch for information-content-aware motif matching, KDMFind for unsupervised motif discovery via projective non-negative matrix factorization, and KDM-LRLM for binding prediction with Lasso-regularized logistic regression. Across 1324 transcription-factor ChIP-seq and 161 RBP eCLIP experiments, KDMMap matches CentriMo's rankings in 84% of TF and 79% of RBP experiments, and KDMMatch agrees with Tomtom's annotation in 74.9% of TFs. On four binding-prediction datasets covering 2475 experiments, KDM-LRLM performs comparably to or better than most of ten deep-learning and three k-mer-based competitors. AI methods overtake k-mer methods only in the top quartile of training-set size, suggesting that data scale, rather than architecture, largely drives their recent dominance. KDM provides a single interpretable representation across the full motif-analysis workflow.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196338/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196338&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1387&gt;10.1093/nar/gkag1387&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196338</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Luca Fumagalli</dc:creator>
+      <dc:creator>Tommaso Becchi</dc:creator>
+      <dc:creator>Matteo Cereda</dc:creator>
+      <dc:creator>Uberto Pozzoli</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction</dc:title>
+      <dc:identifier>pmid:43196338</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1387</dc:identifier>
+    </item>
+    <item>
+      <title>Structural elements required for the efficient loading and activation of HELB on RPA-coated single-stranded DNA</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196337/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1367. doi: 10.1093/nar/gkag1367.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;HELB is a human helicase involved in DNA repair and replication that interacts physically with the single-stranded DNA binding protein RPA. ATP-dependent translocation of HELB along ssDNA results in the active displacement of RPA molecules and the formation of ssDNA loops, suggesting that HELB contains at least two DNA binding sites. In this work, we investigated the role of HELB-specific structural elements in facilitating interactions between HELB and RPA-coated DNA. We show that a predicted OB-fold in the N-terminal region of the protein is important both for loop extrusion and RPA displacement. We confirm that a HELB-specific motif within the RecA-like helicase/translocase domains is critical for binding RPA in solution but that, once HELB is bound to ssDNA, is dispensable for RPA displacement. We propose a model for RPA displacement in which both structural elements play important roles in the recruitment and activation of HELB at RPA-ssDNA filaments.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196337/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196337&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1367&gt;10.1093/nar/gkag1367&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196337</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Oliver J Wilkinson</dc:creator>
+      <dc:creator>Silvia Hormeño</dc:creator>
+      <dc:creator>Clara Aicart-Ramos</dc:creator>
+      <dc:creator>Ayush Mistry</dc:creator>
+      <dc:creator>Edwin Antony</dc:creator>
+      <dc:creator>Fernando Moreno-Herrero</dc:creator>
+      <dc:creator>Mark S Dillingham</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Structural elements required for the efficient loading and activation of HELB on RPA-coated single-stranded DNA</dc:title>
+      <dc:identifier>pmid:43196337</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1367</dc:identifier>
+    </item>
+    <item>
+      <title>Investigators, editors, and especially reviewers: thank you from Nucleic Acids Research for a banner year</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196336/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1374. doi: 10.1093/nar/gkag1374.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196336/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196336&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1374&gt;10.1093/nar/gkag1374&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196336</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Julian E Sale</dc:creator>
+      <dc:creator>Barry L Stoddard</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Investigators, editors, and especially reviewers: thank you from Nucleic Acids Research for a banner year</dc:title>
+      <dc:identifier>pmid:43196336</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1374</dc:identifier>
+    </item>
+    <item>
+      <title>Ensembl 2027</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196241/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Dec 16:gkag1194. doi: 10.1093/nar/gkag1194. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The Ensembl project (www.ensembl.org) underpins genomic research by developing genome annotations, visualizations, and tools to facilitate analysis across a wide diversity of species. In 2026, the project reached a significant milestone transitioning fully to a new web platform and consolidating the previously distinct component sites. The new Ensembl infrastructure, based on an updated core data model, has been re-engineered using contemporary technologies and is built to scale with the vast amount of new genomic data being generated. Over the last year, the number of genomes displayed on the new site increased from 2919 to 8185 (5652 eukaryotes and 2533 prokaryotes) and this number will reach 33 317 by the end of 2026 with the migration of 24 796 microbial genomes. While Ensembl's focus is currently on reaching feature parity between the old and new sites, and helping users to negotiate the switch over, new features are actively being developed. For example, to increase support for comparative genomics, a novel sequence view has been developed to enable the investigation of structural variation in the context of pairwise genomic alignments. Feedback from users has been, and will continue to be, essential in shaping development of Ensembl to ensure its functionality fully meets their needs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43196241/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43196241&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1194&gt;10.1093/nar/gkag1194&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43196241</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Emily L Clark</dc:creator>
+      <dc:creator>Andrey G Azov</dc:creator>
+      <dc:creator>Vianey Barrera-Enriquez</dc:creator>
+      <dc:creator>Arne Becker</dc:creator>
+      <dc:creator>Ruth Bennett</dc:creator>
+      <dc:creator>Paulo R Branco Lins</dc:creator>
+      <dc:creator>Lucy Brooks</dc:creator>
+      <dc:creator>Shashank Budhanuru Ramaraju</dc:creator>
+      <dc:creator>James Burgess</dc:creator>
+      <dc:creator>Lahcen I Campbell</dc:creator>
+      <dc:creator>Manuel Carbajo Martínez</dc:creator>
+      <dc:creator>Jack Carpenter</dc:creator>
+      <dc:creator>Mehrnaz Charkhchi</dc:creator>
+      <dc:creator>Claire Davidson</dc:creator>
+      <dc:creator>Stavros Diamantakis</dc:creator>
+      <dc:creator>Kamalkumar Dodiya</dc:creator>
+      <dc:creator>Bilal El Houdaigui</dc:creator>
+      <dc:creator>Tamara El Naboulsi</dc:creator>
+      <dc:creator>Aine Fairbrother-Browne</dc:creator>
+      <dc:creator>Oluwadamilare Falola</dc:creator>
+      <dc:creator>Reham Fatima</dc:creator>
+      <dc:creator>Nicola Francis-Newton</dc:creator>
+      <dc:creator>Jose Gonzalez Martinez</dc:creator>
+      <dc:creator>Holly Hall</dc:creator>
+      <dc:creator>Zoe Hollis</dc:creator>
+      <dc:creator>Toby Hunt</dc:creator>
+      <dc:creator>Yue Ji</dc:creator>
+      <dc:creator>Vinay Kaikala</dc:creator>
+      <dc:creator>Simarpreet Kaur Bhurji</dc:creator>
+      <dc:creator>Mike Kay</dc:creator>
+      <dc:creator>Anna Lazar</dc:creator>
+      <dc:creator>Diana Lemos</dc:creator>
+      <dc:creator>Disha Lodha</dc:creator>
+      <dc:creator>Pilar Lumbreras Iglesias</dc:creator>
+      <dc:creator>Manuel Luypaert</dc:creator>
+      <dc:creator>Nourhen Mathlouthi</dc:creator>
+      <dc:creator>Gabriela A Merino</dc:creator>
+      <dc:creator>Ryan Merritt</dc:creator>
+      <dc:creator>Louisse Paola Mirabueno</dc:creator>
+      <dc:creator>Aleena Mushtaq Stolworthy</dc:creator>
+      <dc:creator>Syed Nakib Hossain</dc:creator>
+      <dc:creator>José G Pérez-Silva</dc:creator>
+      <dc:creator>Ivana Piližota</dc:creator>
+      <dc:creator>Daniel Poppleton</dc:creator>
+      <dc:creator>Irina Prosovetskaia</dc:creator>
+      <dc:creator>Sarah Quigley</dc:creator>
+      <dc:creator>Mark Quinton-Tulloch</dc:creator>
+      <dc:creator>Ahamed Imran Abdul Salam</dc:creator>
+      <dc:creator>Shradha Saraf</dc:creator>
+      <dc:creator>Melissa Simpson</dc:creator>
+      <dc:creator>Swati Sinha</dc:creator>
+      <dc:creator>Botond Sipos</dc:creator>
+      <dc:creator>Vasily Sitnik</dc:creator>
+      <dc:creator>Likhitha Surapaneni</dc:creator>
+      <dc:creator>Jack A S Tierney</dc:creator>
+      <dc:creator>Ian Tsang</dc:creator>
+      <dc:creator>David Urbina-Gómez</dc:creator>
+      <dc:creator>Andres Veidenberg</dc:creator>
+      <dc:creator>Thomas A Walsh</dc:creator>
+      <dc:creator>Jennifer Westoby</dc:creator>
+      <dc:creator>Richard White</dc:creator>
+      <dc:creator>Nechama Wieder</dc:creator>
+      <dc:creator>Jamie M Allen</dc:creator>
+      <dc:creator>Jorge Alvarez-Jarreta</dc:creator>
+      <dc:creator>Jorge Batista da Rocha</dc:creator>
+      <dc:creator>Jitender Cheema</dc:creator>
+      <dc:creator>Francesca Floriana Tricomi</dc:creator>
+      <dc:creator>Stefano Giorgetti</dc:creator>
+      <dc:creator>Tatiana Gurbich</dc:creator>
+      <dc:creator>Garth R Ilsley</dc:creator>
+      <dc:creator>Jon Keatley</dc:creator>
+      <dc:creator>Clara Lopes Novo</dc:creator>
+      <dc:creator>Jane E Loveland</dc:creator>
+      <dc:creator>Jonathan M Mudge</dc:creator>
+      <dc:creator>Natalie L Willhoft</dc:creator>
+      <dc:creator>Andrea Winterbottom</dc:creator>
+      <dc:creator>Bethany R Flint</dc:creator>
+      <dc:creator>Adam Frankish</dc:creator>
+      <dc:creator>Leanne Haggerty</dc:creator>
+      <dc:creator>Sarah E Hunt</dc:creator>
+      <dc:creator>Sarah C Dyer</dc:creator>
+      <dc:creator>Mallory A Freeberg</dc:creator>
+      <dc:creator>Alexey Sokolov</dc:creator>
+      <dc:creator>Andrew D Yates</dc:creator>
+      <dc:creator>Robert D Finn</dc:creator>
+      <dc:creator>Fergal J Martin</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Ensembl 2027</dc:title>
+      <dc:identifier>pmid:43196241</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1194</dc:identifier>
+    </item>
+    <item>
       <title>A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43194480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 15:btag939. doi: 10.1093/bioinformatics/btag939. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Chromatin Interaction Analysis with Paired-End Tag (ChIA-PET) sequencing is a genome-wide, high-throughput technology for detecting chromatin interactions associated with specific proteins of interest. Despite its effectiveness, ChIA-PET data often contain substantial background noise resulting from random ligation events, which can obscure true chromatin interaction signals and lead to unreliable inferences. To address this challenge, we propose a Bayesian modeling framework for selecting significant chromatin interactions from candidate interactions provided by other ChIA-PET loop callers. Specifically, we introduce two complementary latent variable models that distinguish signal from noise based on different characterizations of the transition between noise and signal interaction intensities. The first approach, referred to as the Binary Latent Indicator Model (BLIM), adopts a discrete classification of interactions, whereas the second approach employs a more flexible Continuous Latent Variable Model (CLVM) to represent heterogeneity in signal strength across interaction pairs. Parameter estimation is performed using an efficient Markov Chain Monte Carlo (MCMC) sampling scheme, yielding posterior probabilities that quantify the strength and credibility of detected interactions.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We evaluate the performance of the proposed framework using both simulated and real ChIA-PET datasets from four cell lines (GM12878, HCT116, K562, and MCF7), spanning three protein factors (CTCF, RAD21, and RNA Pol II), and compare it with ChIA-PET2/MICC. The results demonstrate that our Bayesian approach consistently achieves high aggregate Hi-C contact enrichment across cell lines and protein factors. The two proposed model variants (BLIM and CLVM) perform comparably to one another, differing on average by less than 2%, while decisively outperforming ChIA-PET2/MICC at matched interaction counts, with higher enrichment in all 8 of 8 cell-line/factor/threshold combinations tested and average advantages of up to 1017%. By integrating statistical rigor with biological interpretability, the proposed framework provides a robust and extensible foundation for the analysis of high-throughput chromatin conformation data.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: The source code and documentation for the proposed BLIM and CLVM models, including the Gibbs sampling algorithms, are publicly available at https://github.com/zareifard/BLIM-CLVM and archived on Zenodo (https://doi.org/10.5281/zenodo.24524966).&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43194480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43194480&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag939&gt;10.1093/bioinformatics/btag939&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43194480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 15:btag939. doi: 10.1093/bioinformatics/btag939. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Chromatin Interaction Analysis with Paired-End Tag (ChIA-PET) sequencing is a genome-wide, high-throughput technology for detecting chromatin interactions associated with specific proteins of interest. Despite its effectiveness, ChIA-PET data often contain substantial background noise resulting from random ligation events, which can obscure true chromatin interaction signals and lead to unreliable inferences. To address this challenge, we propose a Bayesian modeling framework for selecting significant chromatin interactions from candidate interactions provided by other ChIA-PET loop callers. Specifically, we introduce two complementary latent variable models that distinguish signal from noise based on different characterizations of the transition between noise and signal interaction intensities. The first approach, referred to as the Binary Latent Indicator Model (BLIM), adopts a discrete classification of interactions, whereas the second approach employs a more flexible Continuous Latent Variable Model (CLVM) to represent heterogeneity in signal strength across interaction pairs. Parameter estimation is performed using an efficient Markov Chain Monte Carlo (MCMC) sampling scheme, yielding posterior probabilities that quantify the strength and credibility of detected interactions.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We evaluate the performance of the proposed framework using both simulated and real ChIA-PET datasets from four cell lines (GM12878, HCT116, K562, and MCF7), spanning three protein factors (CTCF, RAD21, and RNA Pol II), and compare it with ChIA-PET2/MICC. The results demonstrate that our Bayesian approach consistently achieves high aggregate Hi-C contact enrichment across cell lines and protein factors. The two proposed model variants (BLIM and CLVM) perform comparably to one another, differing on average by less than 2%, while decisively outperforming ChIA-PET2/MICC at matched interaction counts, with higher enrichment in all 8 of 8 cell-line/factor/threshold combinations tested and average advantages of up to 1017%. By integrating statistical rigor with biological interpretability, the proposed framework provides a robust and extensible foundation for the analysis of high-throughput chromatin conformation data.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: The source code and documentation for the proposed BLIM and CLVM models, including the Gibbs sampling algorithms, are publicly available at https://github.com/zareifard/BLIM-CLVM and archived on Zenodo (https://doi.org/10.5281/zenodo.24524966).&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43194480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43194480&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag939&gt;10.1093/bioinformatics/btag939&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">pubmed:43194480</guid>
       <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
       <dc:creator>Hamid Zareifard</dc:creator>
@@ -30,8 +316,8 @@
     </item>
     <item>
       <title>On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43194320/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 15:btag703. doi: 10.1093/bioinformatics/btag703. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Large protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide C α RMSD of 1.136 Å, and produces 79.49% of predictions with an RMSD below 2 Å. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: Code and model weights are available via Zenodo ( https://doi.org/10.5281/zenodo.19688392 ) and the repository on Bitbucket ( https://bitbucket.org/abc-group/mhc-fine/src/compressed/ ).&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary materials are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43194320/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43194320&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag703&gt;10.1093/bioinformatics/btag703&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43194320/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 15:btag703. doi: 10.1093/bioinformatics/btag703. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Large protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide C α RMSD of 1.136 Å, and produces 79.49% of predictions with an RMSD below 2 Å. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: Code and model weights are available via Zenodo ( https://doi.org/10.5281/zenodo.19688392 ) and the repository on Bitbucket ( https://bitbucket.org/abc-group/mhc-fine/src/compressed/ ).&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary materials are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43194320/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43194320&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag703&gt;10.1093/bioinformatics/btag703&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">pubmed:43194320</guid>
       <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
       <dc:creator>Dmytro Kalitin</dc:creator>
@@ -52,52 +338,9 @@
       <dc:identifier>doi:10.1093/bioinformatics/btag703</dc:identifier>
     </item>
     <item>
-      <title>PSSKB: a database of annotated protein structural motifs from AI-based recognition</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43192999/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Nov 30;42(12):btag878. doi: 10.1093/bioinformatics/btag878.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUMMARY: Structural motifs, or supersecondary structures, are compact, spatially conserved protein fragments that serve as folding nuclei and scaffolds for designing artificial antibodies (affibodies, DARPins). Despite their importance, no specialized database has systematically combined geometric, physicochemical, and biological annotations for these motifs. Here, we present PSSKB (Protein Supersecondary Structure Knowledge Base), a publicly accessible resource comprising over 5.15 million structural entries for the 50 most prevalent motif types extracted from the PDB. Each entry is annotated with 37 unique features, including the radius of gyration, solvent-accessible surface area, hydrogen bonds, hydrophobic interactions, and binding sites. The database enables flexible searching, sorting, and statistical analysis of large datasets and integrates structural analysis tools for identifying spatially similar structures and in silico modeling of amino acid substitutions and post-translational modifications. The database is populated using a neural network algorithm based on a structural alphabet.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: The PSSKB structural motifs database is freely available at https://psskb.org/structural-elements under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. The web interface offers both basic and advanced search options, 3D visualization through NGL Viewer, and individual motif pages featuring four functional tabs (3D View, Substitutions, Modifications, Similar Motifs). Programmatic access is provided via a REST API (https://api.psskb.org/docs/swagger_ui/#/). The source codes of SAFoldNet and SCPacker are hosted on GitHub at https://github.com/protdb/ABBNet and https://github.com/protdb/SCPacker under the MIT license.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43192999/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43192999&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13873379/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;PMC13873379&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag878&gt;10.1093/bioinformatics/btag878&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43192999</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kirill Nikolsky</dc:creator>
-      <dc:creator>Vladimir Rudnev</dc:creator>
-      <dc:creator>Denis Petrovskiy</dc:creator>
-      <dc:creator>Liudmila Kulikova</dc:creator>
-      <dc:creator>Tatiana Butkova</dc:creator>
-      <dc:creator>Kristina Malsagova</dc:creator>
-      <dc:creator>Arthur Kopylov</dc:creator>
-      <dc:creator>Valeriya Nakhod</dc:creator>
-      <dc:creator>Anna Kaysheva</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Bioinformatics (Oxford, England)</dc:source>
-      <dc:title>PSSKB: a database of annotated protein structural motifs from AI-based recognition</dc:title>
-      <dc:identifier>pmid:43192999</dc:identifier>
-      <dc:identifier>pmc:PMC13873379</dc:identifier>
-      <dc:identifier>doi:10.1093/bioinformatics/btag878</dc:identifier>
-    </item>
-    <item>
-      <title>CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43192998/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Nov 30;42(12):btag876. doi: 10.1093/bioinformatics/btag876.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUMMARY: CABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: CABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43192998/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43192998&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13873370/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;PMC13873370&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag876&gt;10.1093/bioinformatics/btag876&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43192998</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Chandran Nithin</dc:creator>
-      <dc:creator>Karol Wróblewski</dc:creator>
-      <dc:creator>Piotr Szukało</dc:creator>
-      <dc:creator>Ayomide Fasemire</dc:creator>
-      <dc:creator>Aleksander Kuriata</dc:creator>
-      <dc:creator>Mateusz Kurcinski</dc:creator>
-      <dc:creator>Andrzej Koliński</dc:creator>
-      <dc:creator>Sebastian Kmiecik</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Bioinformatics (Oxford, England)</dc:source>
-      <dc:title>CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking</dc:title>
-      <dc:identifier>pmid:43192998</dc:identifier>
-      <dc:identifier>pmc:PMC13873370</dc:identifier>
-      <dc:identifier>doi:10.1093/bioinformatics/btag876</dc:identifier>
-    </item>
-    <item>
       <title>Lineage-specific cephalopod venom gene expression reveals molecular and structural diversity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193625/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Mol Syst Biol&lt;/b&gt;. 2026 Dec 15. doi: 10.1038/s44320-026-00262-1. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Animal venoms represent a major source of chemical novelty, yet how venom compounds originate, diversify, and are maintained across deep evolutionary timescales remains poorly understood. This gap is especially pronounced in cephalopods, which evolved venom systems used in predation, defense, and sexual competition, but whose venom genetic architectures, secretory cell types, and venom-producing glands remain largely unexplored. To date, only a single endogenous cephalopod venom compound with confirmed paralytic activity and a known primary sequence, Cephalotoxin (SE-CTX) from the golden cuttlefish Acanthosepion esculentum, has been described. Here, we reconstruct the evolutionary history, molecular diversity, and glandular localization of SE-CTX-like proteins using a multimodal approach. We identify 29 homologs across 20 squid and cuttlefish species and define a previously unrecognized venom gene family, which we name deca-ctx, specific to decapodiform cephalopods (squids and cuttlefish). Phylogenetic analyses reveal a single origin of deca-ctx followed by gene duplication and lineage-specific diversification, indicating long-term retention of this venom gene. Predicted DECA-CTX protein structures were separated into two clusters and 20 singletons highlighting potentially extensive structural diversity within a single decapodiform venom gene family. Proteomic analysis confirms the expression of five DECA-CTX proteins across three species. Our imaging and histological analyses localize deca-ctx expression to specialized secretory cells within squid and cuttlefish venom glands. Together, these findings reposition SE-CTX as part of an evolutionarily and chemically diverse venom system, rather than an isolated venom protein, and establish cephalopods as a key lineage for investigating how new venom genes arise, diversify, and are integrated into functional venom arsenals.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193625/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193625&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44320-026-00262-1&gt;10.1038/s44320-026-00262-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43193625/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Mol Syst Biol&lt;/b&gt;. 2026 Dec 15. doi: 10.1038/s44320-026-00262-1. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Animal venoms represent a major source of chemical novelty, yet how venom compounds originate, diversify, and are maintained across deep evolutionary timescales remains poorly understood. This gap is especially pronounced in cephalopods, which evolved venom systems used in predation, defense, and sexual competition, but whose venom genetic architectures, secretory cell types, and venom-producing glands remain largely unexplored. To date, only a single endogenous cephalopod venom compound with confirmed paralytic activity and a known primary sequence, Cephalotoxin (SE-CTX) from the golden cuttlefish Acanthosepion esculentum, has been described. Here, we reconstruct the evolutionary history, molecular diversity, and glandular localization of SE-CTX-like proteins using a multimodal approach. We identify 29 homologs across 20 squid and cuttlefish species and define a previously unrecognized venom gene family, which we name deca-ctx, specific to decapodiform cephalopods (squids and cuttlefish). Phylogenetic analyses reveal a single origin of deca-ctx followed by gene duplication and lineage-specific diversification, indicating long-term retention of this venom gene. Predicted DECA-CTX protein structures were separated into two clusters and 20 singletons highlighting potentially extensive structural diversity within a single decapodiform venom gene family. Proteomic analysis confirms the expression of five DECA-CTX proteins across three species. Our imaging and histological analyses localize deca-ctx expression to specialized secretory cells within squid and cuttlefish venom glands. Together, these findings reposition SE-CTX as part of an evolutionarily and chemically diverse venom system, rather than an isolated venom protein, and establish cephalopods as a key lineage for investigating how new venom genes arise, diversify, and are integrated into functional venom arsenals.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193625/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43193625&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44320-026-00262-1&gt;10.1038/s44320-026-00262-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">pubmed:43193625</guid>
       <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
       <dc:creator>Praveena Naidu</dc:creator>
@@ -124,8 +367,8 @@
     </item>
     <item>
       <title>Visual semantic encoding and identification of naturalistic movies via high-density diffuse optical tomography</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193607/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 4;9(1):1703. doi: 10.1038/s42003-026-10854-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding how the brain represents meaning in real-world contexts is essential for fundamental neuroscience and clinical applications. Existing approaches rely on constrained scanning environments or conventional functional near-infrared spectroscopy (fNIRS), which is limited to sparse sampling or block-design paradigms. Here we show that high-density diffuse optical tomography (HD-DOT) supports naturalistic semantic encoding and decoding. We collect 3.5 hours of naturalistic movie data from six participants using stimuli labeled with 1708 categories. Encoding models predict voxel-level responses, yielding single semantic category maps consistent with prior fMRI studies. DOT responses capture sufficient semantic content to identify which clips participants viewed. A shared low-dimensional semantic space captures common semantic structure, and clustering analyses reveal interpretable higher-order dimensions such as animate and social agents. These findings show that DOT recovers distributed, high-dimensional semantic representations from naturalistic movies, opening new directions for naturalistic real-world neuroimaging in populations and scenarios difficult to access with fMRI.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193607/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193607&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10854-0&gt;10.1038/s42003-026-10854-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43193607/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 4;9(1):1703. doi: 10.1038/s42003-026-10854-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Understanding how the brain represents meaning in real-world contexts is essential for fundamental neuroscience and clinical applications. Existing approaches rely on constrained scanning environments or conventional functional near-infrared spectroscopy (fNIRS), which is limited to sparse sampling or block-design paradigms. Here we show that high-density diffuse optical tomography (HD-DOT) supports naturalistic semantic encoding and decoding. We collect 3.5 hours of naturalistic movie data from six participants using stimuli labeled with 1708 categories. Encoding models predict voxel-level responses, yielding single semantic category maps consistent with prior fMRI studies. DOT responses capture sufficient semantic content to identify which clips participants viewed. A shared low-dimensional semantic space captures common semantic structure, and clustering analyses reveal interpretable higher-order dimensions such as animate and social agents. These findings show that DOT recovers distributed, high-dimensional semantic representations from naturalistic movies, opening new directions for naturalistic real-world neuroimaging in populations and scenarios difficult to access with fMRI.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193607/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216180613&amp;v=2.20.2"&gt;43193607&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10854-0&gt;10.1038/s42003-026-10854-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">pubmed:43193607</guid>
       <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
       <dc:creator>Wiete Fehner</dc:creator>
@@ -143,202 +386,6 @@
       <dc:title>Visual semantic encoding and identification of naturalistic movies via high-density diffuse optical tomography</dc:title>
       <dc:identifier>pmid:43193607</dc:identifier>
       <dc:identifier>doi:10.1038/s42003-026-10854-0</dc:identifier>
-    </item>
-    <item>
-      <title>RAD21 promotes triple-negative breast cancer proliferation and metastasis via the repression of YAP-autophagy axis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193605/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 4;9(1):1700. doi: 10.1038/s42003-026-10886-6.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Triple-negative breast cancer (TNBC), as the most aggressive subtype of breast cancer, has a poor prognosis because of its heterogeneity and complicated molecular mechanism. RAD21, a key component of cohesin complex, play vital roles in cellular functions and regulation of cell identity gene expression in cancer cells. However, it remains incompletely understood how RAD21 regulates tumorigenesis and metastasis in TNBC. Here, we present data suggesting that RAD21 was commonly highly expressed in TNBC and was correlated with poor outcome in invasive breast cancer. RAD21 depletion induced autophagy and suppress proliferation, invasion and xenograft tumor growth of TNBC cells, while RAD21 overexpression promoted lung metastasis. Mechanistically, RAD21 bound to the promoter region of the YAP and RAD21 knockdown increased YAP transcription level and the YAP nuclear accumulation in TNBC cells. Subsequently, YAP promoted a transcriptional program leading to enhanced autophagy flux to restrain TNBC cells proliferation and invasiveness. These findings uncover RAD21 as a promoter of TNBC tumorigenesis and metastasis and suggest a new function of RAD21 in regulating TNBC cells autophagy driven by YAP.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193605/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193605&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10886-6&gt;10.1038/s42003-026-10886-6&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193605</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jing Wang</dc:creator>
-      <dc:creator>Lei Yang</dc:creator>
-      <dc:creator>Si Li</dc:creator>
-      <dc:creator>Xiaohan Song</dc:creator>
-      <dc:creator>Junchao Qin</dc:creator>
-      <dc:creator>Huili Hu</dc:creator>
-      <dc:creator>Zhaojian Liu</dc:creator>
-      <dc:creator>Li Li</dc:creator>
-      <dc:creator>Xiyu Zhang</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>RAD21 promotes triple-negative breast cancer proliferation and metastasis via the repression of YAP-autophagy axis</dc:title>
-      <dc:identifier>pmid:43193605</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10886-6</dc:identifier>
-    </item>
-    <item>
-      <title>Morpho-functional innovations in Shibantan fossils fuel Ediacaran frond debates</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193596/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 5;9(1):1704. doi: 10.1038/s42003-026-10892-8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The Ediacara biota represents Earth's earliest complex macroscopic organisms, but their biology and ecology remain poorly understood. Here we report Dengyingia pennata gen. et sp. nov., an exceptionally preserved frondose fossil from the late Ediacaran ( ~550-543 Ma) Shibantan limestone of South China. Dengyingia possesses a unique body plan: a bifoliate petalodium of unconstrained, flexible primary branches with pronounced two-sided differentiation-a smooth obverse surface and a reverse surface covered by secondary and tertiary modules. This innovation represents a key morphological advance among Ediacaran fronds. Its architecture, basal growth pattern, and suspension-feeding strategy align with those of modern sea pens (pennatulacean cnidarians), reflecting adaptations for dynamic filter-feeding in currents. Dengyingia bridges the ecological gap between the Ediacara biota and Phanerozoic suspension-feeding animals, demonstrating that complex, animal-like ecological strategies emerged before the Cambrian explosion. These findings expand Ediacaran diversity and provide insights into early animal functional differentiation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193596/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193596&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10892-8&gt;10.1038/s42003-026-10892-8&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193596</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zhe Chen</dc:creator>
-      <dc:creator>Yarong Liu</dc:creator>
-      <dc:creator>Chengxi Wu</dc:creator>
-      <dc:creator>Xiaopeng Wang</dc:creator>
-      <dc:creator>Qing Ouyang</dc:creator>
-      <dc:creator>Wei Wang</dc:creator>
-      <dc:creator>Ke Pang</dc:creator>
-      <dc:creator>Bin Wan</dc:creator>
-      <dc:creator>Xunlai Yuan</dc:creator>
-      <dc:creator>Chuanming Zhou</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Morpho-functional innovations in Shibantan fossils fuel Ediacaran frond debates</dc:title>
-      <dc:identifier>pmid:43193596</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10892-8</dc:identifier>
-    </item>
-    <item>
-      <title>Non-stationary Markovian dynamics shape swim bias fluctuations in zebrafish larvae</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193585/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 15;9(1):1697. doi: 10.1038/s42003-026-11422-2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Animals are capable of modulating behavior as a function of internal state, environmental sensory conditions, and context. Classical models often assume that sensorimotor decisions are driven primarily by external stimuli, with individual biases treated as either constant or evolving monotonically over time. Here, we show that 5-day-old zebrafish larvae display slowly changing directional swim biases even in stable, homogeneous environments, with fluctuations unfolding over many hours. Computational modeling suggests that these biases arise from a non-stationary Markovian process, with two input streams modulating the tendency to repeat swim directions across consecutive swim bouts. These slow fluctuations are present across sensory conditions, including different light intensities and global motion cues, although the switching statistics are modulated by these conditions. Our findings reveal a potentially intrinsic, context-sensitive source of behavioral variability and provide a framework for further study of computational principles that generate spontaneous and adaptive behavior.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193585/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193585&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11422-2&gt;10.1038/s42003-026-11422-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193585</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Flutura Shabani</dc:creator>
-      <dc:creator>Ashrit Mangalwedhekar</dc:creator>
-      <dc:creator>Armin Bahl</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Non-stationary Markovian dynamics shape swim bias fluctuations in zebrafish larvae</dc:title>
-      <dc:identifier>pmid:43193585</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-11422-2</dc:identifier>
-    </item>
-    <item>
-      <title>Trypanosoma congolense manipulates the chemosensory system and behavior of Glossina pallidipes to enhance its transmission</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193583/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 4;9(1):1699. doi: 10.1038/s42003-026-10866-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The success of trypanosomes in transitioning between hosts and life stages depends on their ability to manipulate host metabolism, immunity, and behavior. Pathogen-favoring behaviors often link tsetse flies' host behavioral plasticity and sensory adaptations, but the underlying mechanisms remain unclear. To uncover the molecular basis regulating neuronal sensitivity and transmission behavior in tsetse flies, we applied transcriptomics, metabolomics and validated by RT-qPCR and behavioral assays. Uninfected Glossina pallidipes were more attracted to Trypanosoma congolense-infected mice and metabolites from infected cow urine than to healthy ones. T. congolense infection alters host metabolic pathways, modifying the composition of volatile organic compounds in mice and cattle, which enhanced fly attraction. Infection modulated cellular signaling across multiple sensory modalities, including olfaction, vision, taste, thermosensation, and immunity in G. pallidipes. Trypanosome associated odors doubled the catch of infected G. pallidipes in the field, reducing infected flies by 75% and diseases prevalence in cattle by 40% based on agent-based model. These findings reveal the molecular interaction between T. congolense, G. pallidipes, and cattle, highlighting how the parasite manipulates multiple pathways to enhance adaptation, multiplication, and transmission.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193583/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193583&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10866-w&gt;10.1038/s42003-026-10866-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193583</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Simon K Tawich</dc:creator>
-      <dc:creator>Christopher W Weldon</dc:creator>
-      <dc:creator>Souleymane Diallo</dc:creator>
-      <dc:creator>Steeven B Affognon</dc:creator>
-      <dc:creator>Chiro R Chiro</dc:creator>
-      <dc:creator>John Ngiela</dc:creator>
-      <dc:creator>Victor Ndunyu</dc:creator>
-      <dc:creator>Antoine Barreaux</dc:creator>
-      <dc:creator>Daniel Masiga</dc:creator>
-      <dc:creator>Merid N Getahun</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Trypanosoma congolense manipulates the chemosensory system and behavior of Glossina pallidipes to enhance its transmission</dc:title>
-      <dc:identifier>pmid:43193583</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10866-w</dc:identifier>
-    </item>
-    <item>
-      <title>Whole brain modeling reveals subtype specific regulation for adolescent major depressive disorder</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193570/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Oct 26;9(1):1698. doi: 10.1038/s42003-026-11247-z.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adolescent major depressive disorder exhibits substantial intrinsic subtype heterogeneity, necessitating the development of subtype-specific therapeutic strategies. Using the Boston Adolescent Neuroimaging of Depression and Anxiety dataset, we identified two subtypes with distinct clinical features. For each subtype, we constructed a whole-brain model and performed virtual stimulation to assess regulatory effects at global (whole-brain) and regional (classical depression-related targets) levels. Here we show that the two subtypes require different but stable stimulation modalities, excitatory or inhibitory, to normalize brain activity. Optimal stimulation intensities for restoring static and dynamic features vary across targets and subtypes, whereas the stimulation modality remains consistent within each subtype. Notably, localized stimulation of subtype-specific targets within classical depression-related regions produces more effective and stable outcomes than whole-brain stimulation. These findings provide a computational framework for identifying subtype-specific regulatory strategies in adolescent major depressive disorder, bridging whole-brain modeling with potential clinical translation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193570/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193570&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11247-z&gt;10.1038/s42003-026-11247-z&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193570</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Xin Zeng</dc:creator>
-      <dc:creator>Ge Zhang</dc:creator>
-      <dc:creator>Feiyan Wang</dc:creator>
-      <dc:creator>Yue Xiong</dc:creator>
-      <dc:creator>Ting Zhang</dc:creator>
-      <dc:creator>Changsong Zhou</dc:creator>
-      <dc:creator>Bharat Biswal</dc:creator>
-      <dc:creator>Dezhong Yao</dc:creator>
-      <dc:creator>Daqing Guo</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Whole brain modeling reveals subtype specific regulation for adolescent major depressive disorder</dc:title>
-      <dc:identifier>pmid:43193570</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-11247-z</dc:identifier>
-    </item>
-    <item>
-      <title>Evaluating the NFPp10a/NF5310 glioblastoma model as a faithful avatar for screening tumour microenvironment-targeted therapies</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193568/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 4;9(1):1701. doi: 10.1038/s42003-026-10874-w.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Despite positive outcomes for novel targeted therapy screens in preclinical studies, the majority of follow on GBM clinical trials fail to meet their primary endpoints. This translational gap is partly due to models that do not accurately recapitulate the human GBM-TME and therefore fail to accurately predict patient treatment response. Here, we investigated the NFPp10a/NF5310 syngeneic mouse model of mesenchymal GBM, to assess its translational relevance for evaluating TME-targeting agents. Young and aging C57BL/6 mice bearing orthotopic NFPp10a/NF5310-Luc2 tumours underwent treatment with temozolomide (TMZ), tumour resection, anti-PD1 checkpoint blockade, and/or regorafenib (REGO). TME composition was evaluated using the murine microenvironment cell population (mMCP) counter method and multiplexed immunohistochemistry (multiple iterative labelling by antibody neodeposition). To assess translational relevance and conserved human response patterns, immune cell composition and gene expression changes were directly compared to primary human mesenchymal GBM tumours via further hypothesis generating MILAN analysis and by studying publically available ICI clinical trial data. NFPp10a/NF5310-Luc2 tumour-bearing mice showed resistance to monotherapy and neoadjuvant anti-PD1, with limited response also observed to REGO treatment. mMCP analysis revealed modest increases in CD8&lt;sup&gt;+&lt;/sup&gt; T-cells, B cells, and monocytes following anti-PD1 and REGO treatment. MILAN analysis further indicated increased cytotoxic T-cells following anti-PD1 therapy. Comparison to untreated-primary GBM and ICI-treated human GBM suggested similar exhausted CD8&lt;sup&gt;+&lt;/sup&gt; T-cell phenotypes, suggesting the NFPp10a/NF5310 TME reflects the mesenchymal GBM T-cell compartment. Overall, the NFPp10a/NF5310 model recapitulates the GBM-TME architecture and therapeutic resistance patterns observed in human GBM, supporting its use in evaluating select TME-targeting therapies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193568/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193568&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10874-w&gt;10.1038/s42003-026-10874-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193568</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kieron White</dc:creator>
-      <dc:creator>James Clerkin</dc:creator>
-      <dc:creator>Liam P Shiels</dc:creator>
-      <dc:creator>Kieron Sweeney</dc:creator>
-      <dc:creator>Mohannad Dabbour</dc:creator>
-      <dc:creator>Alice C O'Farrell</dc:creator>
-      <dc:creator>Maïté Verreault</dc:creator>
-      <dc:creator>Thomas Van Brussel</dc:creator>
-      <dc:creator>Ingrid Arijs</dc:creator>
-      <dc:creator>Suzanne Murphy</dc:creator>
-      <dc:creator>Evin M Haworth</dc:creator>
-      <dc:creator>Christopher Van Hessche</dc:creator>
-      <dc:creator>Gautam Shankar</dc:creator>
-      <dc:creator>Joana Beyer</dc:creator>
-      <dc:creator>Patrick Dicker</dc:creator>
-      <dc:creator>Stephen G Maher</dc:creator>
-      <dc:creator>Laure Marignol</dc:creator>
-      <dc:creator>Jack P Gleeson</dc:creator>
-      <dc:creator>David O'Brien</dc:creator>
-      <dc:creator>Diether Lambrechts</dc:creator>
-      <dc:creator>Jochen H M Prehn</dc:creator>
-      <dc:creator>Ahmed Idbaih</dc:creator>
-      <dc:creator>Frederik De Smet</dc:creator>
-      <dc:creator>GLIOTRAIN consortium</dc:creator>
-      <dc:creator>Kate Connor</dc:creator>
-      <dc:creator>Annette T Byrne</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Evaluating the NFPp10a/NF5310 glioblastoma model as a faithful avatar for screening tumour microenvironment-targeted therapies</dc:title>
-      <dc:identifier>pmid:43193568</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10874-w</dc:identifier>
-    </item>
-    <item>
-      <title>Deprotonation of a conserved histidine residue enables energy conversion in respiratory complex I</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193560/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 15;17(1):12452. doi: 10.1038/s41467-026-80231-2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Respiratory complex I is central to cellular energy metabolism by coupling electron transfer from NADH to quinone with proton translocation. The coupling of the two processes has not yet been understood. It is believed that quinone chemistry drives proton translocation, whereby the reduced quinone is protonated by conserved tyrosine and histidine residues. Here, we mutate these residues and a nearby conserved aspartate individually and in combinations. These mutations significantly impede electron transfer, with the tyrosine replacement exerting the most pronounced effect. Crucially, only the histidine mutation uncouples the redox reaction from energy conversion. Cryo-electron microscopy reveals a compensatory structural rearrangement that allows another histidine in a double variant to restore the original function. Protonation of the reduced quinone leads to histidine deprotonation, disrupting its salt bridge with aspartate and triggering conformational changes that drive proton translocation in the membrane arm. Thus, histidine deprotonation enables energy conversion in complex I.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193560/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193560&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-80231-2&gt;10.1038/s41467-026-80231-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193560</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jonas Hentschel</dc:creator>
-      <dc:creator>Tim Schlosser</dc:creator>
-      <dc:creator>Caroline Harter</dc:creator>
-      <dc:creator>Maximilian Weiß</dc:creator>
-      <dc:creator>Niklas Hoja</dc:creator>
-      <dc:creator>Thilo Seifermann</dc:creator>
-      <dc:creator>Lorenz Heidinger</dc:creator>
-      <dc:creator>Daniel Wohlwend</dc:creator>
-      <dc:creator>Thorsten Friedrich</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Deprotonation of a conserved histidine residue enables energy conversion in respiratory complex I</dc:title>
-      <dc:identifier>pmid:43193560</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-80231-2</dc:identifier>
-    </item>
-    <item>
-      <title>Subanesthetic nitrous oxide alters large-scale network organization and insula connectivity during visual stimulation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193559/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Aug 31;9(1):1705. doi: 10.1038/s42003-026-10838-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Pharmacological agents that alter consciousness, including classic psychedelics and non-classic agents such as nitrous oxide, are known to affect multiple domains of conscious experience, including visual perception. While most neuroimaging studies rely on resting-state data to characterize altered states of consciousness, task-based approaches enable investigation of specific perceptual domains. Here, we examine the visual domain using task-based functional magnetic resonance imaging in healthy adults before and during administration of subanesthetic nitrous oxide (35% in oxygen). Participants viewed a flashing annulus checkerboard and rated its sensory attributes, including perceived intensity and unpleasantness. Functional connectivity and large-scale network analyses show that nitrous oxide reduces network modularity and disrupts the hierarchical organization of large-scale brain networks, with the strongest effects in higher-order integrative systems and relative preservation of visual networks. Reduced coupling between the anterior insula and anterior cingulate and lateral occipital cortices is associated with greater subjective unpleasantness. These findings indicate that altered visual experience under nitrous oxide reflects reorganization of large-scale integrative brain networks and disrupted salience integration rather than changes within visual networks themselves.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193559/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193559&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10838-0&gt;10.1038/s42003-026-10838-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193559</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Niloufar Pouyan</dc:creator>
-      <dc:creator>Chelsea M Kaplan</dc:creator>
-      <dc:creator>Tony E Larkin</dc:creator>
-      <dc:creator>Eric Ichesco</dc:creator>
-      <dc:creator>Maximillian K Egan</dc:creator>
-      <dc:creator>Katrin H Preller</dc:creator>
-      <dc:creator>Jeffrey B Dunworth</dc:creator>
-      <dc:creator>Richard E Harris</dc:creator>
-      <dc:creator>George A Mashour</dc:creator>
-      <dc:creator>Steven E Harte</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Communications biology</dc:source>
-      <dc:title>Subanesthetic nitrous oxide alters large-scale network organization and insula connectivity during visual stimulation</dc:title>
-      <dc:identifier>pmid:43193559</dc:identifier>
-      <dc:identifier>doi:10.1038/s42003-026-10838-0</dc:identifier>
-    </item>
-    <item>
-      <title>Decoding cell signaling via optimal transport and information theory</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43193548/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nat Commun&lt;/b&gt;. 2026 Dec 15;17(1):12304. doi: 10.1038/s41467-026-79873-z.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cellular signal processing performs reliably despite molecular noise. Mutual information (MI) is widely used to quantify signaling fidelity, capturing how well outputs discriminate input states. However, it fails to capture whether the output preserves the statistical structure of the input, a property crucial in morphogen patterning and dose-dependent signaling. To address this gap, we introduce the 2-Wasserstein distance (2-WD), which provides a geometric basis for comparing input and output distributions. We define MI as informational fidelity (INF) and the inverse of the 2-WD as geometric fidelity (GMF). Applying this dual-fidelity framework to canonical regulatory motifs under a Gaussian channel approximation reveals topology-dependent trade-offs: coherent feed-forward loops can perform well in both dimensions, whereas feedback architectures reduce INF to enhance GMF. Experimental analysis of tumor necrosis factor signaling reveals dual-fidelity behavior qualitatively consistent with feedback regulation. RAS-MAPK data analysis further shows that jointly considering INF and GMF better characterizes intracellular signal relay than INF alone. Our results thus indicate that these signaling behaviors are not fully characterized by MI alone; instead, distributional correspondence provides a complementary dimension of signaling fidelity. Our study provides a practical framework for analyzing natural networks and guiding the design of task-specific synthetic circuits.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43193548/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261216102642&amp;v=2.20.2"&gt;43193548&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s41467-026-79873-z&gt;10.1038/s41467-026-79873-z&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43193548</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mintu Nandi</dc:creator>
-      <dc:creator>Sosuke Ito</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-      <dc:source>Nature communications</dc:source>
-      <dc:title>Decoding cell signaling via optimal transport and information theory</dc:title>
-      <dc:identifier>pmid:43193548</dc:identifier>
-      <dc:identifier>doi:10.1038/s41467-026-79873-z</dc:identifier>
     </item>
   </channel>
 </rss>
