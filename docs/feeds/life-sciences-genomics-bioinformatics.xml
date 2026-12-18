@@ -2,309 +2,311 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;v=2.20.2&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261218002909&amp;utm_campaign=pubmed-2</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_medium=rss&amp;ff=20261218100405&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;v=2.20.2&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20261218002909&amp;utm_campaign=pubmed-2" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_medium=rss&amp;ff=20261218100405&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:29:09 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:04:05 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43205910/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Nov 30;42(12):btag879. doi: 10.1093/bioinformatics/btag879.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Proteolysis-targeting chimeras (PROTACs) induce targeted protein degradation by bridging a protein of interest (POI) and an E3 ubiquitin ligase. Accurate degradation prediction remains challenging due to the dependence of PROTACs on cooperative ternary-complex formation, where linker conformational flexibility and protein contextual semantics are often insufficiently captured by existing static or single-scale computational representations.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We present DCAP-PROTAC, a multimodal framework centered on Linker Conformational Landscape Profiling (LCLP) for PROTAC-induced degradation prediction. LCLP converts optimized linker conformer ensembles into compact statistics describing spatial span, energy distribution, compactness, and torsional flexibility. In addition, we present a multi-resolution protein sequence encoder, termed PRISM, which combines convolutional, recurrent, and Transformer-based branches to capture local motifs, sequential dependencies, and long-range POI/E3 contextual semantics, thereby enabling complementary multi-scale protein context modeling. Fragment-level EGNN encodings, whole-molecule ChemBERTa semantics, LCLP descriptors, and PRISM protein representations are integrated via a dual-stream bidirectional cross-attention module to predict degradation state. On both the ET-PROTACs and the larger PROTAC-STAN benchmarks, DCAP-PROTAC outperforms traditional machine-learning and deep-learning baselines, ranking first on all six evaluation metrics on PROTAC-STAN and on five of six on ET-PROTACs; on ET-PROTACs it achieves an AUROC of 0.9094, an AUPR of 0.9507, and an F1 score of 0.9147. Matched-pair case studies further show that LCLP reduces linker-induced false-positive predictions and captures activity boundaries consistent with experimental changes in degradation. DCAP-PROTAC therefore provides a conformationally informed bioinformatics framework for more reliable prediction of PROTACs activity.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: The source code and datasets are available at https://codeocean.com/capsule/6887573/tree and https://github.com/tony-soochow/DCAP-PROTAC.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43205910/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43205910&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag879&gt;10.1093/bioinformatics/btag879&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43205910</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ziheng Liu</dc:creator>
-      <dc:creator>Fanbo Ju</dc:creator>
-      <dc:creator>Guang Hu</dc:creator>
-      <dc:creator>Fei Zhu</dc:creator>
-      <dc:date>2026-12-17</dc:date>
+      <title>Computing the optimal BWT and r-index of very large string collections</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43207336/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 17:btag946. doi: 10.1093/bioinformatics/btag946. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: It is known that the exact form of the Burrows-Wheeler Transform (BWT) of a string collection depends, in most implementations, on the input order of the strings in the collection. Reordering strings of an input collection affects the number of equal-letter runs r, arguably the most important parameter of BWT-based data structures, such as the FM-index or the r-index. Bentley, Gibney, and Thankachan [ESA 2020] showed that the ordering of the strings in a collection minimizing BWT-runs can be computed in linear time.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We present the first tool that constructs a Burrows-Wheeler Transform with guaranteed minimum number of runs (optBWT), by combining i) an algorithm that builds the BWT from a string collection (either SAIS-based [Boucher et al., SPIRE 2021] or BCR [Bauer et al., TCS 2013]); ii) the SAP-array data structure introduced by Cox et al. [Bioinformatics, 2012]; and iii) the algorithm by Bentley et al. [ESA 2020]. The reduction in the number of runs r is biggest on large sets of short similar sequences, such as sequencing read collections. We present results both on real-life and simulated data, showing that the improvement achieved in terms of r w.r.t. the input order is significant and the overhead due to the computation of the optimal BWT negligible, making our tool competitive with other tools for BWT-computation, both in terms of running time and space usage. In particular, on different read collections, the optBWT obtains up to 31 times fewer runs with only a 1.39× slowdown for the construction when compared to computing the BWT of the collection as given in input. It also improves significantly over the best existing heuristic colexBWT (a.k.a. rlo), reducing the run-count by up to 15%. We further show that the optBWT significantly reduces the size of the r-index: on real data, the r-index based on the optBWT is up to 6.36 times smaller than the original r-index.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY: github.com/davidecenzato/optimalBWT, github.com/davidecenzato/optimal-r-index, https://doi.org/10.5281/zenodo.23696109.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43207336/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43207336&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag946&gt;10.1093/bioinformatics/btag946&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43207336</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Davide Cenzato</dc:creator>
+      <dc:creator>Veronica Guerrini</dc:creator>
+      <dc:creator>Zsuzsanna Lipták</dc:creator>
+      <dc:creator>Giovanna Rosone</dc:creator>
+      <dc:date>2026-12-18</dc:date>
       <dc:source>Bioinformatics (Oxford, England)</dc:source>
-      <dc:title>DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction</dc:title>
-      <dc:identifier>pmid:43205910</dc:identifier>
-      <dc:identifier>doi:10.1093/bioinformatics/btag879</dc:identifier>
+      <dc:title>Computing the optimal BWT and r-index of very large string collections</dc:title>
+      <dc:identifier>pmid:43207336</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag946</dc:identifier>
     </item>
     <item>
-      <title>Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43205390/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 17:118352. doi: 10.1016/j.celrep.2026.118352. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Seasonal diet and reproductive physiology vary markedly across the annual cycle of the giant panda, yet how bacterial communities in different excretory sample types vary in relation to these changes remains unclear. Here, we conducted longitudinal 16S rRNA gene profiling of 730 excretory samples (506 fecal and 224 urine samples), together with endocrine measurements, across a complete annual cycle in captive giant pandas. Urinary and fecal bacterial communities showed distinct temporal patterns. Fecal community states varied across seasonal feeding periods and followed broadly similar patterns in females and males. In contrast, the urinary bacterial profiles showed different annual community configurations between the sexes and included multiple taxa statistically associated with reproductive hormone measurements. Female urinary progesterone had the largest number of detected genus-level bacterial associations among the examined hormone-sex combinations. At the community level, differences in the endocrine profiles were associated with urinary bacterial dissimilarity in females, although the effect size was small (R&lt;sup&gt;2&lt;/sup&gt; = 0.022), whereas no corresponding association was detected in males. Predicted functional profiles also differed among bacterial community states, including steroid-related annotations in female urine, but these predictions represent inferred metabolic potential rather than direct evidence of pathway activity. Together, these results show that fecal and urinary bacterial communities exhibit distinct annual patterns in giant pandas and identify urinary bacterial features that covary with reproductive endocrine variation. These associations provide a basis for future functional studies and for evaluating whether urinary bacterial profiles can complement established approaches to reproductive monitoring.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43205390/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43205390&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118352&gt;10.1016/j.celrep.2026.118352&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43205390</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>He Huang</dc:creator>
-      <dc:creator>Xinyuan Cui</dc:creator>
-      <dc:creator>Qinlong Dai</dc:creator>
-      <dc:creator>Kaizhi Wen</dc:creator>
-      <dc:creator>Xiaoci Fan</dc:creator>
-      <dc:creator>Yuying Wu</dc:creator>
-      <dc:creator>Yuliang Liu</dc:creator>
-      <dc:creator>Zongjin Ye</dc:creator>
-      <dc:creator>Guoqi Liu</dc:creator>
-      <dc:creator>Hua Chen</dc:creator>
-      <dc:creator>Rong Hou</dc:creator>
-      <dc:creator>Yue Liu</dc:creator>
-      <dc:creator>Xinyi Xia</dc:creator>
-      <dc:creator>Lifeng Zhu</dc:creator>
-      <dc:date>2026-12-17</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Urinary bacterial communities are associated with reproductive endocrine variation in giant pandas</dc:title>
-      <dc:identifier>pmid:43205390</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118352</dc:identifier>
+      <title>NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43207188/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Nov 30;42(12):btag877. doi: 10.1093/bioinformatics/btag877.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Random oligomers (randomers) contain stretches of randomized nucleotides that complicate conventional reference-based alignment of sequencing reads. We present NANdomer, an open-source Python package that generates basecall-consistent, read-specific references and alignments from an unaligned BAM file and a FASTA template defining randomized regions. NANdomer combines IUPAC-aware alignment with user-selectable identity thresholds and randomer-length filtering to produce an aligned BAM file for reference-dependent downstream analyses, including RNA modification analysis. The generated references reflect the basecalled sequences and may therefore retain basecalling errors.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: NANdomer provides an automated workflow for reference generation and alignment of randomer-containing reads. In an experimental direct RNA sequencing benchmark of reads containing four N8 regions, NANdomer retained between 3% and 10% of the input reads, depending on the moderate, high, and super filtering of the software. Benchmarking against Betta demonstrated its ability to process highly degenerate randomer datasets, while providing an openly available and straightforward workflow for downstream analysis.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY: NANdomer is an open-source Python package available at https://github.com/Luxen13/NANdOmer under MIT licence. Version v1.0.0 is permanently archived on Zenodo (https://doi.org/10.5281/zenodo.22800255).&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43207188/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43207188&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag877&gt;10.1093/bioinformatics/btag877&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43207188</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Nicolò Alagna</dc:creator>
+      <dc:creator>Luca Drescher</dc:creator>
+      <dc:creator>Susanne Gerber</dc:creator>
+      <dc:date>2026-12-18</dc:date>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences</dc:title>
+      <dc:identifier>pmid:43207188</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag877</dc:identifier>
     </item>
     <item>
-      <title>Rock diversity revealed by pinpoint landing: Japan's first lunar lander uncovers mantle-crust evolution at Mare Nectaris</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204656/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2026 Dec 18;12(51):eaef2247. doi: 10.1126/sciadv.aef2247. Epub 2026 Dec 17.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;A key open question in lunar science is whether the crust-mantle differentiation sequence predicted by magma-ocean and mantle-overturn models is preserved in exposed materials on the lunar surface. Japan's Smart Lander for Investigating Moon achieved a pinpoint landing near a fresh crater around Mare Nectaris and captured high-resolution near-infrared observations using its Multi-Band Camera. These in situ collected data reveal diverse plutonic lithologies-dunite, harzburgite, troctolite, and norite-as well as anorthosite, gathered in a single outcrop. Although not forming a stratigraphic section, this assemblage constitutes a coherent set of fragments whose lithological diversity matches that expected from lunar differentiation. Medium-grained holocrystalline troctolite indicates deep crystallization, whereas dunite with magnesium# ∼92 ± 6 indicates that materials uplifted during mantle overturn were transported unexpectedly close to the surface. The coexposure of mantle-, lower-crustal-, and upper-crustal-derived lithologies provides the first in situ contextual evidence supporting a sequential evolution involving magma-ocean fractionation, mantle overturn, and later partial melting.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204656/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204656&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aef2247&gt;10.1126/sciadv.aef2247&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204656</guid>
+      <title>A decade of serial dependence: progress, challenges, and future directions</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206961/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;BMC Biol&lt;/b&gt;. 2026 Dec 17;24(1):269. doi: 10.1186/s12915-026-02826-x.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206961/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206961&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s12915-026-02826-x&gt;10.1186/s12915-026-02826-x&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206961</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kazuto Saiki</dc:creator>
-      <dc:creator>Makiko Ohtake</dc:creator>
-      <dc:creator>Yusuke Nakauchi</dc:creator>
-      <dc:creator>Masaki N Nishino</dc:creator>
-      <dc:creator>Hiroshi Nagaoka</dc:creator>
-      <dc:creator>Yoshiaki Ishihara</dc:creator>
-      <dc:creator>Hiroyuki Sato</dc:creator>
-      <dc:creator>Chikatoshi Honda</dc:creator>
-      <dc:creator>Risa Miyazaki</dc:creator>
-      <dc:creator>Iori Kajitani</dc:creator>
-      <dc:creator>Ryusuke Nishitani</dc:creator>
-      <dc:creator>Yasuhiro Yokota</dc:creator>
-      <dc:creator>Chihiro Yamanaka</dc:creator>
-      <dc:creator>Takashi Mikouchi</dc:creator>
-      <dc:creator>Shinichiro Sakai</dc:creator>
-      <dc:creator>Shujiro Sawai</dc:creator>
-      <dc:creator>Seisuke Fukuda</dc:creator>
-      <dc:creator>Kenichi Kushiki</dc:creator>
+      <dc:creator>Árni Kristjánsson</dc:creator>
+      <dc:creator>David Whitney</dc:creator>
+      <dc:creator>Sabrina Hansmann-Roth</dc:creator>
+      <dc:creator>David Pascucci</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>Science advances</dc:source>
-      <dc:title>Rock diversity revealed by pinpoint landing: Japan's first lunar lander uncovers mantle-crust evolution at Mare Nectaris</dc:title>
-      <dc:identifier>pmid:43204656</dc:identifier>
-      <dc:identifier>doi:10.1126/sciadv.aef2247</dc:identifier>
+      <dc:source>BMC biology</dc:source>
+      <dc:title>A decade of serial dependence: progress, challenges, and future directions</dc:title>
+      <dc:identifier>pmid:43206961</dc:identifier>
+      <dc:identifier>doi:10.1186/s12915-026-02826-x</dc:identifier>
     </item>
     <item>
-      <title>Reduced-precision stochastic simulation for mathematical biology</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204644/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1014286. doi: 10.1371/journal.pcbi.1014286. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The stochastic simulation algorithm (SSA) is widely used to perform exact forward simulation of discrete stochastic processes in biology. However, its cost, driven by sequential event-by-event sampling across large ensembles, remains a computational barrier. We investigate whether reduced-precision floating-point arithmetic can be used in the SSA without degrading statistical fidelity, drawing on the success of reduced-precision methods in weather and climate modelling. We evaluate two strategies across five canonical models (birth-death, Schlögl, Telegraph, dimerisation, repressilator): (i) mixed precision, computing propensities in 16-bit while accumulating the propensity summation and simulation clock in 32- and 64-bit; and (ii) uniform precision, performing all arithmetic in 16-bit. Mixed precision with either IEEE half precision (fp16) or bfloat16 reproduced the ensemble statistics of the 64-bit reference for four of the five models. For the bistable Schlögl model, fp16 overflowed until the model was rescaled, and both 16-bit formats shifted the occupancy of the two wells, which we trace to parameter-representation error where large propensities nearly cancel. Under uniform precision, round-to-nearest failed for almost every model, in most cases because the 16-bit simulation clock stalls. Stochastic rounding (SR) removed most of these failures: fp16 plus SR passed Kolmogorov-Smirnov tests for every model once the Schlögl model was rescaled, whereas bfloat16 plus SR failed for the oscillatory repressilator. Compensating only the clock with Kahan summation was equally effective for fp16, without any randomness. We identify the floating-point mechanism behind most of these failures. On a CPU with scalar code, reduced precision was at best cost-neutral (fp16 ran at 0.9-1.3 times the speed of 64-bit arithmetic), while emulated bfloat16 and software SR were up to 4.5 times slower. Reduced precision is complementary to algorithmic acceleration such as tau-leaping and multilevel Monte Carlo; whether it yields speedups will depend on vectorised or GPU implementations and on hardware support for 16-bit arithmetic and stochastic rounding.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204644/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204644&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014286&gt;10.1371/journal.pcbi.1014286&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204644</guid>
+      <title>The vaginal microbiome in pregnancy: diversity, function, and clinical relevance</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206905/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;BMC Biol&lt;/b&gt;. 2026 Dec 16;24(1):270. doi: 10.1186/s12915-026-02825-y.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The vaginal microbiome is a dynamic microbial ecosystem central to reproductive health. During pregnancy, hormonal and immunological changes promote a stable, low-diversity state that limits infection risk. Specific vaginal microbial profiles have been associated with inflammation, preterm birth, and other adverse pregnancy outcomes, although the underlying mechanisms remain incompletely understood. In this review, we summarize current knowledge of the composition, function, and clinical relevance of the vaginal microbiome during pregnancy, highlighting insights from pregnancy cohorts, advances in sequencing technologies, and emerging experimental models. We also consider how population diversity, microbial function, host responses, and cross-compartment interactions may inform future diagnostics, preventive strategies, and targeted interventions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206905/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206905&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s12915-026-02825-y&gt;10.1186/s12915-026-02825-y&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206905</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Tom Kimpson</dc:creator>
-      <dc:creator>Mark B Flegg</dc:creator>
-      <dc:creator>Jennifer A Flegg</dc:creator>
+      <dc:creator>Nassim Boutouchent</dc:creator>
+      <dc:creator>Sean P Kennedy</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Reduced-precision stochastic simulation for mathematical biology</dc:title>
-      <dc:identifier>pmid:43204644</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1014286</dc:identifier>
+      <dc:source>BMC biology</dc:source>
+      <dc:title>The vaginal microbiome in pregnancy: diversity, function, and clinical relevance</dc:title>
+      <dc:identifier>pmid:43206905</dc:identifier>
+      <dc:identifier>doi:10.1186/s12915-026-02825-y</dc:identifier>
     </item>
     <item>
-      <title>Subcellular proteome niche discovery using semi-supervised functional clustering</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204643/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015021. doi: 10.1371/journal.pcbi.1015021. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Intracellular compartmentalization of proteins underpins their function and the metabolic processes they sustain. Various mass spectrometry-based proteomics methods (subcellular spatial proteomics) now allow high throughput subcellular protein localization. Yet, the curation, analysis and interpretation of these data remain challenging, particularly in non-model organisms where establishing reliable marker proteins is difficult, and in contexts where experimental replication and subcellular fractionation are constrained. Here, we develop SPFmix, a semi-supervised functional clustering method implemented as an open-source R package, which leverages partial annotations from a subset of marker proteins to predict protein subcellular localization from subcellular spatial proteomics data. The key methodological innovation is to treat subcellular proteomics profiles as functional data within a semi-supervised mixture-modeling framework, allowing the model to borrow information across neighboring fractions while using limited marker annotations to guide protein localization. This method explicitly assumes that protein signatures vary smoothly across subcellular fractions, enabling more robust inference under low signal-to-noise data regimes. We applied SPFmix to a subcellular proteomics dataset from a marine diatom, allowing us to assign probabilistic localizations to proteins and uncover potentially new protein functions. Altogether, this work lays the foundation for more robust statistical analysis and interpretation of subcellular proteomics datasets, particularly in understudied organisms.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204643/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204643&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015021&gt;10.1371/journal.pcbi.1015021&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204643</guid>
+      <title>FCGBP impacts microbiota composition and protects against colitis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206544/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 17. doi: 10.1038/s44319-026-01016-8. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The intestinal mucus layer covers the epithelial surface and spatially separates the host from the microorganisms residing in the gastrointestinal tract. Mucus layer defects and microbiota alterations are features of experimental and ulcerative colitis, highlighting the need to understand how mucus-associated proteins regulate barrier function and microbial homeostasis. While the mucus layer is primarily built around the highly O-glycosylated polymeric mucin MUC2, the roles of other mucus-associated proteins, including the IgGFc-binding protein (FCGBP), remain poorly understood. Here, we investigate the role of FCGBP in intestinal homeostasis using mice lacking FCGBP expression and challenge them with dextran sulphate sodium to induce colitis. Our results demonstrate that FCGBP deficiency increases susceptibility to colitis and is associated with altered gut microbiota composition. Furthermore, through changes in housing conditions and bedding-transfer experiments, we identify a dysbiotic inflammatory microbial profile associated with FCGBP deficiency. Collectively, these findings identify FCGBP as an important component of the protective mucus layer and highlight its role in shaping microbial communities involved in the maintenance of intestinal homeostasis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206544/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206544&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01016-8&gt;10.1038/s44319-026-01016-8&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206544</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ziyue Zheng</dc:creator>
-      <dc:creator>Loay J Jabre</dc:creator>
-      <dc:creator>Matthew McIlvin</dc:creator>
-      <dc:creator>Mak A Saito</dc:creator>
-      <dc:creator>Sangwon Hyun</dc:creator>
+      <dc:creator>Francesco Suriano</dc:creator>
+      <dc:creator>Wilhelm Sjöland</dc:creator>
+      <dc:creator>Carla Lavado-Benito</dc:creator>
+      <dc:creator>Brendan Dolan</dc:creator>
+      <dc:creator>Erik Ehrencrona</dc:creator>
+      <dc:creator>Rebecka Simre</dc:creator>
+      <dc:creator>Valentina Tremaroli</dc:creator>
+      <dc:creator>Malin E V Johansson</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Subcellular proteome niche discovery using semi-supervised functional clustering</dc:title>
-      <dc:identifier>pmid:43204643</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015021</dc:identifier>
+      <dc:source>EMBO reports</dc:source>
+      <dc:title>FCGBP impacts microbiota composition and protects against colitis</dc:title>
+      <dc:identifier>pmid:43206544</dc:identifier>
+      <dc:identifier>doi:10.1038/s44319-026-01016-8</dc:identifier>
     </item>
     <item>
-      <title>Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204642/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1014973. doi: 10.1371/journal.pcbi.1014973. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;BACKGROUND: In metabolic reaction networks (MRNs), the local enrichment of a biologically regulated property, such as gene transcription level, within a metabolic pathway indicates that the pathway is preferentially regulated over its neighboring pathways. However, present pathway enrichment analysis methods generally compare a pathway of genes to a background distribution constructed by resampling all genes and therefore lack the sensitivity and specificity to identify locally enriched pathways. To improve the performance for analyzing local enrichment, we present Rawk.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;METHODS: Rawk compares a pathway to a background, constructed via biased random walks, that represents the local neighborhood of the pathway in an MRN, to test whether the pathway is locally enriched. We constructed mouse and human MRNs from publicly available genome-scale metabolic models (GEMs). We applied Rawk to three previously published datasets of gene transcription levels profiled using bulk RNA-seq, single-cell RNA-seq, or L1000 assay. Additionally, we evaluated Rawk on two simulated datasets, which include synthetic samples with predefined significant or non-significant local enrichment generated via stratified gene-label permutation of the empirical data. We also conducted a parameter sweep for Rawk.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We show that Rawk has higher sensitivity and specificity to identify locally enriched metabolic pathways in the simulated datasets than commonly used methods. From the empirical datasets, Rawk identified locally enriched metabolic pathways with both biologically validated and relatively less well-characterized links to the studied perturbations. The local enrichments based on gene transcription levels could be interpreted as metabolic capacities, considering that actual metabolic activities are regulated by various other factors, such as metabolite concentrations. The parameter sweep confirmed that Rawk is robust yet adaptable to parameter variations.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;CONCLUSION: Rawk is a new method for analyzing metabolic pathway local enrichment, which can facilitate the functional characterizations of metabolic variations using genomics data. Rawk is available as a Python software package at https://github.com/TaylorResearchLab/Rawk.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204642/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204642&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014973&gt;10.1371/journal.pcbi.1014973&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204642</guid>
+      <title>Androgen receptor and MYC synergise to modulate the synthesis of Siglec-7 ligands in prostate cancer</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206543/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;EMBO Rep&lt;/b&gt;. 2026 Dec 17. doi: 10.1038/s44319-026-01022-w. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Glyco-immune checkpoints are mediators of immunotherapy resistance across multiple cancers. Immunotherapies for prostate cancer (PCa) have failed to elicit durable responses. PCa progression is driven by transcriptional networks regulated by transcription factors including the androgen receptor (AR) and oncogene MYC. How the crossover between hormone- and oncogene-driven signalling regulates tumour glyco-immune checkpoints remains unclear. Here, we show that O-glycans are substrates for sialylation in PCa and that sialyltransferases with O-glycan preferences are differentially regulated by androgens. Supraphysiological androgen levels produce distinct glycopeptide profiles compared with physiological levels. We identify a coordinated role for AR and MYC in regulating ST3Gal1 and Siglec-7 ligands. Both transcription factors converge to repress ST3GAL1, limiting Siglec-7 ligands. These findings reveal a context-dependent AR-MYC cooperation shaping the tumour sialome, linking hormonal and oncogenic transcription to Siglec biology. Our study underscores how cell-specific transcriptional networks influence immune-modulating glycans with tumour-specific clinical implications. Understanding this axis may therefore inform the optimal positioning of emerging sialoglycan- and Siglec-targeted therapies, particularly in the context of prior or ongoing AR-directed treatment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206543/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206543&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s44319-026-01022-w&gt;10.1038/s44319-026-01022-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206543</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yuanchao Zhang</dc:creator>
-      <dc:creator>Benjamin J Stear</dc:creator>
-      <dc:creator>Kelsey Keith</dc:creator>
-      <dc:creator>Dana V Mitchell</dc:creator>
-      <dc:creator>Aditya Lahiri</dc:creator>
-      <dc:creator>Taha Mohseni Ahooyi</dc:creator>
-      <dc:creator>Deanne M Taylor</dc:creator>
+      <dc:creator>Adam Duxfield</dc:creator>
+      <dc:creator>Rebecca Garnham</dc:creator>
+      <dc:creator>Jamie Wills</dc:creator>
+      <dc:creator>Esme Hutton</dc:creator>
+      <dc:creator>Adam Dowle</dc:creator>
+      <dc:creator>Manuella Siaka Monthe</dc:creator>
+      <dc:creator>Sara Luzzi</dc:creator>
+      <dc:creator>Florian Gabel</dc:creator>
+      <dc:creator>Ryan Nelson</dc:creator>
+      <dc:creator>Emma Lishman-Walker</dc:creator>
+      <dc:creator>Rianna Magee</dc:creator>
+      <dc:creator>Adriana Buskin</dc:creator>
+      <dc:creator>Anastasia C Hepburn</dc:creator>
+      <dc:creator>Anna Greenwood</dc:creator>
+      <dc:creator>Tahsin Emirhan Tekoglu</dc:creator>
+      <dc:creator>Kaidan Maloney-Friar</dc:creator>
+      <dc:creator>Fiona Frame</dc:creator>
+      <dc:creator>Norman Maitland</dc:creator>
+      <dc:creator>Ann Hedley</dc:creator>
+      <dc:creator>Holly Henderson</dc:creator>
+      <dc:creator>Benjamin McCullough</dc:creator>
+      <dc:creator>Bharat Gowardhan</dc:creator>
+      <dc:creator>Kanagasabai Sahadevan</dc:creator>
+      <dc:creator>Stuart McCracken</dc:creator>
+      <dc:creator>Luke Gaughan</dc:creator>
+      <dc:creator>Rakesh Heer</dc:creator>
+      <dc:creator>Craig N Robson</dc:creator>
+      <dc:creator>Marco Bezzi</dc:creator>
+      <dc:creator>Kelly Coffey</dc:creator>
+      <dc:creator>Nathan Lack</dc:creator>
+      <dc:creator>Nathalie Signoret</dc:creator>
+      <dc:creator>Martin Fascione</dc:creator>
+      <dc:creator>Emma Scott</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network</dc:title>
-      <dc:identifier>pmid:43204642</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1014973</dc:identifier>
+      <dc:source>EMBO reports</dc:source>
+      <dc:title>Androgen receptor and MYC synergise to modulate the synthesis of Siglec-7 ligands in prostate cancer</dc:title>
+      <dc:identifier>pmid:43206543</dc:identifier>
+      <dc:identifier>doi:10.1038/s44319-026-01022-w</dc:identifier>
     </item>
     <item>
-      <title>A model of local and global reciprocity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204640/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1014507. doi: 10.1371/journal.pcbi.1014507. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;We often decide how to treat friends based on observations of their past behavior, whereas actions toward strangers are typically guided by their public reputations. These two kinds of information underlie two classical mechanisms for the evolution of cooperation-direct and indirect reciprocity-which have largely been studied in isolation. They are not interchangeable: we can recall the past actions of only a small circle of close contacts, whereas for the far larger pool of strangers we must rely on public reputations. Here we develop a mathematical framework built on this distinction. Each individual engages in direct reciprocity in local games within a finite neighborhood of friends, whose actions they observe directly, and in indirect reciprocity in global games with a large population of strangers, known only by reputation. Separating local and global interactions allows us to address two questions. First, can cooperation persist under a cognitively simple norm of judgment? We show that combining direct and indirect reciprocity resolves the scoring dilemma: conditional cooperators resist invasion by both unconditional cooperators and unconditional defectors, where indirect reciprocity alone would fail. Second, how should one treat a friend whose past behavior conflicts with their public reputation? We find that the strategies that maximize cooperation are forgiving-overlooking whichever piece of information is unfavorable-and that these forgiving strategies can often remain robust to invasion. By distinguishing between local and global scales of interaction and integrating information across them, our framework offers a more cognitively realistic account of how reciprocity sustains cooperation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204640/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204640&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014507&gt;10.1371/journal.pcbi.1014507&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204640</guid>
+      <title>Conserved nuclear receptor antagonism balances Hippo and Notch to control tissue growth and tumor suppression</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206514/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 9;9(1):1722. doi: 10.1038/s42003-026-10921-6.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Nuclear receptors orchestrate diverse biological processes through ligand-dependent transcriptional control, yet how competing family members balance oncogenic signaling to maintain tissue homeostasis remains poorly understood. Here, we uncover an evolutionarily conserved antagonism between nuclear receptors that directly controls tumor suppression through coordinated repression of the Hippo and Notch pathways. We identify Hr3 in Drosophila and its mammalian ortholog RORA as potent tumor suppressors that functionally oppose the oncogenic nuclear receptor E75/NR1D2. Using Drosophila genetic models and MARCM clonal analysis, we demonstrate that Hr3 suppresses tissue overgrowth, blocks invasion, and promotes apoptosis across multiple neoplastic contexts. Genome-wide CUT&amp;amp;Tag profiling reveals that Hr3 directly occupies regulatory elements of key Hippo and Notch target genes, with a remarkable 50% overlap with E75 binding sites, suggesting competitive antagonism. Mechanistically, Hr3 physically associates with core transcriptional machinery of both pathways, including Yorkie, Scalloped, Suppressor of Hairless, and Notch intracellular domain (NICD), to repress oncogenic gene expression programs and counteract E75-driven activation. Moreover, this regulatory axis is conserved in human cancer, where RORA overexpression suppresses glioblastoma cell proliferation, migration, and colony formation in a similar mechanism. Our findings establish nuclear receptor competition as a fundamental mechanism governing growth control and reveal therapeutic opportunities for targeting oncogenic transcriptional networks through endogenous regulatory circuits.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206514/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206514&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10921-6&gt;10.1038/s42003-026-10921-6&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206514</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mari Kawakatsu</dc:creator>
-      <dc:creator>Yohsuke Murase</dc:creator>
-      <dc:creator>Taylor A Kessinger</dc:creator>
-      <dc:creator>Joshua B Plotkin</dc:creator>
+      <dc:creator>Jingjie Mu</dc:creator>
+      <dc:creator>Yuxiao Niu</dc:creator>
+      <dc:creator>Yifan Guo</dc:creator>
+      <dc:creator>Dian Lv</dc:creator>
+      <dc:creator>Yanxiao Zhang</dc:creator>
+      <dc:creator>Xianjue Ma</dc:creator>
+      <dc:creator>Xianping Wang</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>A model of local and global reciprocity</dc:title>
-      <dc:identifier>pmid:43204640</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1014507</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Conserved nuclear receptor antagonism balances Hippo and Notch to control tissue growth and tumor suppression</dc:title>
+      <dc:identifier>pmid:43206514</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10921-6</dc:identifier>
     </item>
     <item>
-      <title>Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204639/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015013. doi: 10.1371/journal.pcbi.1015013. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The human sensorimotor system is remarkably effective at automatically parsing total movement error into its constituent parts, the error component due to a perturbation, or externally-generated error (EGE), versus the error component due to motor noise, or internally-generated error (IGE). This implicit error parsing, and its associated perceptual processes, directly contrasts previous work showing that humans will explicitly misattribute motor errors caused by relatively large external perturbations to their own motor variability. While the combined results suggest a dissociation between perception for action-which allows for precise and automatic error parsing-and perception for conscious detection, this must be inferred across studies using different methodologies. Here, we combined a within-subjects study design and computational modeling to shed light on the principles underlying implicit adaptation to a perturbation and explicit perturbation detection. Neuro-typical adults participated in two experiments consisting of pseudo-randomized rotations during reaches to a single target, with one session requiring explicit reports after each reach of whether a perturbation was detected. Participants demonstrated a clear dissociation between implicit responses to a perturbation and explicit detection, with robust adaptation to 1∘ EGEs, but an inability to reliably report the presence of an EGE until it reached ∼4∘. Our modeling results explain this behavioral dissociation as a consequence of the sensorimotor system applying distinct computational strategies to these behaviors. For the adaptation task, the best-fitting model assumes the participant compares proprioceptive and visual cues to detect a perturbation and corrects for a proportion of this error. For signal-detection, the best-fitting model used Bayesian causal inference in which sensory cues are optimally integrated with a prior on their cause. Combined, our study sheds light on the dichotomy between perception for action versus perception for recognition in the context of visuomotor control and adaptation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204639/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204639&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015013&gt;10.1371/journal.pcbi.1015013&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204639</guid>
+      <title>Genotypic diversity increases plant performance and soil nitrogen while altering bacterial community composition in a salt-marsh mesocosm experiment</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206509/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 8;9(1):1715. doi: 10.1038/s42003-026-10857-x.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Species diversity strongly predicts productivity, yet the processes linking intraspecific diversity to ecosystem functioning remain poorly understood. Through a controlled marsh mesocosm experiment with the salt-marsh foundation species Scirpus mariqueter, we found that increasing genotypic diversity significantly enhanced plant performance (above-ground and total biomass) and reproductive output (corm number, corm biomass, inflorescence and seed production), with increased soil nitrogen and a significant overall effect on soil organic carbon. Intermediate genotypic diversity significantly altered bacterial community composition. Although overall bacterial community assembly remained predominantly stochastic, β-nearest taxon index (βNTI) analysis indicated a stronger deterministic assembly signal in four-genotype mixtures. Notably, trait expression transitioned from additive effects at four genotypes to nonadditive interactions at eight genotypes, indicating increasing complementarity at higher diversity levels. These findings collectively reveal that genotypic diversity enhances plant productivity and soil nitrogen pools while selectively altering bacterial community composition and assembly processes, providing mechanistic insights into how intraspecific variation stabilizes and promotes ecosystem functioning in salt marshes.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206509/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206509&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10857-x&gt;10.1038/s42003-026-10857-x&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206509</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Hyosub E Kim</dc:creator>
-      <dc:creator>Jack O Darley</dc:creator>
-      <dc:creator>Michael S Landy</dc:creator>
-      <dc:creator>Romeo Chua</dc:creator>
-      <dc:creator>Dusty J Fox</dc:creator>
+      <dc:creator>Qun Zhang</dc:creator>
+      <dc:creator>Ze-Kang Liu</dc:creator>
+      <dc:creator>Lu-Yao Wang</dc:creator>
+      <dc:creator>Yu-Hui Niu</dc:creator>
+      <dc:creator>Ji-Hua Wu</dc:creator>
+      <dc:creator>Nian-Feng Wan</dc:creator>
+      <dc:creator>Bo Li</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection</dc:title>
-      <dc:identifier>pmid:43204639</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015013</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Genotypic diversity increases plant performance and soil nitrogen while altering bacterial community composition in a salt-marsh mesocosm experiment</dc:title>
+      <dc:identifier>pmid:43206509</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10857-x</dc:identifier>
     </item>
     <item>
-      <title>A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204635/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015022. doi: 10.1371/journal.pcbi.1015022. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Protein kinase A (PKA) is a central integrator of nociceptive signaling, yet a quantitative account of how pro- and anti-nociceptive inputs shape its dynamics remains incomplete. Here, we develop a mechanistic model of PKA activity in nociceptive neurons that explicitly links receptor activation to downstream kinase regulation. Using time-course and dose-response measurements from dissociated rat dorsal root ganglion (DRG) sensory neurons, we infer unknown process parameters and quantify parameter and prediction uncertainties to ensure robust conclusions. The model captures the activation of PKA by serotonin and forskolin and its suppression by opioids. We show how the model can be used for the assessment of alternative circuit topologies, and demonstrate that receptor context and stimulation history reconfigure PKA responsiveness, providing testable predictions for opioid modulation. This framework offers a principled basis for integrating PKA with broader pain-signaling networks, supports generating hypotheses for future studies, and establishes a general strategy for disentangling neuromodulatory control of kinase activity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204635/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204635&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015022&gt;10.1371/journal.pcbi.1015022&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204635</guid>
+      <title>Impaired mitochondrial tRNA processing reprograms cellular homeostasis via integrated stress and quality control pathways</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206506/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 16;9(1):1717. doi: 10.1038/s42003-026-11462-8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Mitochondrial tRNA processing defects cause human disease, yet how defective RNA maturation disrupts organellar and cellular ho meostasis remains unresolved. Here, we investigate the hypertension-associated homoplasmic m.4401 A &amp;gt; G mutation, which impairs RNase P-dependent mt-tRNA processing and translation. Mutant cybrids exhibit impaired assembly and activity of oxidative phosphorylation complexes I, IV, and V, reduced mitochondrial membrane potential, and elevated reactive oxygen species. These abnormalities accompany mitochondrial fragmentation, increased MFF and FIS1, reduced mitofusins, and altered OPA1 processing. Increased mitophagy-associated receptor abundance and mitochondrial association with lysosomes, without increased Parkin recruitment, suggest preferential engagement of receptor-mediated mitophagy. PERK-eIF2α-ATF4 signaling and autophagic flux increase, whereas IRE1α phosphorylation decreases. Mitochondrial BAX recruitment, cytochrome c release, and caspase activation demonstrate intrinsic apoptotic engagement, alongside increased anti-ferroptotic regulators. Our findings link a defined mitochondrial RNA-processing lesion to respiratory dysfunction and coordinated remodeling of organelle maintenance, stress signaling, and cell-fate pathways, providing a mechanistic framework for understanding how impaired mitochondrial RNA maturation reshapes cellular homeostasis in disease. Schematic illustration of the effects of the m.4401A&amp;gt;G mitochondrial DNA mutation on cellular homeostasis. Defective mitochondrial tRNA processing leads to impaired oxidative phosphorylation, reduced membrane potential, and increased mitochondrial reactive oxygen species. Mitochondrial quality control is remodeled, with increased fission associated with DRP1, MFF, and FIS1, reduced fusion associated with OPA1, MFN1, and MFN2, and enhanced receptor-mediated mitophagy involving FUNDC1, BNIP3, BCL2L13, and ATAD3B. Increased PERK-eIF2α-ATF4 signaling promotes stress-response gene expression. Enhanced autophagy and mitophagy accompany increased mitochondrial outer membrane permeabilization, cytochrome c release, and caspase activation, indicating engagement of intrinsic apoptosis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206506/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206506&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11462-8&gt;10.1038/s42003-026-11462-8&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206506</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Polina Lakrisenko</dc:creator>
-      <dc:creator>Jörg Isensee</dc:creator>
-      <dc:creator>Tim Hucho</dc:creator>
-      <dc:creator>Daniel Weindl</dc:creator>
-      <dc:creator>Jan Hasenauer</dc:creator>
+      <dc:creator>Xincheng Li</dc:creator>
+      <dc:creator>Huisen Zhan</dc:creator>
+      <dc:creator>Yunfan He</dc:creator>
+      <dc:creator>Xiaoxu Zhao</dc:creator>
+      <dc:creator>Gao Zhu</dc:creator>
+      <dc:creator>Zidong Jia</dc:creator>
+      <dc:creator>Min-Xin Guan</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs</dc:title>
-      <dc:identifier>pmid:43204635</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015022</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Impaired mitochondrial tRNA processing reprograms cellular homeostasis via integrated stress and quality control pathways</dc:title>
+      <dc:identifier>pmid:43206506</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-11462-8</dc:identifier>
     </item>
     <item>
-      <title>Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204634/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015015. doi: 10.1371/journal.pcbi.1015015. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Artificial intelligence has changed how scientific software is developed, allowing researchers to produce working prototypes in hours. Coding, however, is only one step in creating a scientific tool. Developers must still establish that a tool is needed, define a testable scientific claim, demonstrate biological validity, benchmark it fairly, document its limitations, and sustain it after release. When these responsibilities are neglected, the field accumulates redundant software, weakly validated methods, and abandoned repositories. We use the term computational biology slop to describe tools released without adequate evidence of need, validity, added value, limitations, or continuity. Existing guidance has addressed AI-assisted coding and how researchers should evaluate published software, but less attention has been given to the decisions and evidence required from developers before and after release. Here, we present 10 quick tips organized across the software life cycle, from identifying a genuine capability gap and defining a defensible scope to verifying AI-suggested methods, biological validation, benchmarking, reproducible release, long-term maintenance, and eventual deprecation. Our aim is to help researchers reinvest the time saved by AI-assisted development into the evidence and continued support required for trustworthy scientific software.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204634/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204634&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015015&gt;10.1371/journal.pcbi.1015015&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204634</guid>
+      <title>Transcription factor ELF-1 drives inflammatory macrophage to exacerbate AKI by GBP4/NLRs/NF-κB axis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 9;9(1):1720. doi: 10.1038/s42003-026-10925-2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Acute kidney injury (AKI) is an unavoidable complication and critical determinant of prognosis in renal transplantation. M1-polarized macrophages are known to exacerbate AKI progression. Preliminary clinical data reveals a positive correlation between elevated E74-like ETS transcription factor 1 (ELF-1) and pro-inflammatory cytokines in macrophages from post-transplant patients. However, the role of ELF-1 in M1 macrophage and AKI pathogenesis remains unexplored. We find that ELF-1 deficiency in murine macrophages significantly decreases inflammatory M1 polarization and attenuated AKI. Mechanistically, ELF-1 directly binds to GBP4 to promote its transcription, thereby promoting the GBP4-NLR-NF-κB axis and finally driving M1 polarization. Recombinant GBP4 protein restores M1 polarization impaired by Elf-1 deletion. Similarly, adoptive transfer of ELF-1-expressing bone marrow monocytes in vivo reverses the protective effects of Elf-1 deficiency on AKI. Collectively, we identify ELF-1 as a novel transcriptional regulator of M1 macrophage polarization in post-transplant acute kidney injury.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206503&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10925-2&gt;10.1038/s42003-026-10925-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206503</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jonathan Pena Avila</dc:creator>
-      <dc:creator>Adriana Simizo</dc:creator>
-      <dc:creator>Mauro Cesar Cafundo Morais</dc:creator>
-      <dc:creator>Marcos Lemes Toquetão</dc:creator>
-      <dc:creator>Izabela Mamede</dc:creator>
-      <dc:creator>Jéssica Costa Nascimento</dc:creator>
-      <dc:creator>Marcela Akemi Ishihara</dc:creator>
-      <dc:creator>Matheus Mertz Ribeiro</dc:creator>
-      <dc:creator>Débora Guerra Peixe</dc:creator>
-      <dc:creator>Marina Cerqueira Dias</dc:creator>
-      <dc:creator>Millena Arnaud Franco da Igreja</dc:creator>
-      <dc:creator>Victor Garcez Batista</dc:creator>
-      <dc:creator>Victoria Rojas-Celis</dc:creator>
-      <dc:creator>Samson Kosemani</dc:creator>
-      <dc:creator>Fernanda Elias Mendes</dc:creator>
-      <dc:creator>Natalia von Staa Mansur</dc:creator>
-      <dc:creator>Beatriz Campanha Silva</dc:creator>
-      <dc:creator>Tamara Ohlenmacher</dc:creator>
-      <dc:creator>Helder I Nakaya</dc:creator>
+      <dc:creator>Yangxiao Hou</dc:creator>
+      <dc:creator>Chenghao Feng</dc:creator>
+      <dc:creator>Zhaoqi Zhang</dc:creator>
+      <dc:creator>Yang Qiu</dc:creator>
+      <dc:creator>Xu Zhang</dc:creator>
+      <dc:creator>Yuanbo Qi</dc:creator>
+      <dc:creator>Zhigang Wang</dc:creator>
+      <dc:creator>Haowei Zhu</dc:creator>
+      <dc:creator>Xinyue Hou</dc:creator>
+      <dc:creator>Peng Wang</dc:creator>
+      <dc:creator>Wenjun Shang</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence</dc:title>
-      <dc:identifier>pmid:43204634</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015015</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Transcription factor ELF-1 drives inflammatory macrophage to exacerbate AKI by GBP4/NLRs/NF-κB axis</dc:title>
+      <dc:identifier>pmid:43206503</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10925-2</dc:identifier>
     </item>
     <item>
-      <title>PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204631/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015024. doi: 10.1371/journal.pcbi.1015024. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adoptive cell therapy (ACT) with tumor-infiltrating lymphocytes (TIL) is a form of personalized immunotherapy that requires ex vivo expansion of autologous TILs and their reinfusion back into the patient. Predicting TIL expansion at the time of diagnosis may improve selection of patients that can benefit from ACT-TIL. It can also prevent high treatment-related costs and delays in treatment of patients whose cancer specimens would not yield successful TIL growth. We developed PETIL, a machine-learning model optimized for data of a medium size to determine a minimal combination of features (demographic, clinical, and biological specimen-based) that is predictive of expansion of TILs from a resected bladder cancer. We used a retrospectively identified set of data from bladder cancer patients at Moffitt Cancer Center for the training and testing cohorts. PETIL uses random forest method to identify a combination of robust predictive features, support vector machine model to determine the optimal classification hyperparameters, and Matthews correlation coefficient method to adjust the decision-boundary threshold for imbalanced data. Our model yielded AUC = 0.740 for the testing cohort showing that PETIL model optimized for data of medium size has favorable performance metrics for predicting TIL expansion from a given tumor.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204631/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204631&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015024&gt;10.1371/journal.pcbi.1015024&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204631</guid>
+      <title>Bithionol induces ROS-driven cell death by dual targeting of glutathione S-transferases and mitochondria</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206498/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 10;9(1):1723. doi: 10.1038/s42003-026-10915-4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cancer cells often overexpress glutathione S-transferases (GSTs) to enhance ROS scavenging and drug detoxification thereby supporting proliferation and driving chemoresistance. While human GST inhibitors are actively pursued in oncology, their efficacy is often limited. Here, through co-crystal structures, derivative analysis, and mutagenesis studies, we identify bithionol as a multi-GST inhibitor that occupies the xenobiotic-binding H-site. Unlike conventional GST inhibitors, bithionol concurrently impairs mitochondria, generating ROS and depleting ATP/GSH. This two-hit action triggers an uncontrolled ROS crisis, leading to a mixed cell death involving both apoptosis and ferroptosis. Critically, this cytotoxicity is reversed by wild-type GSTM1 but only partially by a bithionol-binding-impaired mutant, confirming its on-target engagement within cells. Finally, bithionol synergizes potently with doxorubicin, particularly in MGC-803 gastric cancer cells, in a ROS-dependent manner. Our work repositions bithionol as a GST-mitochondria dual-targeting agent, providing a mechanistic blueprint for overcoming GST-mediated chemoresistance via ROS overload.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206498/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206498&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10915-4&gt;10.1038/s42003-026-10915-4&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206498</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kayode D Olumoyin</dc:creator>
-      <dc:creator>Ahmet Murat Aydin</dc:creator>
-      <dc:creator>Sarah Bazargan</dc:creator>
-      <dc:creator>Brittany Bunch</dc:creator>
-      <dc:creator>Ibrahim Chamseddine</dc:creator>
-      <dc:creator>Aleksandra Karolak</dc:creator>
-      <dc:creator>Matthew Beatty</dc:creator>
-      <dc:creator>Shari Pilon-Thomas</dc:creator>
-      <dc:creator>Michael A Poch</dc:creator>
-      <dc:creator>Katarzyna A Rejniak</dc:creator>
+      <dc:creator>Yubin Luo</dc:creator>
+      <dc:creator>Yujuan Li</dc:creator>
+      <dc:creator>Lunan Jian</dc:creator>
+      <dc:creator>Song Liu</dc:creator>
+      <dc:creator>Youfu Luo</dc:creator>
+      <dc:creator>Xia Zhang</dc:creator>
+      <dc:creator>Lu Guo</dc:creator>
+      <dc:creator>Qingxiang Sun</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers</dc:title>
-      <dc:identifier>pmid:43204631</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015024</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Bithionol induces ROS-driven cell death by dual targeting of glutathione S-transferases and mitochondria</dc:title>
+      <dc:identifier>pmid:43206498</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10915-4</dc:identifier>
     </item>
     <item>
-      <title>The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204626/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 17;22(12):e1012113. doi: 10.1371/journal.pgen.1012113. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The bacterial peptidoglycan (PG) cell wall, a polymer made of amino-acid-bearing glycan strands, maintains cell shape, provides structural integrity, and protects against osmotic lysis. PG maintenance is an active process that requires regulated PG breakdown to make space for insertion of new PG strands. PG breakdown is accomplished by 'autolysins', i.e., endogenous enzymes with cell wall cleavage activity. The lytic transglycosylases (LTGs), a class of autolysins, for example, cleave glycan strands during PG remodeling. LTGs are broadly conserved and are highly redundant in bacteria, but their physiological role is poorly-defined. In this study, we interrogated physiological consequences of LTG insufficiency in Vibrio cholerae using TnSeq to gain insights about roles of these enzymes. We identify an uncharacterized transcription factor, Vca0578 (renamed to DsvR), which alleviates defects associated with deletion of multiple LTGs, specifically in a ∆6LTG mutant (missing six out of the eight LTGs encoded by V. cholerae). We demonstrate that DsvR positively regulates the expression of ZapC, a typically non-essential protein with a poorly-characterized role in cell division. In the absence of zapC, cell division is impaired during perturbations of cell envelope homeostasis caused by absence of LTGs, or by exposure to antibiotics inhibiting cell elongation; either condition rendered zapC conditionally essential. This essentiality could be overcome by increasing levels of FtsZ, the tubulin homolog that serves as the central organizer of the division septum. Lastly, we found that ZapC contributes to length homeostasis during normal growth. This work thus uncovers a novel transcriptional circuit that contributes to effective cell division in ∆6LTG cells, and suggests an essential role for ZapC in cell division under stress conditions that cause perturbation of cell length-width homeostasis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204626/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204626&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012113&gt;10.1371/journal.pgen.1012113&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204626</guid>
+      <title>Exceptional taphonomy of a large tetrapod in a burrow and evidence of the earliest secondary occupancy (early Permian, Germany)</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206497/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 17;9(1):1675. doi: 10.1038/s42003-026-11396-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Recent studies have highlighted a previously unrecognised abundance and diversity of Permian tetrapod burrows. Nevertheless, burrows containing skeletal remains are relatively rare. We present a new specimen from the lower Permian Bromacker locality (Germany). It is a large sandstone structure with scratch traces that we interpret as a tetrapod burrow infill with a ramp ending in a lens-shaped chamber. It intersects tetrapod footprints, a smaller burrow and includes smaller tetrapod scratches and an insect wing. The infill contains at least 130 bones belonging to a single individual of Diadectes absitus. The orientation of the skeleton suggests the animal used the burrow during its lifetime. However, the identity of the trace fossil producers remains ambiguous. This specimen represents, to date, the earliest and largest tetrapod embedded within a burrow infill from the Palaeozoic-Triassic. Finally, multiple tetrapods inhabited it, so it constitutes the first evidence of secondary occupancy in a burrow.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206497/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206497&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11396-1&gt;10.1038/s42003-026-11396-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206497</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Upasana Basu</dc:creator>
-      <dc:creator>Anna Isabell Weaver</dc:creator>
-      <dc:creator>Nicole Lin</dc:creator>
-      <dc:creator>Asraa Ahmed</dc:creator>
-      <dc:creator>Sebastian Krautwurst</dc:creator>
-      <dc:creator>Kai Papenfort</dc:creator>
-      <dc:creator>Tobias Dörr</dc:creator>
+      <dc:creator>Lorenzo Marchetti</dc:creator>
+      <dc:creator>Adrien Buisson</dc:creator>
+      <dc:creator>Max Herde</dc:creator>
+      <dc:creator>Antoine Verrière</dc:creator>
+      <dc:creator>Michael Buchwitz</dc:creator>
+      <dc:creator>Mark J MacDougall</dc:creator>
+      <dc:creator>Jasper Ponstein</dc:creator>
+      <dc:creator>Aurore Canoville</dc:creator>
+      <dc:creator>Jörg Fröbisch</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS genetics</dc:source>
-      <dc:title>The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae</dc:title>
-      <dc:identifier>pmid:43204626</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pgen.1012113</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Exceptional taphonomy of a large tetrapod in a burrow and evidence of the earliest secondary occupancy (early Permian, Germany)</dc:title>
+      <dc:identifier>pmid:43206497</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-11396-1</dc:identifier>
     </item>
     <item>
-      <title>The evolution of plant actins</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204622/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 17;22(12):e1012401. doi: 10.1371/journal.pgen.1012401. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Why plants have evolved large families of highly similar actin isoforms, and what functional distinctions sustain their retention, remains an unresolved problem in cytoskeletal biology. Actin is among the most ancient and conserved proteins in eukaryotes, yet plant genomes encode an unusually high number of closely related paralogs whose specialization is poorly understood. Here, we reconstruct the evolutionary history of plant actins across the green lineage by combining sensitive sequence retrieval, phylogenetics, comparative sequence analysis, and structural mapping. We find that plant actin diversification arose multiple times and, strikingly, relatively late in the history of this ancient protein family. A major duplication produced two deeply conserved seed-plant actin clades, corresponding to the previously described vegetative and reproductive actins; here, we refer to these as Type I and Type II to reflect their phylogenetic relationships. Across the green lineage, increases in actin copy number track key transitions in plant complexity. Despite this diversification, only a limited set of conserved substitutions distinguishes major actin lineages. Mapping sequence variation onto actin structures reveals a prominent surface patch that appears permissive to mutation, suggesting relaxed functional constraint, whereas isoform-specific changes cluster at sites likely to influence filament stability, turnover, and treadmilling. A finer-scale analysis in Brassicales pinpoints recent substitutions that are predicted to alter hydrogen-bonding patterns within monomeric and filamentous actin. Together, our results suggest that plant actin diversification is not redundant drift, but a recurrent evolutionary strategy that preserves the actin core while tuning the intrinsic biophysical behavior of f-actin. Significance statement: Although actin is among the most conserved proteins in eukaryotes, plants evolved large families of closely related actin isoforms. It is currently unclear what functional advantages justify maintaining such a large set of subtly different actins. We show that plant actin diversification occurred repeatedly and surprisingly late in evolution, tracking major increases in plant complexity. Across the green lineage, only a small number of conserved substitutions distinguish major actin clades, yet these changes map to regions predicted to alter filament dynamics and stability. Our results suggest that plant actin evolution preserves the conserved actin core while enabling subtle biophysical specialization of the cytoskeleton. These findings open the way to resolving the plant actin conundrum.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204622/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204622&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012401&gt;10.1371/journal.pgen.1012401&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204622</guid>
+      <title>Reconfiguration of prefrontal-striatal-hippocampal networks during rule-based category learning in rats</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206493/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 8;9(1):1713. doi: 10.1038/s42003-026-10894-6.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Categorization depends on multiple brain regions, including the prefrontal cortex, striatum, and hippocampus. However, it remains unclear how these regions interact during category learning. We recorded activity in the medial prefrontal cortex (mPFC), dorsomedial striatum (DMS), and the dorsal hippocampus (dHPC) as rats (n = 9, 3 females) learned a rule-based categorization task. Category-selectivity emerged early in the mPFC. In the DMS and dHPC, category-selectivity increased after learning and peaked before the rats' decisions. A linear regression analysis revealed that all regions contained neurons with stimulus-related selectivity, decision-related selectivity, and "mixed selectivity". From the local field potentials (LFPs), Granger causality revealed a learning-related reconfiguration of network synchrony. DMS-mPFC theta (4-10 Hz) causality was strongest during early training sessions and was directional from the DMS to the mPFC. mPFC-dHPC theta causality peaked during middle training sessions and was directional from the mPFC to dHPC. dHPC-DMS theta causality increased across training and was directional from the dHPC to the DMS. mPFC-dHPC causality and DMS-dHPC causality peaked before the rats' decisions. The results indicate that early training sessions engaged a frontal-striatal circuit, whereas later training sessions engaged a hippocampal-striatal circuit. The transition to a hippocampal-striatal circuit is potentially mediated by top-down mPFC control.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206493/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206493&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10894-6&gt;10.1038/s42003-026-10894-6&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206493</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jasper Lamers</dc:creator>
-      <dc:creator>Danilo Pereira</dc:creator>
-      <dc:creator>Mart Kaper</dc:creator>
-      <dc:creator>Joris Sprakel</dc:creator>
+      <dc:creator>Matthew B Broschard</dc:creator>
+      <dc:creator>Jangjin Kim</dc:creator>
+      <dc:creator>Hunter E Halverson</dc:creator>
+      <dc:creator>Sean J Farley</dc:creator>
+      <dc:creator>John H Freeman</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS genetics</dc:source>
-      <dc:title>The evolution of plant actins</dc:title>
-      <dc:identifier>pmid:43204622</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pgen.1012401</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Reconfiguration of prefrontal-striatal-hippocampal networks during rule-based category learning in rats</dc:title>
+      <dc:identifier>pmid:43206493</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10894-6</dc:identifier>
     </item>
     <item>
-      <title>Balancing inhibition and sparsity for stable, accurate cerebellar learning</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204617/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1015023. doi: 10.1371/journal.pcbi.1015023. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Spatiotemporal coding in cerebellar granule cells is widely viewed as central to learning, yet experiments and theory disagree on whether effective coding is "dense" or "sparse." The computational value of sparsity may depend on how new sensorimotor mappings are acquired while older ones are retained. We developed a cerebellar circuit model in which Golgi-cell inhibition onto granule cells can be continuously shifted between feedforward inhibition (FFI) and feedback inhibition (FBI). Using a trajectory-based trace-learning task and controlled analyses of granule-layer activity structure, we found that FBI preferentially generates a temporally distributed ("tiled") granule-cell basis that supports accurate trace learning. Reduced within-neuron reactivation improved accuracy in single-trace learning, whereas sparser recruitment and reduced overlap across traces were associated with better retention during sequential learning. In a secondary benchmark using static pattern identification, both inhibitory pathways supported high interleaved accuracy, with a slight advantage for FFI, and the best-performing activation range shifted toward sparser recruitment as more classes were learned sequentially. Together, our simulations suggest that the advantage of FBI depends on the temporal demands of the task and that the benefit of sparsity depends on the learning regime.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204617/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204617&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015023&gt;10.1371/journal.pcbi.1015023&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204617</guid>
+      <title>A single spliced catalytic domain residue regulates mucin-type O-glycosyltransferase activity in salivary gland function</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206485/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 8;9(1):1716. doi: 10.1038/s42003-026-10918-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Human GalNAc-T1 is a mucin-type O-glycosyltransferase that modulates immunity, extracellular matrix formation, and salivary gland development and function. However, its substrates and regulatory mechanisms remain unclear. Here, we investigate the Drosophila melanogaster GalNAc-T1 ortholog PGANT5 in salivary glands and provide details into its mechanism of O-glycosylation. Loss of pgant5 causes irregular secretory granule morphology, alters mucin packaging, and disrupts secretion. Alternative splicing of pgant5 yields pgant5A and pgant5B, with higher expression of pgant5A in salivary glands. Rescue with pgant5A, but not pgant5B, partially restores secretory granule morphology and secretion. A single residue difference within the substrate binding pockets of PGANT5A and PGANT5B increases the in vitro activity and specificity of PGANT5A towards salivary gland mucins relative to PGANT5B, corroborating the role of pgant5A in salivary glands. Our studies illustrate how alternative splicing of an O-glycosyltransferase resulting in modest amino acid changes can influence substrate specificity to regulate tissue-specific biological functions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206485/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206485&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10918-1&gt;10.1038/s42003-026-10918-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206485</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Liao Yu</dc:creator>
-      <dc:creator>Zhuoqin Yang</dc:creator>
-      <dc:creator>Yeyao Bao</dc:creator>
-      <dc:creator>Yunliang Zang</dc:creator>
+      <dc:creator>Pranav Kumar</dc:creator>
+      <dc:creator>Navid Tahan Zadeh</dc:creator>
+      <dc:creator>Zulfeqhar A Syed</dc:creator>
+      <dc:creator>Hayley M Reynolds</dc:creator>
+      <dc:creator>Duy T Tran</dc:creator>
+      <dc:creator>Liping Zhang</dc:creator>
+      <dc:creator>Kelly G Ten Hagen</dc:creator>
+      <dc:creator>Nadine L Samara</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Balancing inhibition and sparsity for stable, accurate cerebellar learning</dc:title>
-      <dc:identifier>pmid:43204617</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015023</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>A single spliced catalytic domain residue regulates mucin-type O-glycosyltransferase activity in salivary gland function</dc:title>
+      <dc:identifier>pmid:43206485</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10918-1</dc:identifier>
     </item>
     <item>
-      <title>A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43204577/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 17;22(12):e1014987. doi: 10.1371/journal.pcbi.1014987. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Accurate quantification of fluorescence signals in three-dimensional (3D) microscopy is often hindered by axial- and radial-position-dependent attenuation, limiting reliable measurements in live biological specimens. Here, we present a data-driven statistical correction model that compensates for signal loss arising from axial- and radial-position in 3D time-lapse imaging of Caenorhabditis elegans embryos. Our framework incorporates axial position (imaging depth, z), radial position (distance from the center of the field of view, r), together with cell cycle progression, to recover cell-specific fluorescence intensities independent of axial- and radial-positions. By leveraging repeated observations of biologically comparable states, the model infers attenuation directly from the data without requiring external calibration. Notably, the sign of the inferred radial-position-dependence in biological specimens was opposite to that observed in homogeneous fluorescent reference samples, underscoring the value of specimen-specific, data-driven correction. Validation using histone-tagged fluorescent proteins demonstrated that the method effectively removes geometric bias in nuclear fluorescence signals, enabling consistent quantification across cells and embryos. This approach provides a robust and generalizable solution for correcting intensity attenuation in volumetric microscopy datasets, thereby enabling more accurate and reproducible quantitative analyses in live imaging studies.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43204577/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218002909&amp;v=2.20.2"&gt;43204577&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014987&gt;10.1371/journal.pcbi.1014987&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43204577</guid>
+      <title>Synergy between viruses and bacteria rewrites the script of algal bloom demise</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43206484/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Dec 17;9(1):1718. doi: 10.1038/s42003-026-11559-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43206484/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261218100405&amp;v=2.20.2"&gt;43206484&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-11559-0&gt;10.1038/s42003-026-11559-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43206484</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Saya Ichihara</dc:creator>
-      <dc:creator>Shotaro Akaho</dc:creator>
-      <dc:creator>Satoshi Kuriki</dc:creator>
-      <dc:creator>Kohei Otomo</dc:creator>
-      <dc:creator>Tomomi Nemoto</dc:creator>
-      <dc:creator>Akatsuki Kimura</dc:creator>
+      <dc:creator>Damien Eveillard</dc:creator>
       <dc:date>2026-12-17</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy</dc:title>
-      <dc:identifier>pmid:43204577</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1014987</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Synergy between viruses and bacteria rewrites the script of algal bloom demise</dc:title>
+      <dc:identifier>pmid:43206484</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-11559-0</dc:identifier>
     </item>
   </channel>
 </rss>
