@@ -2,349 +2,307 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;ff=20261223192612&amp;fc=20260827042103&amp;utm_source=Other&amp;v=2.20.2</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;ff=20261224063338&amp;utm_medium=rss</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;ff=20261223192612&amp;fc=20260827042103&amp;utm_source=Other&amp;v=2.20.2" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;fc=20260827042103&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;ff=20261224063338&amp;utm_medium=rss" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:12 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:33:38 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43233262/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 23;22(12):e1015032. doi: 10.1371/journal.pcbi.1015032. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Stimulus-evoked cortical responses range from tightly localized activations to spatially extended traveling waves, yet the mechanisms through which these distinct regimes are flexibly recruited remain unclear. Based on neuroanatomical and neuroimaging evidence, we hypothesize that ascending neuromodulatory systems, which deliver modulatory (gain-changing) rather than driving inputs to cortex, dynamically shape spatiotemporal propagation under a fixed anatomical backbone. To test this hypothesis, we extend an empirically grounded corticothalamic neural field model to incorporate a diffusely projecting modulatory population, parameterized on the noradrenergic (NA) arousal system of the locus coeruleus (LC) as the best-characterized case. We then examine evoked responses under transient stimulus-locked versus sustained modulation-corresponding to phasic and tonic modulation-with geometry given by distance-dependent connectivity plus additional fast-conducting non-local projections (FNPs). Transient modulation produces spatiotemporally sustained traveling waves of cortical activity, whereas sustained modulation yields temporally prolonged but spatially localized responses; without modulation, waves are weak and dissipative. The model shows that the timing and spatial pattern of modulatory engagement gate wave-onset latency and impose anisotropy, restricting stimulus propagation to modulated territories and halting it across unmodulated gaps. In the presence of FNPs, which capture contributions of long-range white matter fiber tracts in the brain, modulation also enables the rapid non-local activation of distant cortical regions required for selective long-distance routing. Our results identify patterned gain control as a parsimonious mechanism for variability in evoked dynamics, and suggest that ascending modulatory systems such as the NA system could transiently privilege specific pathways over a largely static connectome.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43233262/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43233262&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015032&gt;10.1371/journal.pcbi.1015032&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43233262</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Rishikesan Maran</dc:creator>
-      <dc:creator>James M Shine</dc:creator>
-      <dc:creator>Ben D Fulcher</dc:creator>
-      <dc:creator>Eli J Müller</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation</dc:title>
-      <dc:identifier>pmid:43233262</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015032</dc:identifier>
+      <title>Structural snapshots reveal target recognition and activation mechanisms of a newly identified thermostable Cas9 homolog</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237082/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1364. doi: 10.1093/nar/gkag1364.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cas9 is an RNA-guided nuclease widely used for genome editing. Here, we report the biochemical and structural characterization of a thermophilic type II-C Cas9, termed Sh-Cas9, identified from hot spring metagenomes. Sh-Cas9 requires a guide length of at least 22 nucleotides for efficient DNA cleavage and exhibits low tolerance to protospacer adjacent motif (PAM)-distal mismatches. Cryo-electron microscopy structures spanning early R-loop formation to the post-cleavage state visualize the conformational transitions underlying Sh-Cas9 activation. During R-loop propagation, the HNH nuclease domain remains positioned far from the target strand in an inactive conformation. The completion of a 23-bp guide-target heteroduplex induces REC-II domain rearrangement and stabilizes a Mg²⁺-dependent bend in the RNA-DNA duplex, thereby enabling HNH-domain repositioning and activation. A structure containing PAM-distal mismatches further reveals how mismatches inhibit activation. These findings provide mechanistic insights into the R-loop-dependent activation of type II-C Cas9 nucleases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237082/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237082&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1364&gt;10.1093/nar/gkag1364&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237082</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Osamu Kikko</dc:creator>
+      <dc:creator>Christoph Gerle</dc:creator>
+      <dc:creator>Chai C Gopalasingam</dc:creator>
+      <dc:creator>Hideki Shigematsu</dc:creator>
+      <dc:creator>Kouta Mayanagi</dc:creator>
+      <dc:creator>Tomohito Tanihara</dc:creator>
+      <dc:creator>Yuya Yoshida</dc:creator>
+      <dc:creator>Naoya Matsunaga</dc:creator>
+      <dc:creator>Shigehiro Ohdo</dc:creator>
+      <dc:creator>Hiroyuki Matsumoto</dc:creator>
+      <dc:creator>Masahiro Noguchi</dc:creator>
+      <dc:creator>Sonoko Ishino</dc:creator>
+      <dc:creator>Yoshizumi Ishino</dc:creator>
+      <dc:creator>Tomoyuki Numata</dc:creator>
+      <dc:creator>Shunsuke Matsumoto</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Structural snapshots reveal target recognition and activation mechanisms of a newly identified thermostable Cas9 homolog</dc:title>
+      <dc:identifier>pmid:43237082</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1364</dc:identifier>
     </item>
     <item>
-      <title>Correction: Single-cell transcriptomics reveals stepwise transformation of epithelial cells into Non-Professional Phagocytes</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43233255/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 23;22(12):e1012400. doi: 10.1371/journal.pgen.1012400. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;[This corrects the article DOI: 10.1371/journal.pgen.1011953.].&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43233255/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43233255&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012400&gt;10.1371/journal.pgen.1012400&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43233255</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Caique Almeida Machado Costa</dc:creator>
-      <dc:creator>Cristian Alejandro Santiago-Santiago</dc:creator>
-      <dc:creator>Yi-Chun Huang</dc:creator>
-      <dc:creator>Wu-Min Deng</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>PLoS genetics</dc:source>
-      <dc:title>Correction: Single-cell transcriptomics reveals stepwise transformation of epithelial cells into Non-Professional Phagocytes</dc:title>
-      <dc:identifier>pmid:43233255</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pgen.1012400</dc:identifier>
+      <title>An integrated genome-wide resource reveals distinct replication environments of DNA breakage in human cancer cell lines</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237081/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1379. doi: 10.1093/nar/gkag1379.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Replication stress drives cancer genome instability, yet conclusions linking replication dynamics to DNA breakage often rely on datasets generated in different cell types. We established an integrated, lineage-controlled resource of DNA breaks and replication features in U2-OS and HeLa cells under steady-state conditions and prolonged low-dose DNA polymerase inhibition. Nascent transcription was measured in untreated cells of both lines, and R-loops were mapped in U2-OS cells. We found that prolonged mild replication stress induced cell-type-specific shifts in replication features. Endogenous DNA breaks accumulated at origin-rich, R-loop-enriched initiation zones, whereas prolonged polymerase inhibition redirected breakage toward origin-poor, late-replicating domains, forming recurrent DNA break clusters (RDCs), some of which were cell-type-specific. RDCs occurred within long, weakly transcribed gene bodies, partially overlapped with common fragile sites, and were depleted of R-loops. Mapping DNA breaks in MUS81- and GEN1-knockout cells revealed altered breakage at RDCs. Notably, MUS81 deficiency significantly altered replication features in U2-OS cells. MUS81 re-expression induced S-phase arrest independently of its catalytic activity, while its endonuclease activity suppressed DNA breakage at RDCs. This resource highlights cell-type and context-specificity as a critical factor in replication-associated genome fragility and provides a framework for understanding how cellular context shapes DNA breakage.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237081/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237081&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1379&gt;10.1093/nar/gkag1379&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237081</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Boyu Ding</dc:creator>
+      <dc:creator>Alex Ing</dc:creator>
+      <dc:creator>Li-Chin Wang</dc:creator>
+      <dc:creator>Lorenzo Corazzi</dc:creator>
+      <dc:creator>Marco Giaisi</dc:creator>
+      <dc:creator>Victoria Marini</dc:creator>
+      <dc:creator>Lumír Krejčí</dc:creator>
+      <dc:creator>Diala Shatleh</dc:creator>
+      <dc:creator>Rami Aqeilan</dc:creator>
+      <dc:creator>Pei-Chi Wei</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>An integrated genome-wide resource reveals distinct replication environments of DNA breakage in human cancer cell lines</dc:title>
+      <dc:identifier>pmid:43237081</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1379</dc:identifier>
     </item>
     <item>
-      <title>Sequence-based predictability of non-canonical RNA interactions is highly motif-specific</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43233248/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 23;22(12):e1015033. doi: 10.1371/journal.pcbi.1015033. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RNA tertiary architecture is stabilized by both canonical and non-canonical base pairs, yet the degree to which non-canonical interaction patterns are directly encoded in primary sequences remains poorly understood. In this study, we developed a pairwise deep learning framework, the Signal Decoding Transformer (SDT), to investigate the sequence-based predictability of non-canonical RNA motifs, alongside established RNA 2D structure predictors as methodological baselines. Our findings reveal that the sequence-encoded predictability of non-canonical interactions is not universal. While recurrent architectures such as k-turns, C-loops, and GNRA tetraloops exhibit weak sequence-derived signals - suggesting their non-canonical contacts depend heavily on broader tertiary context - the sarcin-ricin motif stands out as a remarkable exception with an unusually strong predictive signature. For this motif, our SDT framework uniquely resolves non-canonical base pairs and their exact Leontis-Westhof geometries directly from sequence (F1 = 0.80). These results establish that sequence-encoded structural determinants in RNA are highly localized and inherently motif-dependent rather than universal, emphasizing the need for motif-aware deep learning strategies to identify sequence-autonomous RNA architectures.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43233248/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43233248&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015033&gt;10.1371/journal.pcbi.1015033&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43233248</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Paulina Hladki</dc:creator>
-      <dc:creator>Marta Szachniuk</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Sequence-based predictability of non-canonical RNA interactions is highly motif-specific</dc:title>
-      <dc:identifier>pmid:43233248</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015033</dc:identifier>
+      <title>CARM1-catalyzed H3R17me2a orchestrates DNA repair with CHD7</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237080/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1376. doi: 10.1093/nar/gkag1376.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;DNA double-strand break (DSB) repair requires dynamic chromatin remodeling, but how histone modifications direct this process remains unclear. Here, we identify coactivator-associated arginine methyltransferase 1 (CARM1) as a damage-responsive chromatin regulator that catalyzes asymmetric dimethylation of histone H3 at arginine 17 (H3R17me2a) and recruits chromodomain helicase DNA-binding protein 7 (CHD7) to promote chromatin relaxation and homologous recombination (HR). Following irradiation, CARM1 accumulated on damaged chromatin and induced local H3R17me2a enrichment at DSBs. Mechanistically, ChIP-qPCR, peptide pull-down, and domain-mapping analyses showed that CHD7 preferentially recognizes H3R17me2a through its CHRO1 and HELICc regions, thereby promoting chromatin relaxation and BRCA1/RAD51 recruitment. Disruption of CARM1 catalytic activity, H3R17 methylation, or CHD7 function impaired HR, compromised genome stability, and increased radiosensitivity. Moreover, pharmacological CARM1 inhibition enhanced sensitivity to PARP inhibition across multiple cancer cell lines. These findings establish a CARM1-H3R17me2a-CHD7 writer-mark-remodeler axis that couples damage-induced arginine methylation to chromatin remodeling and HR, and identify CARM1 as a potential therapeutic target for sensitizing DNA repair-proficient tumors to PARP inhibition.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237080/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237080&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1376&gt;10.1093/nar/gkag1376&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237080</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Xingkai He</dc:creator>
+      <dc:creator>Qingren Meng</dc:creator>
+      <dc:creator>Longjiang Di</dc:creator>
+      <dc:creator>Xiaopeng Lu</dc:creator>
+      <dc:creator>Qian Zhu</dc:creator>
+      <dc:creator>Zhichao Liu</dc:creator>
+      <dc:creator>Yuan Tian</dc:creator>
+      <dc:creator>Bin Peng</dc:creator>
+      <dc:creator>Jingchao Wang</dc:creator>
+      <dc:creator>Monika Gullerova</dc:creator>
+      <dc:creator>Jun Zhang</dc:creator>
+      <dc:creator>Wei-Guo Zhu</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>CARM1-catalyzed H3R17me2a orchestrates DNA repair with CHD7</dc:title>
+      <dc:identifier>pmid:43237080</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1376</dc:identifier>
     </item>
     <item>
-      <title>OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231592/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 23:btag938. doi: 10.1093/bioinformatics/btag938. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Lossless compression is essential for genomic repositories and clinical workflows, where any information loss may compromise downstream analyses. JARVIS3 is among the best-performing reference-free genomic compressors, but its many context and repeat-model parameters make fixed presets suboptimal across genomes with different length, entropy and repeat structure. Manual or exhaustive tuning is therefore impractical.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We present OptimJV3, an open-source framework using metameric genetic algorithms to optimize JARVIS3 configurations combining finite-context and repeat models, targeting compression efficiency and optionally runtime. Across eight genomic datasets, OptimJV3 improved compression in seven cases relative to the best successfully JARVIS3 presets, achieving an average gain of 0.795% and a maximum of 2.469%. Excluding optimization overhead, compression time and peak memory usage decreased by averages of 48.8% and 58.1%, respectively. Configurations optimized on representative samples also transferred to complete genomes. Overall, OptimJV3 identified reusable configurations approximately matching or occasionally surpassing expert-tuned settings refined over more than 15 years.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATIONS: The main implementation of OptimJV3 is written in Bash for Linux systems and is freely available under the GNU GPLv3 at https://github.com/cobilab/OptimJV3. An alternative C implementation is available at https://github.com/cobilab/OptJV3 with DOI https://doi.org/10.5281/zenodo.22827214. Both repositories include source code, installation scripts, documentation and reproducibility material.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231592/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231592&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag938&gt;10.1093/bioinformatics/btag938&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231592</guid>
+      <title>Stabilizing nucleolar heterochromatin by Dicer suppresses Dux-dependent 2C-like reprogramming in mouse embryonic stem cells</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237079/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1403. doi: 10.1093/nar/gkag1403.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Dicer is widely known for cytoplasmic microRNA/small interfering RNA (siRNA) processing via its RNase Ⅲ activity, yet its nuclear non-canonical functions remain poorly understood. Here, we uncover a non-canonical role of Dicer in safeguarding nucleolar integrity and stabilizing perinucleolar heterochromatin silencing of the Dux cluster to suppress 2C-like totipotent reprogramming in mouse embryonic stem cells (mESCs), largely independent of its endoribonuclease-dependent de novo small-RNA biogenesis activity. Dicer depletion disrupts nucleolar architecture integrity and relocates the Dux cluster to transcriptionally permissive nucleoplasm, alleviating nucleolar-based Dux repression and triggering Dux-dependent activation of the 2C-like transcriptome. Mechanistically, Dicer physically interacts with and stabilizes the H3K9 methylation supercomplex, and sustains DNA methylation and H3K9me3 repressive marks at the Dux cluster to enforce its silencing. Destabilization of this epigenetic machinery upon Dicer loss drives Dux derepression, while targeted restoration of either DNA methylation or H3K9me3 at the Dux promoter reverses the upregulation of Dux and the 2C-like transcriptome in Dicer-KO mESCs. Together, our study expands the non-canonical functions of Dicer beyond RNA processing and establishes a Dicer-perinucleolar heterochromatin axis governing Dux expression and the totipotency transition.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237079/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237079&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1403&gt;10.1093/nar/gkag1403&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237079</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Zeling Du</dc:creator>
+      <dc:creator>Kairang Jin</dc:creator>
+      <dc:creator>Youqi Liu</dc:creator>
+      <dc:creator>Nannan Zhao</dc:creator>
+      <dc:creator>Quanyong Zhang</dc:creator>
+      <dc:creator>Meiqi Lin</dc:creator>
+      <dc:creator>Yanna Xue</dc:creator>
+      <dc:creator>Si Ao</dc:creator>
+      <dc:creator>Naixue Yang</dc:creator>
+      <dc:creator>Dan Guo</dc:creator>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Yu Yin</dc:creator>
+      <dc:creator>Kai Chen</dc:creator>
+      <dc:creator>Lin Liu</dc:creator>
+      <dc:creator>Jiameng Dan</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Stabilizing nucleolar heterochromatin by Dicer suppresses Dux-dependent 2C-like reprogramming in mouse embryonic stem cells</dc:title>
+      <dc:identifier>pmid:43237079</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1403</dc:identifier>
+    </item>
+    <item>
+      <title>Chemical enhancement of microhomology-mediated genome insertion enables kilobase-scale knock-in in human pluripotent stem cells</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237078/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1396. doi: 10.1093/nar/gkag1396.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Precise genome insertion in human pluripotent stem cells is constrained by low homology-directed repair (HDR) efficiency and competing error-prone pathways. Microhomology-mediated end joining (MMEJ) offers an alternative but remains limited by modest efficiency and indel formation. Here, we performed a genome-wide CRISPR knockout screen to identify regulators of microhomology-driven repair, revealing GSTO1, a glutathione S-transferase not previously implicated in DNA repair, as a key MMEJ suppressor. Chemical inhibition of GSTO1 enhances MMEJ efficiency (∼3-fold) while reducing indels (∼50%) across loci and cell types. Combinatorial pathway inhibition achieves ∼20% knock-in rates. Optimized MMEJ enables efficient targeted insertion in hiPSCs and hESCs without compromising pluripotency, supporting precise integration of therapeutic cassettes up to 5.4 kb with higher efficiency than HDR-based approaches. These results establish chemically enhanced MMEJ as a robust platform for large-payload genome engineering in hiPSCs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237078/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237078&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1396&gt;10.1093/nar/gkag1396&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237078</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Qin Jiang</dc:creator>
+      <dc:creator>Meng Zhou</dc:creator>
+      <dc:creator>Yong Zhu</dc:creator>
+      <dc:creator>Xuan Zhou</dc:creator>
+      <dc:creator>Jiayi Xu</dc:creator>
+      <dc:creator>Chuanyi Jiang</dc:creator>
+      <dc:creator>Jiawen Cheng</dc:creator>
+      <dc:creator>Zhilin Hu</dc:creator>
+      <dc:creator>Yingmei Lu</dc:creator>
+      <dc:creator>Chen Chen</dc:creator>
+      <dc:creator>Chengkun Wang</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Chemical enhancement of microhomology-mediated genome insertion enables kilobase-scale knock-in in human pluripotent stem cells</dc:title>
+      <dc:identifier>pmid:43237078</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1396</dc:identifier>
+    </item>
+    <item>
+      <title>Systematic characterization of slippery sites reveals frameshift-promoting patterns and coding sequence adaptation</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43237077/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1345. doi: 10.1093/nar/gkag1345.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Ribosomal frameshifting, occurring during messenger RNA (mRNA) translation, is one of the most consequential recoding events, as it leads to large changes to the protein sequence. However, beyond a few functional, well-characterized "programmed" cases, the prevalence and consequences of non-programmed frameshifting across organisms remain poorly understood. To address this, we modeled and quantified non-programmed frameshifting in prokaryotes and characterized its evolutionary impact. Using a mass spectrometry- and fluorescence-based assay, we show that frameshifting occurs in vitro on a wide range of mRNA 10-mers, often with efficiency comparable to that of the 10-mers of known programmed frameshifting cases. Our results shed light on the sequence determinants of non-programmed ribosomal frameshifting. We developed SLIPPERRS, a mechanistic model that identifies "slippery" frameshifting sites with &amp;gt;70% accuracy. In Gammaproteobacteria genomes, predicted slippery sites are depleted. Hypothetical products of more efficient frameshifting sites tend to be shorter and less disordered than those of less efficient sites. This effect is stronger in GC-rich regions, where predicted frameshifting products are long and disordered, suggesting selection to mitigate the impact of non-programmed ribosomal frameshifting.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43237077/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43237077&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1345&gt;10.1093/nar/gkag1345&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43237077</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <dc:creator>Jonas Poehls</dc:creator>
+      <dc:creator>Cedric Landerer</dc:creator>
+      <dc:creator>Doris Richter</dc:creator>
+      <dc:creator>Maria Luisa Romero Romero</dc:creator>
+      <dc:creator>Andrej Shevchenko</dc:creator>
+      <dc:creator>Agnes Toth-Petroczy</dc:creator>
+      <dc:date>2026-12-24</dc:date>
+      <dc:source>Nucleic acids research</dc:source>
+      <dc:title>Systematic characterization of slippery sites reveals frameshift-promoting patterns and coding sequence adaptation</dc:title>
+      <dc:identifier>pmid:43237077</dc:identifier>
+      <dc:identifier>doi:10.1093/nar/gkag1345</dc:identifier>
+    </item>
+    <item>
+      <title>Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 23:btag959. doi: 10.1093/bioinformatics/btag959. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: Large language models have transformed software engineering practices. However, generated artefacts are not always developer-friendly and may partially meet complex requirements. As the need to standardise, integrate, and develop tools in engineering biology increases, novel approaches are needed to create and maintain intuitive software sustainably.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: Here, we present an ontology-driven approach using large language models to create user-facing software libraries for knowledge graphs. We introduce an ontology-to-language framework to systematically map domain terms and graph structures. We then demonstrate this approach by creating an ontology for the latest Synthetic Biology Open Language standard and generating the sbol-script software library, which can be used within browsers or to develop applications with native web support. This ontology-driven software engineering approach and these resources are essential for the community and to facilitate the development of sustainable software projects.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: The SBOL3 Ontology and the sbol-script library are available from https://github.com/SynBioDex/sbol-owl3 and https://github.com/SynBioDex/sbol-script.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235480/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235480&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag959&gt;10.1093/bioinformatics/btag959&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235480</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Rita Ferrolho</dc:creator>
-      <dc:creator>Armando J Pinho</dc:creator>
-      <dc:creator>Diogo Pratas</dc:creator>
+      <dc:creator>Ihsan Tolga Medeni</dc:creator>
+      <dc:creator>Metehan Ünal</dc:creator>
+      <dc:creator>Roberto Galizi</dc:creator>
+      <dc:creator>Bryan Bartley</dc:creator>
+      <dc:creator>Jacob Beal</dc:creator>
+      <dc:creator>Chris J Myers</dc:creator>
+      <dc:creator>Prashant Vaidyanathan</dc:creator>
+      <dc:creator>Göksel Mısırlı</dc:creator>
       <dc:date>2026-12-23</dc:date>
       <dc:source>Bioinformatics (Oxford, England)</dc:source>
-      <dc:title>OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression</dc:title>
-      <dc:identifier>pmid:43231592</dc:identifier>
-      <dc:identifier>doi:10.1093/bioinformatics/btag938</dc:identifier>
+      <dc:title>Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology</dc:title>
+      <dc:identifier>pmid:43235480</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag959</dc:identifier>
     </item>
     <item>
-      <title>Rewiring Breg-to-plasma cell fate overcomes TKI resistance in EGFR-mutant lung cancer</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231584/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118537. doi: 10.1016/j.celrep.2026.118537. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Tyrosine kinase inhibitors (TKIs) are the therapeutic standard for EGFR-mutant lung adenocarcinoma, yet EGFR mutations and TKI resistance establish an immunosuppressive microenvironment that limits the efficacy of subsequent therapy. Although B-cell-mediated antitumor immunity shapes immunotherapy outcomes, the mechanisms governing B cell fate in TKI-resistant microenvironments remain poorly understood. Here we show that IL-10 and PD-L1 form a self-reinforcing immunosuppressive loop that sustains therapeutic resistance. PLK2-mediated phosphorylation of EGR1 at T413 is required for IL-10 transcription and for differentiation of naive B cells toward regulatory B cells (Bregs). In preclinical models, targeting PD-L1 and PLK2 increased intratumoral plasma cell infiltration, restored the physiological plasma cell-to-Breg ratio, and overcame TKI resistance, resulting in tumor remission. These findings identify naive B cell differentiation as a candidate therapeutic target for reversing the immunosuppressive state of TKI-resistant lung adenocarcinoma.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231584/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231584&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118537&gt;10.1016/j.celrep.2026.118537&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231584</guid>
+      <title>FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235470/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 23:btag957. doi: 10.1093/bioinformatics/btag957. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;MOTIVATION: microRNA (miRNA) subcellular localization is closely related to its biological function, yet experimental identification remains costly and limited in scale. Existing computational approaches often rely on single-source features and struggle with heterogeneous biological information and imbalanced multi-label data.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We propose FusStatGRA-MLoc, a multi-label framework for miRNA subcellular localization prediction that integrates heterogeneous biological relations and enhanced statistical features. FusStatGRA-MLoc combines similarity fusion across multiple miRNA-related networks, statistical enhancement of co-localization and sequence-derived features, and a residual attention-based graph representation learning architecture to capture high-order dependencies among miRNAs. Experiments on seven subcellular localizations demonstrate that FusStatGRA-MLoc consistently outperforms representative methods, achieving an average AUC of 0.9164 and an AUPR of 0.8028, with particularly robust performance under class imbalance. Ablation studies confirm the complementary contributions of each model component. Case studies further support the biological relevance of predicted localizations based on published experimental evidence. These results indicate that FusStatGRA-MLoc provides an effective computational tool for miRNA subcellular localization prediction and facilitates downstream functional analysis.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY: The data and source code for this study are available at https://github.com/henfbo/FusStatGRA-MLoc and archived on Zenodo (DOI: 10.5281/zenodo.20374493).&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235470/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235470&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag957&gt;10.1093/bioinformatics/btag957&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235470</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ziyang Shen</dc:creator>
-      <dc:creator>Ying Sui</dc:creator>
-      <dc:creator>Zhitong Li</dc:creator>
-      <dc:creator>Xinxin Hu</dc:creator>
-      <dc:creator>Fanchen Meng</dc:creator>
-      <dc:creator>Zhijun Xia</dc:creator>
-      <dc:creator>Cheng Qian</dc:creator>
-      <dc:creator>Chi Zhang</dc:creator>
-      <dc:creator>Qinhong Sun</dc:creator>
-      <dc:creator>Minyu Zhuang</dc:creator>
-      <dc:creator>Jianyu Li</dc:creator>
-      <dc:creator>Fancheng Ma</dc:creator>
-      <dc:creator>Wenjia Xia</dc:creator>
-      <dc:creator>Youtao Xu</dc:creator>
-      <dc:creator>Tongyan Liu</dc:creator>
-      <dc:creator>Rong Yin</dc:creator>
+      <dc:creator>Hailin Chen</dc:creator>
+      <dc:creator>Fengbo Chen</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Rewiring Breg-to-plasma cell fate overcomes TKI resistance in EGFR-mutant lung cancer</dc:title>
-      <dc:identifier>pmid:43231584</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118537</dc:identifier>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction</dc:title>
+      <dc:identifier>pmid:43235470</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag957</dc:identifier>
     </item>
     <item>
-      <title>A patient-derived ZC3HAV1 variant reveals a critical role for ZAP in anti-VZV immunity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231583/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118506. doi: 10.1016/j.celrep.2026.118506. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Varicella zoster virus (VZV) is a neurotropic α-herpesvirus that causes varicella during primary infection and herpes zoster upon reactivation. In rare cases, VZV can cause severe central nervous system (CNS) complications, including encephalitis and acute retinal necrosis (ARN), but the underlying genetic susceptibility remains poorly understood. We identified a splice-site variant in zinc finger CCCH-type containing antiviral 1 (ZC3HAV1) (c.1994-2 A&amp;gt;T), encoding the zinc finger antiviral protein (ZAP), in a patient with VZV-induced ARN. The variant caused aberrant splicing and reduced ZAP mRNA and protein expression. VZV infection of patient PBMCs and ZAP-deficient neuronal and lymphocytic cells resulted in increased viral transcript expression, indicating enhanced viral replication, which was partially rescued by wild-type ZAP overexpression. Thiol (SH)-linked alkylation for metabolic sequencing of RNA (SLAM-sequencing) further demonstrated that ZAP restricts the expression of multiple VZV transcripts. Additionally, ZAP deficiency impaired stress granule formation. Collectively, our findings identify ZAP as a restriction factor against VZV and implicate ZAP deficiency in severe VZV disease in the CNS.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231583/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231583&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118506&gt;10.1016/j.celrep.2026.118506&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231583</guid>
+      <title>Computational array reconstruction with accumap for spatial transcriptomics</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235460/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 23:btag947. doi: 10.1093/bioinformatics/btag947. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUMMARY: Optics-free spatial transcriptomics assays recover the positions of barcoded beads from counts of barcodes transferred between neighboring beads, a computational array reconstruction problem that is currently solved with UMAP. Using a simulation calibrated on experimental ground-truth data, we show that realistic transfer and noise degrade UMAP and defeat a distance-based reconstruction that performs well on idealized simulations. We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads are isotropic, and which requires no imaging or calibration data. On the calibrated simulation accumap more than halves UMAP's median position error and improves downstream spatial clustering. On all four replicates of the only experimental dataset with imaging ground truth it improves neighborhood recovery and pairwise distances for every UMAP initialization tested, and reduces median position error by 45-55 percent on three replicates, two of which were not used to set its weights.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: accumap is implemented as a Python package, available at https://github.com/pachterlab/OP_2025_2 together with the calibrated simulator and notebooks reproducing every figure and table.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235460/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235460&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag947&gt;10.1093/bioinformatics/btag947&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235460</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Kerstin De Keukeleere</dc:creator>
-      <dc:creator>Thalea Buchta</dc:creator>
-      <dc:creator>Sisse Andersen</dc:creator>
-      <dc:creator>Lili Hu</dc:creator>
-      <dc:creator>Tomas Ilginis</dc:creator>
-      <dc:creator>Marie Helleberg</dc:creator>
-      <dc:creator>Franziska Winzig</dc:creator>
-      <dc:creator>Johanna Laura Heinz</dc:creator>
-      <dc:creator>Annika Sünderhauf</dc:creator>
-      <dc:creator>Thomas Zillinger</dc:creator>
-      <dc:creator>Virginie Girault</dc:creator>
-      <dc:creator>Oliver Maier</dc:creator>
-      <dc:creator>Vanda Juranić Lisnić</dc:creator>
-      <dc:creator>Yan Yan Beer</dc:creator>
-      <dc:creator>Gavin O'Connor</dc:creator>
-      <dc:creator>Andreas Pichlmair</dc:creator>
-      <dc:creator>Markus Landthaler</dc:creator>
-      <dc:creator>Emanuel Wyler</dc:creator>
-      <dc:creator>Florian Erhard</dc:creator>
-      <dc:creator>Renée M van der Sluis</dc:creator>
-      <dc:creator>Melanie M Brinkmann</dc:creator>
-      <dc:creator>Trine H Mogensen</dc:creator>
+      <dc:creator>Conrad Oakes</dc:creator>
+      <dc:creator>Lior Pachter</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>A patient-derived ZC3HAV1 variant reveals a critical role for ZAP in anti-VZV immunity</dc:title>
-      <dc:identifier>pmid:43231583</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118506</dc:identifier>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>Computational array reconstruction with accumap for spatial transcriptomics</dc:title>
+      <dc:identifier>pmid:43235460</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag947</dc:identifier>
     </item>
     <item>
-      <title>Cell-type-resolved spatial mapping of opioid system transcripts across reward- and aversion-related mouse brain regions</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231582/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118512. doi: 10.1016/j.celrep.2026.118512. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The endogenous opioid system regulates nociception, mood, and reward, with major implications for addiction, pain control, and mood disorders. However, the cellular organization across addiction-related brain regions remains incompletely defined. Here, we used the Xenium spatial transcriptomic platform to generate a single-cell resource of opioid system transcripts across 170 anatomically annotated mouse brain regions, with detailed analyses of 8 reward- and aversion-related regions. We resolved cell-type expression patterns of opioid receptor and peptide precursor genes across the habenula, hypothalamus, mesocorticolimbic system, and amygdala. We identified distinct novel opioid-expressing neuronal populations, including Cck&lt;sup&gt;+&lt;/sup&gt;, Sst&lt;sup&gt;+&lt;/sup&gt;, and Gpr151&lt;sup&gt;+&lt;/sup&gt; habenular neurons, as well as Grik3&lt;sup&gt;+&lt;/sup&gt; and Gal&lt;sup&gt;+&lt;/sup&gt; hypothalamic neurons. Cross-species integration with human snRNAseq data revealed broadly similar cell-class-level expression patterns alongside regional and species-specific differences. This spatial resource provides a cellular framework for investigating opioid system organization and identifying candidate cellular targets for future studies of pain, addiction, and affective disorders.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231582/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231582&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118512&gt;10.1016/j.celrep.2026.118512&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231582</guid>
+      <title>ModkitOpt: Accurate RNA modification site calling from nanopore sequencing</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235447/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Bioinformatics&lt;/b&gt;. 2026 Dec 23:btag964. doi: 10.1093/bioinformatics/btag964. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUMMARY: ModkitOpt is a pipeline for the systematic optimisation of modkit filtering thresholds and stoichiometry cutoffs using orthogonally validated modification sites. It substantially improves site-calling accuracy across modification types, even when the nanopore sample and validation sites are from different biological contexts. We report optimal site-calling parameters for m6A and pseU and provide practical recommendations for applying ModkitOpt.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;AVAILABILITY AND IMPLEMENTATION: ModkitOpt is freely available under the MIT license at https://github.com/comprna/modkitopt.&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235447/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235447&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/bioinformatics/btag964&gt;10.1093/bioinformatics/btag964&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235447</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Chiara Ebner</dc:creator>
-      <dc:creator>Gabriele Giua</dc:creator>
-      <dc:creator>Olivia Wendling</dc:creator>
-      <dc:creator>Florian Pons</dc:creator>
-      <dc:creator>Charlotte Gorin</dc:creator>
-      <dc:creator>Judith Meyer</dc:creator>
-      <dc:creator>Valentine Gilbart</dc:creator>
-      <dc:creator>Hugues Jacobs</dc:creator>
-      <dc:creator>Brigitte Lina Kieffer</dc:creator>
-      <dc:creator>Gilles Laverny</dc:creator>
-      <dc:creator>Emmanuel Darcq</dc:creator>
+      <dc:creator>Alexandra Sneddon</dc:creator>
+      <dc:creator>Stefan Prodic</dc:creator>
+      <dc:creator>Eduardo Eyras</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Cell-type-resolved spatial mapping of opioid system transcripts across reward- and aversion-related mouse brain regions</dc:title>
-      <dc:identifier>pmid:43231582</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118512</dc:identifier>
+      <dc:source>Bioinformatics (Oxford, England)</dc:source>
+      <dc:title>ModkitOpt: Accurate RNA modification site calling from nanopore sequencing</dc:title>
+      <dc:identifier>pmid:43235447</dc:identifier>
+      <dc:identifier>doi:10.1093/bioinformatics/btag964</dc:identifier>
     </item>
     <item>
-      <title>Structural variation shapes regulatory and evolutionary diversity at the HLA locus</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231581/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118497. doi: 10.1016/j.celrep.2026.118497. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The human leukocyte antigen (HLA) region is among the most polymorphic loci in the human genome, yet its structural variation (SV) remains difficult to resolve at scale. Using 460 phased, near-complete assemblies from globally diverse populations, we map SVs and gene content across the HLA locus, which is significantly enriched for SVs relative to the rest of chromosome 6. All individuals fall into one of 13 HLA-DR-DQ structural haplotypes, whereas the HLA-A region comprises four haplotypes interspersed among non-human primate lineages. These haplotypes differ in population frequency and show increasing diversity across European prehistory. Integrating Isoform sequencing (Iso-seq) and RNA sequencing (RNA-seq) data, we show that structural haplotypes and specific SVs are associated with HLA gene expression, particularly for class II genes. Together, our results identify SVs as an underappreciated contributor to HLA regulatory diversity, with implications for human immunity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231581/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231581&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118497&gt;10.1016/j.celrep.2026.118497&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231581</guid>
+      <title>Context-dependent transcriptional heterogeneity of new markers expands our understanding of stem cells in Hydractinia</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235408/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;BMC Biol&lt;/b&gt;. 2026 Sep 21;24(1):280. doi: 10.1186/s12915-026-02736-y.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;BACKGROUND: Adult stem cells are found in many animals, particularly invertebrates with high regenerative capacities. The stem cell populations in these organisms can exhibit transcriptional and morphological variation across various spatial and biological contexts. We focus on the adult stem cells (i-cells) of Hydractinia symbiolongicarpus, a colonial marine cnidarian, where such heterogeneity in its stem cell compartment remains poorly understood. A cellular atlas was previously generated for H. symbiolongicarpus which revealed two distinct clusters with i-cell signatures: one leading to somatic cell fates and one leading to a germ cell fate.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: We investigated eight new stem cell marker genes from the atlas, including five expressed in both i-cell clusters (Pcna, Nop58, Mcm4, Ubr7, and Uhrf1) and three expressed in one cluster or the other (somatic i-cells: Pter, FoxQ2-like, and germ i-cells: Zcwpw1). We characterized their spatial expression patterns in various tissue locations and during feeding polyp head regeneration, providing insight into the two i-cell clusters. We demonstrate that Hydractinia i-cells exhibit transcriptional and morphological diversity that varies with spatial location and biological context, rather than representing a homogeneous population across the colony.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;CONCLUSIONS: We have expanded our understanding of adult stem cells in this highly regenerative marine invertebrate by characterizing the spatial expression patterns of multiple new i-cell marker genes. It is now clear that i-cells are a transcriptionally heterogeneous population, which includes a subset that is definitively pluripotent. Our data provides important nuances for better understanding Hydractinia's incredible adult stem cell population and a solid foundation on which to build future research, allowing for meaningful contributions to the field of regenerative medicine.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235408/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235408&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13897890/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;PMC13897890&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s12915-026-02736-y&gt;10.1186/s12915-026-02736-y&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235408</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Aleix Canalda-Baltrons</dc:creator>
-      <dc:creator>Matthew Silcocks</dc:creator>
-      <dc:creator>Philippa M Saunders</dc:creator>
-      <dc:creator>Sarah F Jackson</dc:creator>
-      <dc:creator>Lachlan J M Coin</dc:creator>
-      <dc:creator>Sarah J Dunstan</dc:creator>
+      <dc:creator>Justin Waletich</dc:creator>
+      <dc:creator>Danielle de Jong</dc:creator>
+      <dc:creator>Christine E Schnitzler</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Structural variation shapes regulatory and evolutionary diversity at the HLA locus</dc:title>
-      <dc:identifier>pmid:43231581</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118497</dc:identifier>
+      <dc:source>BMC biology</dc:source>
+      <dc:title>Context-dependent transcriptional heterogeneity of new markers expands our understanding of stem cells in Hydractinia</dc:title>
+      <dc:identifier>pmid:43235408</dc:identifier>
+      <dc:identifier>pmc:PMC13897890</dc:identifier>
+      <dc:identifier>doi:10.1186/s12915-026-02736-y</dc:identifier>
     </item>
     <item>
-      <title>A cell surface proteomic atlas reveals socioeconomic-status-associated immune diversity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231580/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 22;46(1):118486. doi: 10.1016/j.celrep.2026.118486. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Socioeconomic status (SES) is a potent determinant of immune variation, yet unbiased approaches to holistically map its immunological effects are lacking. We developed a high-dimensional flow cytometry approach to profile 331 cell-surface proteins across 33 immune cell subsets within an SES-stratified Senegalese cohort and a European reference cohort. We identified 108 SES-associated markers in the immune system, 21 of which differ between individuals from high- and low-SES backgrounds. Lower SES is associated with reduced expression of adhesion molecules, chemokine receptors, and complement receptors. It also correlates with hallmarks of chronic immune activation, including altered immune checkpoint expression. Metabolic profiling reveals reduced protein-translational efficiency despite elevated baseline RNA transcription in individuals from low-SES backgrounds. We validated these immune signatures in an independent cohort and provide an online atlas for exploration. Our findings illustrate how the cell-surface proteome varies by SES, potentially impacting vaccine efficacy and disease outcomes.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231580/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231580&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118486&gt;10.1016/j.celrep.2026.118486&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231580</guid>
+      <title>React-to-Me: real-world experience of a grounded conversational interface to the Reactome Pathway Knowledgebase</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43235166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;BMC Biol&lt;/b&gt;. 2026 Sep 25;24(1):279. doi: 10.1186/s12915-026-02740-2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;BACKGROUND: The Reactome Pathway Knowledgebase provides expert-curated information on human biological pathways, molecular interactions, and disease mechanisms. However, its complex data model and keyword-based search interface present accessibility barriers for non-expert users. In contrast, general-purpose conversational AI systems offer intuitive natural language interfaces but lack the domain-specificity, transparent sourcing, and factual reliability required for scientific applications.&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;RESULTS: To address this gap, we developed React-to-Me, a domain-specific conversational assistant that enables users to query Reactome using natural language while maintaining scientific rigor and source traceability. React-to-Me integrates hybrid retrieval-augmented generation with constrained language model generation to ensure that all responses are grounded in curated Reactome content and directly linked to corresponding knowledgebase entries. When internal coverage is insufficient, the system is designed to defer to trusted external biomedical sources rather than generating speculative or unverified content. Computational benchmarking confirmed that combining semantic vector search with lexical keyword-based matching substantially improved contextual grounding and factual precision. In blinded expert evaluations, grounded responses were more likely to receive higher quality ratings than ungrounded counterparts (OR = 2.01), with significant gains in factual accuracy (OR = 2.97), biological specificity (OR = 2.88), and mechanistic depth (OR = 1.83). User surveys further indicated strong satisfaction with ease of use (92%), citation reliability (88%), and factual accuracy (85%), with accuracy showing the strongest association with overall confidence (r = 0.81).&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;CONCLUSIONS: These findings demonstrate that domain-specific grounding can markedly improve the reliability and usability of conversational AI for biological knowledge exploration. React-to-Me provides a transparent and scientifically robust interface for accessing and exploring Reactome content.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43235166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43235166&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13898203/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;PMC13898203&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1186/s12915-026-02740-2&gt;10.1186/s12915-026-02740-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43235166</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Marouba Cisse</dc:creator>
-      <dc:creator>Wesley Huisman</dc:creator>
-      <dc:creator>Youvika Singh</dc:creator>
-      <dc:creator>Ibrahima Diallo</dc:creator>
-      <dc:creator>Moctar Gningue</dc:creator>
-      <dc:creator>Haiyu Wang</dc:creator>
-      <dc:creator>Alicia C de Kroon</dc:creator>
-      <dc:creator>Rosanne A M Steenbergen</dc:creator>
-      <dc:creator>Geert H Groeneveld</dc:creator>
-      <dc:creator>Babacar Mbengue</dc:creator>
-      <dc:creator>Maguette S Niang</dc:creator>
-      <dc:creator>Steinar Gijze</dc:creator>
-      <dc:creator>Tandakha N Dieye</dc:creator>
-      <dc:creator>Alioune Dieye</dc:creator>
-      <dc:creator>Leendert A Trouw</dc:creator>
-      <dc:creator>Manfred Wuhrer</dc:creator>
-      <dc:creator>Souleymane Mboup</dc:creator>
-      <dc:creator>Kimberly M Bonger</dc:creator>
-      <dc:creator>Maria Yazdanbakhsh</dc:creator>
-      <dc:creator>Moustapha Mbow</dc:creator>
-      <dc:creator>Simon P Jochems</dc:creator>
+      <dc:creator>Helia Mohammadi</dc:creator>
+      <dc:creator>Fatemeh Almodaresi</dc:creator>
+      <dc:creator>Gregory F J Hogue</dc:creator>
+      <dc:creator>Adam Wright</dc:creator>
+      <dc:creator>Marija Orlic-Milacic</dc:creator>
+      <dc:creator>Nancy T Li</dc:creator>
+      <dc:creator>Amin Mawani</dc:creator>
+      <dc:creator>Lincoln Stein</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>A cell surface proteomic atlas reveals socioeconomic-status-associated immune diversity</dc:title>
-      <dc:identifier>pmid:43231580</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118486</dc:identifier>
+      <dc:source>BMC biology</dc:source>
+      <dc:title>React-to-Me: real-world experience of a grounded conversational interface to the Reactome Pathway Knowledgebase</dc:title>
+      <dc:identifier>pmid:43235166</dc:identifier>
+      <dc:identifier>pmc:PMC13898203</dc:identifier>
+      <dc:identifier>doi:10.1186/s12915-026-02740-2</dc:identifier>
     </item>
     <item>
-      <title>IRTKS promotes Tir membrane insertion for intimate bacterial attachment and subsequent actin pedestal formation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231579/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118508. doi: 10.1016/j.celrep.2026.118508. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Foodborne pathogen enterohemorrhagic Escherichia coli (EHEC) disrupts the intestinal brush border and produces Shiga toxins that cause bloody diarrhea and hemolytic uremic syndrome. EHEC injects transmembrane virulence factor Tir into host epithelial cells; upon insertion into the apical membrane, Tir mediates intimate bacterial attachment and drives formation of actin-rich pedestals for colonization. How Tir is inserted into host membranes remains unclear. Here, we investigated the role of apical brush border resident IRTKS, a Tir- and membrane-binding protein, in this process. Using IRTKS gain- and loss-of-function models, we analyzed pedestal organization and component localization. Whereas canonical models position IRTKS downstream of Tir as a link to F-actin, we found that perturbing IRTKS disrupted the distribution and abundance of Tir. Ectopic IRTKS expression also enhanced Tir membrane insertion in the absence of other virulence factors. We conclude IRTKS functions early in pedestal formation to promote Tir membrane insertion and subsequent bacterial attachment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231579/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231579&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118508&gt;10.1016/j.celrep.2026.118508&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231579</guid>
+      <title>The posterior parietal cortex supports motor planning and execution through a gradient of neural subspaces</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43234977/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 18;9(1):1767. doi: 10.1038/s42003-026-10878-6.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The posterior parietal cortex (PPC) plays a central role in movement control, performing visuomotor transformations, supporting planning, and providing sensory feedback for movement guidance. However, it is unknown how the neural populations in several PPC areas organize their activity during these processes. PPC activity has been proposed to show distributed population dynamics rather than fixed, distinct neural subpopulations dedicated to planning or execution. This raises the question of how the same neural population reconfigures its activity between these two main phases of motor control. To address this, we analyzed neural dynamics in three PPC areas (PE, PEc, V6A) during a delayed reaching task, applying dimensionality reduction methods. This approach identifies whether activity in each area is organized into independent or partially overlapping dynamics across task phases. We found area-specific population subspaces, distinct for movement planning and execution. Specifically, all three areas showed both shared and exclusive subspaces, but cross-epoch coupling and subspace sharing were weaker in PE than in V6A and PEc. Overall, our findings show that different PPC areas balance separate and shared neural activity patterns across movement planning and execution, highlighting distinct contributions to sensorimotor control.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43234977/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43234977&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10878-6&gt;10.1038/s42003-026-10878-6&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43234977</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Julissa Burgos-Rivera</dc:creator>
-      <dc:creator>Faiz Z Maredia</dc:creator>
-      <dc:creator>Carina I Roman-Aquino</dc:creator>
-      <dc:creator>Matthew J Tyska</dc:creator>
+      <dc:creator>Stefano Diomedi</dc:creator>
+      <dc:creator>Francesco Edoardo Vaccari</dc:creator>
+      <dc:creator>Kostas Hadjidimitrakis</dc:creator>
+      <dc:creator>Patrizia Fattori</dc:creator>
+      <dc:creator>Ivilin Peev Stoianov</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>IRTKS promotes Tir membrane insertion for intimate bacterial attachment and subsequent actin pedestal formation</dc:title>
-      <dc:identifier>pmid:43231579</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118508</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>The posterior parietal cortex supports motor planning and execution through a gradient of neural subspaces</dc:title>
+      <dc:identifier>pmid:43234977</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10878-6</dc:identifier>
     </item>
     <item>
-      <title>Fibro/adipogenic progenitors drive muscle stem cell quiescence re-acquisition at the late stage of skeletal muscle regeneration</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231578/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118532. doi: 10.1016/j.celrep.2026.118532. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Skeletal muscle regeneration is a temporally regulated process involving muscle stem cells (MuSCs) and other muscle-resident cells. During regeneration, MuSCs activate, proliferate, differentiate, and eventually re-enter quiescence to replenish the stem cell niche. To understand the cellular interactomes and the influence of other muscle-resident cells on MuSCs, we performed single-cell RNA sequencing (scRNA-seq) of muscle-derived mononuclear cells across 6 time points over 14 days following acute muscle injury. We find that fibro-adipogenic progenitors (FAPs) display pronounced temporal heterogeneity after injury and construct time-resolved intercellular communication networks between FAPs and MuSCs. FAPs act as a source of signaling molecules that assist MuSCs in re-establishing quiescence during the late stage of muscle regeneration. In vivo depletion of FAPs within this time window impaired quiescence re-establishment in MuSCs. Together, our study reveals the temporal heterogeneity of FAPs and highlights the timed contribution of FAP-derived signals in guiding MuSC quiescence re-acquisition during muscle regeneration.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231578/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231578&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118532&gt;10.1016/j.celrep.2026.118532&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231578</guid>
+      <title>Delivery of miR-181a/b-1 enhances endochondral fracture repair by targeting PDK4 and regulating mitochondrial metabolism</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43234976/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 18;9(1):1768. doi: 10.1038/s42003-026-10942-1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;We previously reported an in vitro pro-osteogenic function for miR-181a/b-1, in part, via increasing mitochondrial metabolism. The goal of this study was to determine the effect of miR-181a/b-1 on bone repair in vivo, and to discover metabolism-related mechanisms. Here we show that local lentiviral delivery of miR-181a/b-1 enhances ulnar fracture repair in male and female mice. We identify a mechanism involving miRNA-mediated targeting of pyruvate dehydrogenase kinase 4 (PDK4), which subsequently increases mitochondrial respiration. The importance of PDK4 regulation is further supported by administration of the PDK4 inhibitor diisopropylamine dichloroacetate (DADA). DADA treatment increases osteogenesis and mitochondrial metabolism in vitro as well as endochondral fracture repair in vivo, similar to the effects of miR-181a/b-1. These findings provide new mechanistic insights into how miR-181a/b-1 positively regulates osteogenesis and fracture repair, and demonstrate potential therapeutic strategies for the treatment of non-healing or delayed-healing fractures.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43234976/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43234976&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10942-1&gt;10.1038/s42003-026-10942-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43234976</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Xin Fu</dc:creator>
-      <dc:creator>Minzhi Jia</dc:creator>
-      <dc:creator>Sheng Li</dc:creator>
-      <dc:creator>Yongtu Chen</dc:creator>
-      <dc:creator>Hui Zhao</dc:creator>
-      <dc:creator>Ping Hu</dc:creator>
+      <dc:creator>Hongjun Zheng</dc:creator>
+      <dc:creator>Victor G B Brito</dc:creator>
+      <dc:creator>Austin Bell-Hensley</dc:creator>
+      <dc:creator>Lei Cai</dc:creator>
+      <dc:creator>Jin Liu</dc:creator>
+      <dc:creator>Matthew J Silva</dc:creator>
+      <dc:creator>Audrey McAlinden</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Fibro/adipogenic progenitors drive muscle stem cell quiescence re-acquisition at the late stage of skeletal muscle regeneration</dc:title>
-      <dc:identifier>pmid:43231578</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118532</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Delivery of miR-181a/b-1 enhances endochondral fracture repair by targeting PDK4 and regulating mitochondrial metabolism</dc:title>
+      <dc:identifier>pmid:43234976</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10942-1</dc:identifier>
     </item>
     <item>
-      <title>A lipid-driven mechanism of acne-like follicular inflammation involving Lrig1-expressing follicular progenitor cells</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231577/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 22;46(1):118495. doi: 10.1016/j.celrep.2026.118495. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Host lipids contribute to follicular inflammation but their effects within the pilosebaceous unit remain unclear. In a cross-sectional cohort of Japanese women, sebum palmitic acid (C16:0), the most abundant saturated fatty acid detected, is elevated in acne-prone skin and associated with inflammatory comedone counts. Using an acute acne-like mouse model, we show that topical ethyl palmitate induces follicular hyperkeratinization, sebaceous-gland enlargement, and neutrophil-rich inflammation. Follicular responses persist in germ-free mice, while whole-body Myd88 deficiency partially reduces inflammation. Single-cell RNA sequencing identifies chemokine responses in Lrig1-expressing progenitor populations among sebocytes and follicular keratinocytes after ethyl palmitate application. Pseudotime and RNA velocity analyses suggest transitions from these populations toward other epithelial states. BSA-conjugated C16:0 also increases JNK and c-Jun phosphorylation in LRIG1-high human keratinocytes. These findings suggest a role for LRIG1-positive epithelial cells in lipid-induced inflammation and follicular remodeling.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231577/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231577&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118495&gt;10.1016/j.celrep.2026.118495&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231577</guid>
+      <title>Cross-platform Bayesian deconvolution of MeDIP-seq reveals tissue-specific and cancer-associated methylation signatures</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43234957/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Commun Biol&lt;/b&gt;. 2026 Sep 18;9(1):1775. doi: 10.1038/s42003-026-10935-0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;DNA methylation profiling of cell-free DNA is increasingly used for tissue-of-origin analysis and cancer detection, but quantitative interpretation of enrichment-based sequencing data remains a major challenge. MeDIP-seq provides scalable, cost-effective profiling of low-input samples like cell-free DNA, but lacks the absolute methylation quantification required for cell type deconvolution. Here we show that a Bayesian hierarchical model integrating MeDIP-seq with reference methylation atlases derived from direct methylation profiling enables accurate cross-platform cell type deconvolution. We validate the decemedip model through simulations and matched cross-platform datasets and demonstrate its ability to identify tissue-specific and cancer-associated methylation signatures in patient-derived xenografts and cell-free DNA. Our findings establish a quantitative framework for interpreting enrichment-based methylation sequencing data, with potential translational impact in noninvasive cell-free DNA-based diagnostics. decemedip is available at https://bioconductor.org/packages/decemedip/ .&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43234957/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261224063338&amp;v=2.20.2"&gt;43234957&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1038/s42003-026-10935-0&gt;10.1038/s42003-026-10935-0&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43234957</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Takashi Sugihira</dc:creator>
-      <dc:creator>Masakazu Tamai</dc:creator>
-      <dc:creator>Kohei Takagi</dc:creator>
-      <dc:creator>Sawa Yamashiro-Tanimoto</dc:creator>
-      <dc:creator>Yuriko Yamazaki</dc:creator>
-      <dc:creator>Barbora Salcman</dc:creator>
-      <dc:creator>Tetsuro Kobayashi</dc:creator>
-      <dc:creator>Alison J Hobro</dc:creator>
-      <dc:creator>Seitaro Nakagawa</dc:creator>
-      <dc:creator>Yukiko Takeuchi</dc:creator>
-      <dc:creator>Eri Ishikawa</dc:creator>
-      <dc:creator>Motoko Maekawa</dc:creator>
-      <dc:creator>Yuji Owada</dc:creator>
-      <dc:creator>Naohiro Inohara</dc:creator>
-      <dc:creator>Hiroki Takahashi</dc:creator>
-      <dc:creator>Nicholas I Smith</dc:creator>
-      <dc:creator>Sho Yamasaki</dc:creator>
-      <dc:creator>Manabu Fujimoto</dc:creator>
-      <dc:creator>Yuumi Nakamura</dc:creator>
+      <dc:creator>Ning Shen</dc:creator>
+      <dc:creator>Ze Zhang</dc:creator>
+      <dc:creator>Sylvan Baca</dc:creator>
+      <dc:creator>Keegan Korthauer</dc:creator>
       <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>A lipid-driven mechanism of acne-like follicular inflammation involving Lrig1-expressing follicular progenitor cells</dc:title>
-      <dc:identifier>pmid:43231577</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118495</dc:identifier>
-    </item>
-    <item>
-      <title>An androgen receptor-SPP1 axis in LepR&lt;sup&gt;+&lt;/sup&gt; marrow cells contributes to osteogenic-vascular coupling</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231576/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 23;46(1):118533. doi: 10.1016/j.celrep.2026.118533. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bone mass accrual exhibits sexual dimorphism but the contribution of skeletal stem/progenitor cells to sex differences in bone formation remains unclear. Single-cell profiling reveals sexually dimorphic androgen receptor (AR) expression in adult osteogenic lineage cells, enriched in the osteogenic-primed Pappa&lt;sup&gt;hi&lt;/sup&gt;Runx2&lt;sup&gt;hi&lt;/sup&gt;Lepr&lt;sup&gt;+&lt;/sup&gt; subset of leptin receptor-expressing (LepR&lt;sup&gt;+&lt;/sup&gt;) marrow cells. Male LepR-lineage cells are more abundant and exhibit greater osteogenic potential than female cells. LepR&lt;sup&gt;+&lt;/sup&gt; cell-specific deletion of Sp7 or Ar impairs bone formation and reduces bone mass in males but not females. Transcriptomic and functional analyses identify SPP1 as a candidate downstream mediator of AR signaling that supports the osteogenic potential of male LepR&lt;sup&gt;+&lt;/sup&gt; cells. LepR&lt;sup&gt;+&lt;/sup&gt; cell-derived SPP1 is associated with type R capillary abundance, while Spp1 deletion attenuates androgen-dependent bone formation and coincides with reduced type R capillary abundance. Together, these findings implicate AR-SPP1 signaling in male bone formation and associate LepR&lt;sup&gt;+&lt;/sup&gt; cell-derived SPP1 with type R capillary abundance.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231576/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231576&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118533&gt;10.1016/j.celrep.2026.118533&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231576</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Ziwei Wang</dc:creator>
-      <dc:creator>Xueqing Shi</dc:creator>
-      <dc:creator>Jie Han</dc:creator>
-      <dc:creator>Kai Zheng</dc:creator>
-      <dc:creator>Mengyu Yang</dc:creator>
-      <dc:creator>Fan Shi</dc:creator>
-      <dc:creator>Zheru Ma</dc:creator>
-      <dc:creator>Shuang Xiao</dc:creator>
-      <dc:creator>Jianghong Liao</dc:creator>
-      <dc:creator>Zuoxing Wu</dc:creator>
-      <dc:creator>Siyuan You</dc:creator>
-      <dc:creator>Lin Meng</dc:creator>
-      <dc:creator>Matthew B Greenblatt</dc:creator>
-      <dc:creator>Weinan Cheng</dc:creator>
-      <dc:creator>Jianming Huang</dc:creator>
-      <dc:creator>Ren Xu</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>An androgen receptor-SPP1 axis in LepR&lt;sup&gt;+&lt;/sup&gt; marrow cells contributes to osteogenic-vascular coupling</dc:title>
-      <dc:identifier>pmid:43231576</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118533</dc:identifier>
-    </item>
-    <item>
-      <title>Cerebellar induced VTA plasticity underlies chronic stress-induced depression-like behaviors</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231575/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 22;46(1):118520. doi: 10.1016/j.celrep.2026.118520. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Synaptic regulation is a key mechanism underlying neural circuit homeostasis and plasticity. We previously showed that projections from the deep cerebellar nuclei (DCN) to the ventral tegmental area (DCN-VTAp neurons) contribute to depression-like behaviors following chronic restraint stress (RS) but the mechanisms by which these outputs induce downstream long-term functional changes remain unknown. Here, we show that chronic RS induces an activity-dependent reduction in vesicular glutamate transporter 2 (VGLUT2) expression in DCN-VTAp axons, resulting in decreased miniature excitatory postsynaptic current frequency in dorsolateral VTA dopaminergic neurons and reduced phasic dopamine release in the nucleus accumbens. Notably, VGLUT2 reduction temporally coincides with the emergence of depression-like behaviors. Consistent with this, targeted VGLUT2 overexpression in DCN-VTAp neurons rescues synaptic transmission and dopamine signaling and prevents depression-like behaviors following chronic RS. These findings reveal a stress-induced plasticity mechanism in the cerebellar-VTA circuit linking chronic stress to depression-like behaviors.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231575/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231575&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118520&gt;10.1016/j.celrep.2026.118520&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231575</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Seulgi Kang</dc:creator>
-      <dc:creator>Taehyeong Kim</dc:creator>
-      <dc:creator>Daun Kim</dc:creator>
-      <dc:creator>Soyoung Jun</dc:creator>
-      <dc:creator>Muwoong Kim</dc:creator>
-      <dc:creator>Soo-Ji Baek</dc:creator>
-      <dc:creator>Heeyoun Park</dc:creator>
-      <dc:creator>Thomas J McHugh</dc:creator>
-      <dc:creator>Yukio Yamamoto</dc:creator>
-      <dc:creator>Keiko Tanaka-Yamamoto</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Cerebellar induced VTA plasticity underlies chronic stress-induced depression-like behaviors</dc:title>
-      <dc:identifier>pmid:43231575</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118520</dc:identifier>
-    </item>
-    <item>
-      <title>ATG2A interacts with RAB1A and ARFGAP1 positive membranes during autophagosome biogenesis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43231503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Elife&lt;/b&gt;. 2026 Dec 23;14:RP107316. doi: 10.7554/eLife.107316.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Autophagosomes form from seed membranes that expand through bulk-lipid transport via the bridge-like lipid transporter ATG2. The origins of the seed membranes and their relationship to the lipid transport machinery are poorly understood. Using proximity labeling and a variety of fluorescence microscopy techniques, we show that human ATG2A localizes to extra-Golgi ARFGAP1 puncta during autophagosome biogenesis. ARFGAP1 itself is dispensable during macroautophagy, but among other proteins associated with these membranes, we find that RAB1 is essential. ATG2A co-immunoprecipitates strongly, albeit indirectly, with RAB1A, and siRNA-mediated depletion of RAB1A/B blocks autophagy downstream of LC3B lipidation, similar to ATG2A depletion. Further, when either autophagosome formation or the early secretory pathway is perturbed, ARFGAP1 and RAB1A accumulate at ectopic locations with autophagic machinery. Our results indicate that ATG2A engages a RAB1A complex on select early secretory membranes in support of autophagosome biogenesis.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43231503/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20261223192612&amp;v=2.20.2"&gt;43231503&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.7554/eLife.107316&gt;10.7554/eLife.107316&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43231503</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Devin M Fuller</dc:creator>
-      <dc:creator>Yumei Wu</dc:creator>
-      <dc:creator>Florian Schueder</dc:creator>
-      <dc:creator>Burha Rasool</dc:creator>
-      <dc:creator>Shanta Nag</dc:creator>
-      <dc:creator>Justin L Korfhage</dc:creator>
-      <dc:creator>Rolando Garcia-Milian</dc:creator>
-      <dc:creator>Katerina D Melnyk</dc:creator>
-      <dc:creator>Joerg Bewersdorf</dc:creator>
-      <dc:creator>Pietro De Camilli</dc:creator>
-      <dc:creator>Thomas J Melia</dc:creator>
-      <dc:date>2026-12-23</dc:date>
-      <dc:source>eLife</dc:source>
-      <dc:title>ATG2A interacts with RAB1A and ARFGAP1 positive membranes during autophagosome biogenesis</dc:title>
-      <dc:identifier>pmid:43231503</dc:identifier>
-      <dc:identifier>doi:10.7554/eLife.107316</dc:identifier>
+      <dc:source>Communications biology</dc:source>
+      <dc:title>Cross-platform Bayesian deconvolution of MeDIP-seq reveals tissue-specific and cancer-associated methylation signatures</dc:title>
+      <dc:identifier>pmid:43234957</dc:identifier>
+      <dc:identifier>doi:10.1038/s42003-026-10935-0</dc:identifier>
     </item>
   </channel>
 </rss>
