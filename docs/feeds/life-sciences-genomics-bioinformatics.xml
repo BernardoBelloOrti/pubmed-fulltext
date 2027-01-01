@@ -2,298 +2,384 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_campaign=pubmed-2&amp;ff=20270101075314&amp;utm_source=Other&amp;utm_medium=rss&amp;fc=20260827042103</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20270101171821&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_campaign=pubmed-2</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;utm_campaign=pubmed-2&amp;ff=20270101075314&amp;utm_source=Other&amp;utm_medium=rss&amp;fc=20260827042103" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20270101171821&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_campaign=pubmed-2" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:53:14 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:18:22 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262576/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015048. doi: 10.1371/journal.pcbi.1015048. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Malaria claims approximately 500,000 lives each year, and insecticide-treated nets (ITNs), which kill mosquitoes that transmit the disease, remain the most effective intervention. However, resistance to pyrethroids, the primary insecticide class used in ITNs, has risen dramatically in Africa, making it difficult to assess the current public health impact of pyrethroid-ITNs. Past work has modelled the relation between pyrethroid susceptibility measured in discriminating-dose susceptibility bioassays and ITN effectiveness in experimental hut trials. Here, we introduce a new predictive approach that accounts for heterogeneity in insecticide resistance within wild mosquito populations, for example, due to genetic variability, by incorporating data from newly recommended intensity-dose susceptibility bioassays. We fit our mathematical model to a comprehensive data set that combines discriminating dose bioassays from all over Africa, intensity dose bioassays from Burkina Faso, and concurrent experimental hut trials. Our analysis estimates location- and insecticide-specific variation in resistance heterogeneity in Burkina Faso and quantifies differences in insecticide exposure in bioassays and experimental huts. By providing a mechanistic understanding of these experimental data, our approach could be integrated into malaria transmission models to account for the public health impact of insecticide resistance detected by surveillance programmes.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262576/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262576&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932278/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932278&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015048&gt;10.1371/journal.pcbi.1015048&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262576</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Adrian Denz</dc:creator>
-      <dc:creator>Mara D Kont</dc:creator>
-      <dc:creator>Antoine Sanou</dc:creator>
-      <dc:creator>Thomas S Churcher</dc:creator>
-      <dc:creator>Ben Lambert</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa</dc:title>
-      <dc:identifier>pmid:43262576</dc:identifier>
-      <dc:identifier>pmc:PMC13932278</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015048</dc:identifier>
+      <title>Item status determines attractive and repulsive serial dependence</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265210/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118498. doi: 10.1016/j.isci.2026.118498. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The contents of working memory (WM) interact with each other, leading to inter-item biases such as repulsive and attractive serial dependence. To identify the determinants of these biases, we examined how they are affected by dynamic changes in item status in WM. In four experiments with 116 healthy participants, we manipulated the status of a preceding item using retro-cues. Still task-relevant items repelled subsequent items, and this repulsion increased with shorter temporal separation, suggesting contributions of memory-based individualization and sensory adaptation. Task-irrelevant items attracted subsequent items, either after enough time had passed or when they had previously served as action targets, indicating both bottom-up and top-down sources of attraction. Item status organizes seemingly contradictory serial biases. These results suggest a unified account of how WM balances differentiation and stability: relevance promotes repulsion to minimize interference, while loss of relevance and prior use promote attraction to maintain perceptual or decisional continuity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265210/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265210&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931839/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931839&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118498&gt;10.1016/j.isci.2026.118498&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265210</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Saskia Fohs</dc:creator>
+      <dc:creator>Cora Fischer</dc:creator>
+      <dc:creator>Jochen Kaiser</dc:creator>
+      <dc:creator>Christoph Bledowski</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Item status determines attractive and repulsive serial dependence</dc:title>
+      <dc:identifier>pmid:43265210</dc:identifier>
+      <dc:identifier>pmc:PMC13931839</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118498</dc:identifier>
     </item>
     <item>
-      <title>Spatiotemporal dynamics of protein recruitment during cell wound repair</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262561/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Genet&lt;/b&gt;. 2026 Dec 31;22(12):e1012407. doi: 10.1371/journal.pgen.1012407. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Injuries to individual cells happen frequently as a result of physiological and environmental stresses during their normal daily functions that can lead to a ruptured cell cortex (plasma membrane and underlying cortical cytoskeleton). The capacity of cells to rapidly repair general daily injuries, as well as ones resulting from trauma, infection, or diseases/cancer, is essential for their survival. While we know the general cell biological outline of the highly-conserved physiological events taking place during cell wound repair, our knowledge of the molecular mechanisms governing the repair process is still fairly limited, due in large part to the lack of information regarding the molecules, machineries, and pathways involved. Here, we performed a genetic screen of 1322 fluorescent-tagged proteins to identify cell wound repair components that are recruited upon laser wounding or whose expression is lost and/or altered upon laser wounding using a Drosophila cell wound model. We identified 129 proteins that are recruited to wounds during the cell repair process through high resolution spatio-temporal expression analyses of these gene fusions in conjunction with a fluorescent actin reporter. Strikingly, we find that many members of the Rab family GTPases are recruited to wounds where, in addition to their well-known roles in intracellular membrane trafficking, they are affecting actin cytoskeletal organization and dynamics during the repair process. These studies are allowing us to define the earliest acting proteins, as well as those required at specific steps in the repair process based on their recruitment patterns and the precise timing of their recruitment to wounds. Thus, our imaging-based screen is providing us with a global view of the repair processes, as well as a large number of genes/gene families that provide new entry points for examining specific steps in the cell wound repair process.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262561/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262561&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932247/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932247&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pgen.1012407&gt;10.1371/journal.pgen.1012407&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262561</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Mitsutoshi Nakamura</dc:creator>
-      <dc:creator>Justin Hui</dc:creator>
-      <dc:creator>Jeffrey M Verboon</dc:creator>
-      <dc:creator>Susan M Parkhurst</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS genetics</dc:source>
-      <dc:title>Spatiotemporal dynamics of protein recruitment during cell wound repair</dc:title>
-      <dc:identifier>pmid:43262561</dc:identifier>
-      <dc:identifier>pmc:PMC13932247</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pgen.1012407</dc:identifier>
+      <title>Identification of a region within the 5' UTR of interleukin-2 mRNA offers a promising strategy for drug development for autoimmune disorders</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265207/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118564. doi: 10.1016/j.isci.2026.118564. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Targeting mRNA offers novel therapeutic opportunities by indirect modulation of pathological proteins. RNAs adopt defined three-dimensional structures, which are essential for regulating the mRNA biological functions. Through integrated computational analyses, chemical probing, and pull-down approaches, we identified a three-way junction (3WJ) within the 5' untranslated region of interleukin-2 (IL-2) mRNA-a clinically validated target in oncology and inflammation. We confirmed that the 3WJ structure plays a regulatory role in IL-2 translation, harbors a cryptic splice site, and contains motifs specifically recognized by zinc finger Ran-binding domain-containing protein 2. These findings identify a previously uncharacterized, functional, and structurally stable region within the IL-2 mRNA and establish a foundation for rational design and development of small-molecule modulators of IL-2 protein expression, providing a novel therapeutic route for IL-2 dysregulation-related diseases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265207/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265207&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931845/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931845&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118564&gt;10.1016/j.isci.2026.118564&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265207</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Martyna Nowacka</dc:creator>
+      <dc:creator>Julita Nowicka</dc:creator>
+      <dc:creator>Joanna Grochowska</dc:creator>
+      <dc:creator>Magdalena Kulma</dc:creator>
+      <dc:creator>Agnieszka Belczyk-Ciesielska</dc:creator>
+      <dc:creator>Katarzyna M Gluchowska</dc:creator>
+      <dc:creator>Krzysztofa Odrzywol</dc:creator>
+      <dc:creator>Agnieszka Zagozdzon</dc:creator>
+      <dc:creator>Tomasz K Wirecki</dc:creator>
+      <dc:creator>Chandran Nithin</dc:creator>
+      <dc:creator>Bartlomiej Surpeta</dc:creator>
+      <dc:creator>Xiaobing Zhang</dc:creator>
+      <dc:creator>Jiannan Zhao</dc:creator>
+      <dc:creator>Wojciech Czestkowski</dc:creator>
+      <dc:creator>Sylwia Olejniczak</dc:creator>
+      <dc:creator>Lukasz Joachimiak</dc:creator>
+      <dc:creator>Bartlomiej Hofman</dc:creator>
+      <dc:creator>Joanna Sztuba-Solinska</dc:creator>
+      <dc:creator>Katarzyna Drzewicka</dc:creator>
+      <dc:creator>Angelika Muchowicz</dc:creator>
+      <dc:creator>Michael T Wolfinger</dc:creator>
+      <dc:creator>Roman Blaszczyk</dc:creator>
+      <dc:creator>Irina Tuszynska</dc:creator>
+      <dc:creator>Janusz M Bujnicki</dc:creator>
+      <dc:creator>Zbigniew Zaslona</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Identification of a region within the 5' UTR of interleukin-2 mRNA offers a promising strategy for drug development for autoimmune disorders</dc:title>
+      <dc:identifier>pmid:43265207</dc:identifier>
+      <dc:identifier>pmc:PMC13931845</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118564</dc:identifier>
     </item>
     <item>
-      <title>Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262552/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015043. doi: 10.1371/journal.pcbi.1015043. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Synovial fibrosis contributes to pain and stiffness in knee osteoarthritis. Cross-sectional abundance alone cannot indicate which fibroblast state warrants experimental priority. We asked whether inherited disease risk can prioritize fibroblast states across public single-cell datasets. Our protocol tests gene-architecture-adjusted heritability enrichment across independent atlases and genome-wide association studies alongside prevalence, spatial, temporal and perturbation data. Applied to knee osteoarthritis, it prioritized a PRG4 + SOX5 + ITGB8 + PCSK6 + state, called the activator state as a working label. Among 13 discovery states it ranked first for FinnGen knee-osteoarthritis heritability, exploratory P = 0.010, within-atlas FDR = 0.14. That single-cluster estimate attenuated under gene-length and gene-density matching. Across 27 core readout-by-atlas-by-study tests and 140 primary and conditional tests in total, no continuous readout survived study-wide multiplicity correction. Exploratory enrichment persisted in two independent atlases through length-neutral family or cluster-free program readouts, P = 0.008 to 0.027, while single-cluster readouts were null. In discrete competitive gene-set tests adjusted for gene length, SNP density, fibroblast expression and metabolic genetics, a 230-gene intersection shared by both independent atlases remained enriched. It reached P = 0.020 in FinnGen and P = 0.046 in Boer 2021. Comparable type-2 diabetes enrichment in one independent atlas leaves disease specificity open and compatible with a broader fibroblast activation or metabolic program. Anchor co-expression was 3.5-fold higher across 17 diseased than 14 control donors and 3.7-fold higher in osteoarthritic than healthy knees within one study. Co-expression inference nominated elevated FN1, FGF10 and class-3 semaphorin signalling toward POSTN+ myofibroblasts. Across ten hip spatial sections, density adjustment removed overall activator-myofibroblast co-localization and placed the state in the PRG4 + lining, leaving stage-dependent differences preliminary. These functional, spatial and trajectory findings are correlative and do not establish causality, temporal order or necessity, defining a reproducible candidate for experimental testing.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262552/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262552&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932280/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932280&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015043&gt;10.1371/journal.pcbi.1015043&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262552</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Xinyu Wang</dc:creator>
-      <dc:creator>Dacheng Liu</dc:creator>
-      <dc:creator>Jiaxuan Li</dc:creator>
-      <dc:creator>Xiangru Qi</dc:creator>
-      <dc:creator>Yuanming Ouyang</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis</dc:title>
-      <dc:identifier>pmid:43262552</dc:identifier>
-      <dc:identifier>pmc:PMC13932280</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015043</dc:identifier>
+      <title>Genetic regulators of neuronal survival across metabolic environments</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265195/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118532. doi: 10.1016/j.isci.2026.118532. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cellular energy metabolism and oxygen availability shape neuronal function and vulnerability, yet the genetic regulators of these metabolic processes in human neurons remain incompletely understood. Here, we performed CRISPR interference (CRISPRi) screens in human induced pluripotent stem cell (iPSC)-derived neurons across four distinct metabolic conditions and at three physiologically relevant oxygen tensions. This combinatorial approach enabled systematic interrogation of gene-environment interactions that govern neuronal metabolic adaptation. We identified genes-including genes associated with Leigh syndrome and autism spectrum disorder-whose importance for cell survival is highly sensitive to environmental context, revealing potential mechanisms underlying metabolic specification and selective neuronal vulnerability in neurological disorders. Our screens also uncovered regulators of neuronal glycolysis, including &lt;i&gt;KIAA1429&lt;/i&gt; and &lt;i&gt;MAPT&lt;/i&gt;, among others, which are previously uncharacterized modulators of neuronal glucose utilization and metabolic flexibility. Our work nominates candidate metabolic interventions and gene targets for enhancing neuronal resilience under hypoxic or nutrient-limited conditions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265195/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265195&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931849/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931849&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118532&gt;10.1016/j.isci.2026.118532&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265195</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Neal K Bennett</dc:creator>
+      <dc:creator>Yanilka Soto-Muniz</dc:creator>
+      <dc:creator>Jonathan X Meng</dc:creator>
+      <dc:creator>Megan Lee</dc:creator>
+      <dc:creator>Joyce Yang</dc:creator>
+      <dc:creator>Will R Flanigan</dc:creator>
+      <dc:creator>Alexander R Pico</dc:creator>
+      <dc:creator>Isha H Jain</dc:creator>
+      <dc:creator>Ken Nakamura</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Genetic regulators of neuronal survival across metabolic environments</dc:title>
+      <dc:identifier>pmid:43265195</dc:identifier>
+      <dc:identifier>pmc:PMC13931849</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118532</dc:identifier>
     </item>
     <item>
-      <title>CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262545/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1014988. doi: 10.1371/journal.pcbi.1014988. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data. To address this, we propose CancerText, a multimodal hypergraph-enhanced framework for cancer subtype prediction via semantic representation learning, which integrates mRNA, miRNA, DNA methylation, and copy number variation into a unified representation. Omics features are encoded as contextualized textual sequences to enable the modeling of cross-modal dependencies, while patient-specific graphs and hypergraphs are simultaneously constructed to model both pairwise relationships and higher-order correlations. Specifically, the hypergraph framework is further equipped with an adaptive gating mechanism to weight multimodal contributions dynamically. Extensive experiments on breast cancer benchmarks demonstrate that CancerText outperforms the evaluated state-of-the-art methods, notably achieving a 12.44% relative improvement in Macro F1 score for four-class subtyping while maintaining stable performance across multiple evaluation metrics, even in challenging binary tasks involving highly similar subtypes. These results highlight the robustness and effectiveness of CancerText in capturing complex molecular heterogeneity for reliable cancer subtyping.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262545/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262545&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932288/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932288&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1014988&gt;10.1371/journal.pcbi.1014988&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262545</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Taixing Qiu</dc:creator>
-      <dc:creator>Senyu Tang</dc:creator>
-      <dc:creator>Jiaqi Deng</dc:creator>
-      <dc:creator>Jijun Tang</dc:creator>
-      <dc:creator>Xiaoyi Liu</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning</dc:title>
-      <dc:identifier>pmid:43262545</dc:identifier>
-      <dc:identifier>pmc:PMC13932288</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1014988</dc:identifier>
+      <title>Targeting CBL ubiquitin ligase activation to downregulate tyrosine kinases</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265190/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118468. doi: 10.1016/j.isci.2026.118468. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The CBL E3 ubiquitin ligase is a critical regulator of tyrosine kinase (TK) signaling. CBL is activated by tyrosine phosphorylation, relieving autoinhibition, to facilitate substrate ubiquitination and degradation. Binding of the Src like adapter protein-2 (SLAP2) can also activate autoinhibited CBL. Using an engineered mutant, termed RE CBL, that mimics SLAP2-mediated activation, we investigated the signaling effects of promoting CBL activity. MiniTurboID interactomes of wild-type and RE CBL showed extensive and overlapping interaction networks, with a subset of proteins enriched with RE CBL, including the known substrate epidermal growth factor receptor (EGFR). Consistent with these observations, RE CBL more efficiently promoted EGFR internalization and downstream signaling attenuation compared to wild-type. In hematopoietic cells, RE CBL reduced Src-family kinase Lyn activation and decreased cytokine sensitivity. We subsequently employed a small-molecule screen and identified structurally related CBL-activating compounds. Together, these findings provide foundational support for targeting CBL activity to downregulate TKs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265190/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265190&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931844/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931844&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118468&gt;10.1016/j.isci.2026.118468&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265190</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Andrea J Tench</dc:creator>
+      <dc:creator>Claire E Martin</dc:creator>
+      <dc:creator>Craig D Simpson</dc:creator>
+      <dc:creator>Leanne E Wybenga-Groot</dc:creator>
+      <dc:creator>Diane Ly</dc:creator>
+      <dc:creator>Christopher Fladd</dc:creator>
+      <dc:creator>Melissa H Elgie</dc:creator>
+      <dc:creator>Syed F Ahmed</dc:creator>
+      <dc:creator>Roger Belizaire</dc:creator>
+      <dc:creator>Danny T Huang</dc:creator>
+      <dc:creator>Anne-Claude Gingras</dc:creator>
+      <dc:creator>C Jane McGlade</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Targeting CBL ubiquitin ligase activation to downregulate tyrosine kinases</dc:title>
+      <dc:identifier>pmid:43265190</dc:identifier>
+      <dc:identifier>pmc:PMC13931844</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118468</dc:identifier>
     </item>
     <item>
-      <title>circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262539/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015042. doi: 10.1371/journal.pcbi.1015042. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Internal ribosome entry sites (IRESs) are key elements for cap-independent translation of circular RNAs (circRNAs), which can also be initiated through N6-methyladenosine (m6A)-mediated mechanisms. However, position-wise localization of IRES elements remains a major computational challenge. Most existing IRES predictors perform fragment-level classification and do not produce prediction profiles at nucleotide resolution. To address this limitation, we present circIRESMap, a deep learning framework for nucleotide-resolution IRES prediction in circRNAs. The model integrates one-dimensional convolutional feature extraction with a dual-branch architecture. One branch uses a distance-aware multi-scale retention module to model local positional relationships, while the other branch uses a bidirectional gated recurrent unit to capture broader sequential context. To mitigate severe class imbalance, a partition-based ensemble strategy is adopted. Nucleotide-wise probabilities are further converted into continuous candidate IRES regions by circular Gaussian smoothing and dual-threshold hysteresis binarization. Evaluation on independent test sets demonstrates that the proposed framework produces nucleotide-resolution prediction profiles and candidate IRES regions that are consistent with curated annotations, and may support downstream experimental investigation of circRNA translation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262539/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262539&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932242/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932242&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015042&gt;10.1371/journal.pcbi.1015042&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262539</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zheng Wang</dc:creator>
-      <dc:creator>Lian Liu</dc:creator>
-      <dc:creator>Xiujuan Lei</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs</dc:title>
-      <dc:identifier>pmid:43262539</dc:identifier>
-      <dc:identifier>pmc:PMC13932242</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015042</dc:identifier>
+      <title>Ciliopathy interacts with neonatal anesthesia to cause caspase-dependent motor deficits without neuronal loss</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265189/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118574. doi: 10.1016/j.isci.2026.118574. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Children with congenital heart disease (CHD) frequently harbor mutations in cilia-related genes and undergo early anesthetic exposure, yet gene-environment interactions in this context remain unclear. Using a forebrain-specific &lt;i&gt;Ift88&lt;/i&gt; knockout mouse model, we show that a single neonatal dose of ketamine induces sublethal caspase-3 activation in deep-layer neurons of the motor cortex. This response is followed by long-term fine motor skill deficits and reduced apical dendritic spine density, without detectable neuronal loss. Transient pharmacological caspase inhibition during the neonatal period restores baseline spine density and motor performance, supporting a caspase-dependent contribution to these outcomes in this model. These findings in mice suggest that impaired neuronal ciliary function may increase vulnerability to developmental anesthetic exposure and may be relevant to ciliopathy-associated conditions, including those with CHD.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265189/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265189&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931847/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931847&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118574&gt;10.1016/j.isci.2026.118574&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265189</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Nemanja Sarić</dc:creator>
+      <dc:creator>Zeynep Atak</dc:creator>
+      <dc:creator>Courtni Foster Sade</dc:creator>
+      <dc:creator>Iman Mansoor</dc:creator>
+      <dc:creator>Nikita Reddy</dc:creator>
+      <dc:creator>Gabrielle Bell</dc:creator>
+      <dc:creator>Christina Tolete</dc:creator>
+      <dc:creator>May T Rajtboriraks</dc:creator>
+      <dc:creator>Kazue Hashimoto-Torii</dc:creator>
+      <dc:creator>Vesna Jevtović-Todorović</dc:creator>
+      <dc:creator>Tarik F Haydar</dc:creator>
+      <dc:creator>Nobuyuki Ishibashi</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Ciliopathy interacts with neonatal anesthesia to cause caspase-dependent motor deficits without neuronal loss</dc:title>
+      <dc:identifier>pmid:43265189</dc:identifier>
+      <dc:identifier>pmc:PMC13931847</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118574</dc:identifier>
     </item>
     <item>
-      <title>Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262488/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015045. doi: 10.1371/journal.pcbi.1015045. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Occipitotemporal cortex (OTC) contains multiple regions that respond preferentially to the same category. Yet, regions selective for the same category may differ in their functional profile depending on their cortical location. Prior work suggests these functionally similar areas may serve different computational roles, motivating a systematic comparison of their broader response profiles beyond their shared category preference. Here, we collected densely sampled fMRI data from three participants scanned across six sessions, and combine image-level analyses with artificial neural network (ANN)-based encoding models to characterize the functional profiles of body-, hand-, and tool-selective areas in ventral and lateral OTC. Category-specific encoding models accurately predicted held-out images within the fMRI stimulus set, and generated predictions for millions of novel images. The highest-ranked images confirmed each region's expected category preference. Critically, direct comparison between models of regions selective for the same category revealed systematic differences associated with their cortical location (lateral vs. ventral OTC) or hemispheric lateralization (left vs. right), consistent with previously reported functional distinctions. Specifically, the lateral OTC tool model was tuned to canonical tools and handheld manipulable objects, whereas its ventral counterpart showed broader tuning to inanimate objects. Similarly, the left lateral OTC hand model showed relatively stronger predicted responses to end-effector objects whereas the right lateral OTC hand model favoured whole-bodies. These findings show that areas sharing the same functional label (e.g., "hand selective") can differ in their relative category preference, and that ANN-based encoding models can characterize those differences at a scale unobtainable with conventional designs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262488/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262488&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932227/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932227&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015045&gt;10.1371/journal.pcbi.1015045&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262488</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Davide Cortinovis</dc:creator>
-      <dc:creator>Martin N Hebart</dc:creator>
-      <dc:creator>Stefania Bracci</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models</dc:title>
-      <dc:identifier>pmid:43262488</dc:identifier>
-      <dc:identifier>pmc:PMC13932227</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015045</dc:identifier>
+      <title>Reciprocal interaction enhances spontaneous gaze coordination, shared decisions, and confidence under uncertainty</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118500. doi: 10.1016/j.isci.2026.118500. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Human cognition emerges through social interaction, yet cognitive science has typically examined it in isolation, overlooking how reciprocity may catalyze fundamental processes such as decision-making and confidence. This raises a question: Is interaction necessary to shape individual cognition, or is the belief in it sufficient? To address this, we devised a two-person psychophysiology setup where pairs sat face-to-face, viewing identical stimuli and each other's gaze, allowing for the real-time, reciprocal exchange of gaze cues. Participants performed a perceptual decision-making task independently while gaze-based reciprocity was covertly manipulated by intermittently replacing live gaze with pre-recorded video clips. Reciprocal interaction increased the temporal cross-correlation between partners' gaze behavior, their likelihood of selecting the same stimulus, and their individual confidence ratings. Our findings suggest that behavioral reciprocity generates spontaneous interpersonal attunement across multiple levels, supporting the view that human cognition is not merely social by context but co-constituted in and through social interaction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265166&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931793/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931793&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118500&gt;10.1016/j.isci.2026.118500&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265166</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Dimitris Bolis</dc:creator>
+      <dc:creator>Takahiko Koike</dc:creator>
+      <dc:creator>Juha M Lahnakoski</dc:creator>
+      <dc:creator>Julia Folz</dc:creator>
+      <dc:creator>Michael V Lombardo</dc:creator>
+      <dc:creator>Norihiro Sadato</dc:creator>
+      <dc:creator>Leonhard Schilbach</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Reciprocal interaction enhances spontaneous gaze coordination, shared decisions, and confidence under uncertainty</dc:title>
+      <dc:identifier>pmid:43265166</dc:identifier>
+      <dc:identifier>pmc:PMC13931793</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118500</dc:identifier>
     </item>
     <item>
-      <title>Metabolites form a globally connected chemical network across protein families</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262473/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015037. doi: 10.1371/journal.pcbi.1015037. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;Shared metabolite binding could connect otherwise unrelated protein families across the structural record. Mapping 989,058 BioLiP2 sites to ECOD groups showed that a prespecified 40-member ancient-reference set connects all 6,798 associated ECOD F-groups, while the complete ligand network places 9,787 of 9,833 qualifying F-groups in one giant component. After stringent filtering, 32 ancient-reference metabolites connected 3,135 families and exhibited 29.35-fold greater mean breadth than the non-ancient comparison set. This enrichment persisted in controls for structural sampling and molecular size and in a post-2020 split of protein structures. Degree-preserving null models also produced near-complete connectivity, indicating that global reach follows readily from the observed degree distributions. Sampling-matched non-ancient sets sometimes achieved comparable aggregate coverage. Targeted removal of eight ancient-referenced metabolites reduced the giant component to 49.4% of its initial family count. The result identifies extensive, selective chemical reuse and candidate Entabolons (metabolically coupled proteins) for experimental tests, without establishing evolutionary age as its cause or coordinated behavior in a cell.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262473/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262473&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932108/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932108&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015037&gt;10.1371/journal.pcbi.1015037&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262473</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Jeffrey Skolnick</dc:creator>
-      <dc:creator>Bharath Srinivasan</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Metabolites form a globally connected chemical network across protein families</dc:title>
-      <dc:identifier>pmid:43262473</dc:identifier>
-      <dc:identifier>pmc:PMC13932108</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015037</dc:identifier>
+      <title>COVID-19 convalescent patient plasmas induce endothelial cell injury via the lectin complement pathway: &lt;em&gt;in vitro&lt;/em&gt; data and clinical correlations</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118542. doi: 10.1016/j.isci.2026.118542. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The pathophysiology driving "long COVID"--SARS-CoV-2-infected individuals suffering multi-organ dysfunction and fatigue post-acute COVID-19--is unclear. We examined the impact of narsoplimab, a lectin complement pathway MASP-2 inhibitor, on COVID-19 convalescent patient plasma-driven microvascular endothelial cell (MVEC) injury &lt;i&gt;in vitro&lt;/i&gt;, assessing caspase 8, an activation/apoptosis enzyme associated with COVID-19 pathology &lt;i&gt;in vivo&lt;/i&gt;; patient plasma proteomics; and MASP-2 lung expression. Plasma MASP-2 was 12.5-fold higher and MASP-2 lung deposition greater in long COVID versus severe acute COVID-19. Narsoplimab suppression of caspase 8 correlated with modulation of MVEC survival, cytokine signaling, and oxidative phosphorylation pathways, assessed by RNAseq. Six of the top 20 transcripts upregulated by narsoplimab matched those modulated by narsoplimab in MVEC exposed to plasmas of patients with hematopoietic stem cell transplant-associated thrombotic microangiopathy, for which narsoplimab is FDA-approved. These data, in the context of a clinical trial of narsoplimab in acute COVID-19, recommend exploration of lectin pathway inhibition in long COVID.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265160&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931795/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931795&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118542&gt;10.1016/j.isci.2026.118542&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265160</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Sonia Elhadad</dc:creator>
+      <dc:creator>David Price</dc:creator>
+      <dc:creator>David Redmond</dc:creator>
+      <dc:creator>Adrian Tan</dc:creator>
+      <dc:creator>Kumar Subramani</dc:creator>
+      <dc:creator>Steven Z Josefowicz</dc:creator>
+      <dc:creator>Chris Parkhurst</dc:creator>
+      <dc:creator>Jasimuddin Ahamed</dc:creator>
+      <dc:creator>Jeffrey Laurence</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>COVID-19 convalescent patient plasmas induce endothelial cell injury via the lectin complement pathway: &lt;em&gt;in vitro&lt;/em&gt; data and clinical correlations</dc:title>
+      <dc:identifier>pmid:43265160</dc:identifier>
+      <dc:identifier>pmc:PMC13931795</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118542</dc:identifier>
     </item>
     <item>
-      <title>Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262425/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015035. doi: 10.1371/journal.pcbi.1015035. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior. Homeostatic plasticity (HP) is a widely studied mechanism that stabilizes firing rates by adjusting synaptic strengths toward target setpoints. However, conventional formulations treat these setpoints independently across neurons and therefore do not account for the low-dimensional structure consistently observed in population activity, where a small number of latent modes captures most of the variance. Here, we introduce a population-level extension of HP in which firing-rate setpoints are constrained to lie within a shared low-dimensional subspace. As in standard HP, we remain agnostic to the biological origin of these setpoints; instead, we isolate the dynamical consequences of imposing structure on them, without additional mechanistic assumptions. Using recurrent network models, we show that this constraint is sufficient to generate low-dimensional structure in synaptic connectivity, stabilize network responses under strong input, and preserve internally generated variability under weak drive. Strikingly, the dimensionality of the setpoint subspace controls the computational regime of the network, governing a transition between irregular dynamics dominated by intrinsic fluctuations and stable dynamics capable of preserving transient stimulus-dependent ordering. This framework yields experimentally testable predictions linking connectivity structure, population dynamics, and variability suppression. Overall, low-rank HP provides a biologically motivated mechanism for regulating recurrent networks while shaping both connectivity and synaptic stability, showing that structuring homeostatic setpoints offers a route to balancing stability and flexibility in cortical circuits.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262425/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262425&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932122/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932122&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015035&gt;10.1371/journal.pcbi.1015035&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262425</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Camille Godin</dc:creator>
-      <dc:creator>Jean-Philippe Thivierge</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks</dc:title>
-      <dc:identifier>pmid:43262425</dc:identifier>
-      <dc:identifier>pmc:PMC13932122</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015035</dc:identifier>
+      <title>Infertility burden in the Western Pacific region from 1990 to 2023</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265127/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118569. doi: 10.1016/j.isci.2026.118569. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;We described infertility prevalence and disability-adjusted life-years (DALYs) among individuals aged 15-49 years across 33 Western Pacific region locations using Global Burden of Disease Study 2023 estimates. In 2023, regional age-standardized prevalence and DALY rates were 5,537.10 and 29.76 per 100,000 population, corresponding to 57.99 million affected individuals and 0.31 million DALYs. Female rate point estimates exceeded male estimates regionally, and regional age-specific estimates were highest at 35-39 years. From 1990 to 2023, location-level prevalence changes ranged from -27.73% to 65.78% and DALY changes from -27.04% to 61.38%. Cross-sectional associations with the sociodemographic index were statistically inconclusive. These descriptive estimates show substantial burden and geographic variation. Uncertainty for changes was unavailable, limiting interpretation of their direction and magnitude; the analysis does not establish causal factors, priority countries, or effective interventions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265127/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265127&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931792/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931792&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118569&gt;10.1016/j.isci.2026.118569&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265127</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Jing-Yu Xu</dc:creator>
+      <dc:creator>Jian-Xuan Sun</dc:creator>
+      <dc:creator>Qing-Xu Yao</dc:creator>
+      <dc:creator>Jun-Jie Chen</dc:creator>
+      <dc:creator>Qi-Dong Xia</dc:creator>
+      <dc:creator>Shao-Gang Wang</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Infertility burden in the Western Pacific region from 1990 to 2023</dc:title>
+      <dc:identifier>pmid:43265127</dc:identifier>
+      <dc:identifier>pmc:PMC13931792</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118569</dc:identifier>
     </item>
     <item>
-      <title>Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262411/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;PLoS Comput Biol&lt;/b&gt;. 2026 Dec 31;22(12):e1015040. doi: 10.1371/journal.pcbi.1015040. eCollection 2026 Dec.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:p1="http://pubmed.gov/pub-one"&gt;[This corrects the article DOI: 10.1371/journal.pcbi.1014557.].&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262411/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262411&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13932073/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13932073&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1371/journal.pcbi.1015040&gt;10.1371/journal.pcbi.1015040&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262411</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>PLOS Computational Biology Staff</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>PLoS computational biology</dc:source>
-      <dc:title>Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline</dc:title>
-      <dc:identifier>pmid:43262411</dc:identifier>
-      <dc:identifier>pmc:PMC13932073</dc:identifier>
-      <dc:identifier>doi:10.1371/journal.pcbi.1015040</dc:identifier>
+      <title>Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265112/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118538. doi: 10.1016/j.isci.2026.118538. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Profiling thousands of single-cell transcriptomes is routine, yet cell prioritization based on response to biological perturbations is challenging and confounded by clustering, normalization, and dimensionality reduction strategies. We developed a scoring approach independent of these obstacles that unbiasedly identifies distinct transcriptomes within a set based on gene co-expression patterns (GCP), allowing cell prioritization and feature selection for downstream analysis. Our method applied to &lt;i&gt;Dictyostelium discoideum&lt;/i&gt; reveals a metabolic shift that marks the transition between the amoeboid and aggregated states of this model organism.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265112/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265112&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931681/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931681&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118538&gt;10.1016/j.isci.2026.118538&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265112</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Ruizhe Chen</dc:creator>
+      <dc:creator>Yu-Che Chung</dc:creator>
+      <dc:creator>Beth Kelly</dc:creator>
+      <dc:creator>Hannah Moore</dc:creator>
+      <dc:creator>Sanjib Basu</dc:creator>
+      <dc:creator>Dmitrijs Lvovs</dc:creator>
+      <dc:creator>Paul Gueguen</dc:creator>
+      <dc:creator>David E Sanin</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts</dc:title>
+      <dc:identifier>pmid:43265112</dc:identifier>
+      <dc:identifier>pmc:PMC13931681</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118538</dc:identifier>
     </item>
     <item>
-      <title>Immune response to heterologous insulin requires MFSD12-dependent GILT catalytic activity</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262366/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 31;46(1):118573. doi: 10.1016/j.celrep.2026.118573. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Gamma-interferon inducible lysosomal thiol-reductase (GILT) is a unique lysosomal thiol-reductase that can catalyze disulfide bond reduction in acidic environments and facilitate epitope generation from disulfide bond-containing protein antigens. We demonstrate that GILT function is essential for the murine CD4&lt;sup&gt;+&lt;/sup&gt; T cell, germinal center (GC), and antibody immune responses to heterologous insulin. In GILT-deficient mice, antigen-specific CD4&lt;sup&gt;+&lt;/sup&gt; T follicular helper cell and GC B cell proliferation are impaired due to a failure in presentation of the immunodominant insulin A1-14 epitope. This observation is used to investigate the previously unknown mechanism through which GILT reducing activity is regenerated after each catalytic cycle. Disruption of lysosomal cysteine import by knocking out the cysteine transporter MFSD12 completely disrupts processing and presentation of the GILT-dependent insulin A1-14 epitope. Our findings indicate that MFSD12 is essential for GILT activity and that cysteine imported from the cytoplasm is the primary driver of reducing activity in lysosomal compartments.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262366/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262366&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118573&gt;10.1016/j.celrep.2026.118573&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262366</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zemin Zhou</dc:creator>
-      <dc:creator>Xiao He</dc:creator>
-      <dc:creator>Xiaomin Wang</dc:creator>
-      <dc:creator>Eduardo Reyes-Vargas</dc:creator>
-      <dc:creator>Paul A Roche</dc:creator>
-      <dc:creator>Brian D Evavold</dc:creator>
-      <dc:creator>Peter E Jensen</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Immune response to heterologous insulin requires MFSD12-dependent GILT catalytic activity</dc:title>
-      <dc:identifier>pmid:43262366</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118573</dc:identifier>
+      <title>A novel syndromic inborn error of immunity associated with RasGTPase-activating protein RASAL3</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265070/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118485. doi: 10.1016/j.isci.2026.118485. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Small GTPase proteins and their associated regulatory factors are essential for immune development and function. We identified biallelic compound heterozygous &lt;i&gt;RASAL3&lt;/i&gt; variants in a sibling pair presenting with features of inborn errors of immunity (IEI) and neurological abnormalities. &lt;i&gt;RASAL3&lt;/i&gt; encodes RAS protein activator like 3, a member of the RasGTPase-activating protein family. Immunophenotyping revealed low T-cells, B-cells, and restricted T cell repertoire generation, while protein analysis demonstrated complete loss of RASAL3 expression. Initial &lt;i&gt;in vitro&lt;/i&gt; studies identified RASAL3 binding to DOCK2 and RAC2. Given their role in cell cytoskeletal dynamics, we evaluated T cell and neutrophil polarization, transmigration, and motility. RASAL3-deficient patient cells and RASAL3 knockdown cells demonstrated elevated constitutive cell polarization and spontaneous migration. Consistent with deregulated RAC2 activity, neutrophils exhibited an exaggerated oxidative burst response and increased sensitivity to the induction of NETosis. Together, we show that RASAL3 deficiency presents as a novel syndromic IEI, with innate and adaptive immune defects coupled to neurological abnormalities.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265070/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265070&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931570/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931570&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118485&gt;10.1016/j.isci.2026.118485&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265070</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Akira Shiraishi</dc:creator>
+      <dc:creator>Michelle Maxson</dc:creator>
+      <dc:creator>Nigel Sharfe</dc:creator>
+      <dc:creator>Abdulrahman Al Ghamdi</dc:creator>
+      <dc:creator>Azhar Al Shaqaq</dc:creator>
+      <dc:creator>Bhooma Thiruvahindrapuram</dc:creator>
+      <dc:creator>Zakia Dahi</dc:creator>
+      <dc:creator>Roumiana Alexandrova</dc:creator>
+      <dc:creator>Tehmina Masud</dc:creator>
+      <dc:creator>Tammy T Y Lau</dc:creator>
+      <dc:creator>Harjit Dadi</dc:creator>
+      <dc:creator>Linda Vong</dc:creator>
+      <dc:creator>Daniele Merico</dc:creator>
+      <dc:creator>Sergio Grinstein</dc:creator>
+      <dc:creator>Chaim M Roifman</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>A novel syndromic inborn error of immunity associated with RasGTPase-activating protein RASAL3</dc:title>
+      <dc:identifier>pmid:43265070</dc:identifier>
+      <dc:identifier>pmc:PMC13931570</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118485</dc:identifier>
     </item>
     <item>
-      <title>Dopamine in the ventral and tail of striatum supports global and local evaluation in reward-threat conflict</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262365/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 31;46(1):118561. doi: 10.1016/j.celrep.2026.118561. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Survival requires balancing reward seeking and threat avoidance, and imbalance causes maladaptive behaviors such as phobias and anxiety. Dopamine facilitates both reward- and threat-driven behaviors, yet how distinct dopamine systems coordinate to support appropriate decisions under reward-threat conflict remains unclear. Using a naturalistic foraging paradigm under threat in mice, we found that ablation of ventral striatum (VS)-projecting dopamine neurons impaired threat avoidance, paralleling effects of ablation of tail of the striatum (TS)-projecting dopamine neurons. However, activity of dopamine axons in VS tracked the animal's radial velocity toward the current goal (reward or shelter), consistent with a temporal-difference error of context-dependent spatial value, while activity in TS tracked proximity and orientation to the threat, reflecting immediate sensory experience. Taken together, VS- and TS-projecting dopamine neurons take different strategies to perform the moment-by-moment evaluation critical for threat avoidance, supporting global and local decisions, respectively.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262365/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262365&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118561&gt;10.1016/j.celrep.2026.118561&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262365</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Isobel Green</dc:creator>
-      <dc:creator>Eshaan S Iyer</dc:creator>
-      <dc:creator>Audrey Kang</dc:creator>
-      <dc:creator>Naoshige Uchida</dc:creator>
-      <dc:creator>Mitsuko Watabe-Uchida</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Dopamine in the ventral and tail of striatum supports global and local evaluation in reward-threat conflict</dc:title>
-      <dc:identifier>pmid:43262365</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118561</dc:identifier>
+      <title>Multicenter validation of an AI MRI habitat model for identifying unfavorable regression before brachytherapy in bulky cervical cancer</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265062/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118503. doi: 10.1016/j.isci.2026.118503. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bulky locally advanced cervical cancers may regress incompletely or eccentrically during external beam radiotherapy, increasing brachytherapy complexity. We developed a pretreatment MRI habitat radiomics model in 464 patients from five institutions, including 101 for independent external validation. Voxel-wise local features were clustered into intratumoral habitats and compared with clinical, whole-tumor, peritumoral, and combined signatures. Unfavorable regression comprised stable or progressive disease, or eccentric partial response expected to require interstitial brachytherapy, assessed after 20-25 external beam radiotherapy fractions. The habitat signature achieved AUCs of 0.894, 0.891, and 0.855 in training, internal validation, and external validation, respectively, exceeding external AUCs of whole-tumor (0.570), peritumoral (0.626), and clinical (0.675) signatures. The combined signature added little discrimination (AUC, 0.858). Pretreatment habitat analysis may capture spatial heterogeneity relevant to residual tumor geometry and brachytherapy planning.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265062/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265062&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931580/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931580&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118503&gt;10.1016/j.isci.2026.118503&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265062</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Xiaoxian Ye</dc:creator>
+      <dc:creator>Xuhao Dai</dc:creator>
+      <dc:creator>Ning Luo</dc:creator>
+      <dc:creator>Xiaofang Li</dc:creator>
+      <dc:creator>Pengrong Lou</dc:creator>
+      <dc:creator>Jiangping Ren</dc:creator>
+      <dc:creator>Jianliang Zhou</dc:creator>
+      <dc:creator>Jiming Yang</dc:creator>
+      <dc:creator>Yingying Zhou</dc:creator>
+      <dc:creator>Yang Zhou</dc:creator>
+      <dc:creator>Peng Xie</dc:creator>
+      <dc:creator>Qian Wu</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Multicenter validation of an AI MRI habitat model for identifying unfavorable regression before brachytherapy in bulky cervical cancer</dc:title>
+      <dc:identifier>pmid:43265062</dc:identifier>
+      <dc:identifier>pmc:PMC13931580</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118503</dc:identifier>
     </item>
     <item>
-      <title>Inferred microbial antagonism and facilitation shape microbiome diversity and function across natural, agricultural, and mining soils</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262364/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 30;46(1):118586. doi: 10.1016/j.celrep.2026.118586. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Microbial interactions are prevalent but challenging to characterize in realistic microbiomes, limiting our understanding of their effects on microbiome diversity and function. Here, we inferred microbial interactions in 294 soils from 38 natural ecosystems and adjacent agricultural and mining ecosystems converted from them, using co-occurrence network inference, co-culture verification, and analyses of genetic and enzymatic potential for specific antagonisms and facilitations. We discovered that microbial interactions may profoundly affect microbiome diversity, exceeding the effects of edaphic and geo-climatic factors. Particularly, antibiotic-mediated antagonism, inferred from antibiotic-resistance genes, explained the greatest variation in diversity. Whereas antibiotic-mediated antagonism suppressed microbiome diversity and function, antagonisms mediated by type Ⅵ secretion and extracellular contractile injection systems may enhance them. Land-use change to an agroecosystem intensified microbial antagonism, likely by enriching competitive copiotrophs such as Proteobacteria with high antagonistic potential. These findings highlight the substantial and diverse roles of microbial interactions in shaping soil microbiome diversity and function.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262364/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262364&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118586&gt;10.1016/j.celrep.2026.118586&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262364</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yutao Wang</dc:creator>
-      <dc:creator>Yu-Hang Xie</dc:creator>
-      <dc:creator>Shi-Wei Feng</dc:creator>
-      <dc:creator>Hao-Ran Liang</dc:creator>
-      <dc:creator>Jia-Qi Huang</dc:creator>
-      <dc:creator>Dong-Juan Chen</dc:creator>
-      <dc:creator>Jing-Li Lu</dc:creator>
-      <dc:creator>Hang Yang</dc:creator>
-      <dc:creator>Xiao-Wen Ye</dc:creator>
-      <dc:creator>Ping Wen</dc:creator>
-      <dc:creator>Sheng-Ji Zhong</dc:creator>
-      <dc:creator>Jie-Liang Liang</dc:creator>
-      <dc:creator>Yin Zhong</dc:creator>
-      <dc:creator>Xin-Zhu Yi</dc:creator>
-      <dc:creator>Shao-Ming Gao</dc:creator>
-      <dc:creator>Wen-Sheng Shu</dc:creator>
-      <dc:creator>Jin-Tian Li</dc:creator>
-      <dc:creator>Alessio Mengoni</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Inferred microbial antagonism and facilitation shape microbiome diversity and function across natural, agricultural, and mining soils</dc:title>
-      <dc:identifier>pmid:43262364</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118586</dc:identifier>
+      <title>ratioPCR enables mechanistically corrected real-time ratio quantification in multi-template PCR</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265057/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118523. doi: 10.1016/j.isci.2026.118523. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Simultaneous amplification of multiple templates using shared primers and template-specific probes enables relative nucleic acid quantification across diverse applications, yet accurate ratio estimation remains challenging due to systematic amplification bias. Here, we introduce ratioPCR, a mechanistically grounded analytical framework for real-time, bias-corrected ratio estimation in multi-template PCR. ratioPCR quantitatively links fluorescence signal ratios to template proportions using a calibration model that accounts for amplification efficiency differences, signal imbalances, and probe cross-reactivity, and can be implemented directly on existing qPCR assays and instrumentation without modification. Using controlled input mixtures, we show that multi-template PCR exhibits systematic, ratio-dependent distortion that is resolved by ratioPCR. ratioPCR achieves accuracy approaching that of digital PCR with a fold-change resolution of 1.2, a quantification range spanning at least four orders of magnitude in template input, and a total assay time of under 3 h on standard qPCR instrumentation, without specialized chemistry or equipment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265057/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265057&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931599/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931599&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118523&gt;10.1016/j.isci.2026.118523&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265057</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Jochen Kinter</dc:creator>
+      <dc:creator>Adeline Stiefvater</dc:creator>
+      <dc:creator>Samira F Osterop</dc:creator>
+      <dc:creator>Michael Sinnreich</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>ratioPCR enables mechanistically corrected real-time ratio quantification in multi-template PCR</dc:title>
+      <dc:identifier>pmid:43265057</dc:identifier>
+      <dc:identifier>pmc:PMC13931599</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118523</dc:identifier>
     </item>
     <item>
-      <title>Plasma bacterial receptors orchestrate potent pathogen clearance in the lungs</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262363/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 31;46(1):118580. doi: 10.1016/j.celrep.2026.118580. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The lungs continuously inhale diverse bacteria, yet only a small number of bacteria cause severe pneumonia. This indicates that the lower airway possesses uneven innate immunity toward different bacteria but the precise mechanisms of this immune selectivity remain poorly defined. Here, we show that pattern-recognition receptors from the blood circulation orchestrate serotype-specific neutrophil immunity against encapsulated bacteria in the lungs. In a mouse pneumonia model, plasma capsule-binding receptors selectively bind distinct sets of capsular polysaccharides or serotypes of Streptococcus pneumoniae and Haemophilus influenzae, activate complement C3 on bacterial surfaces, and enable neutrophils to capture C3-opsonized bacteria via C3 receptors. The capsule receptors thus allow neutrophils to capture the otherwise "untouchable" bacteria. However, this innate immunity is prone to functional suppression by viral co-infection in the airway. Our findings reveal a potent but previously unrecognized mechanism of anti-bacterial immunity in the lungs, which may be leveraged for immunotherapy against drug-resistant bacteria.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262363/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262363&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118580&gt;10.1016/j.celrep.2026.118580&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262363</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Yujie Fang</dc:creator>
-      <dc:creator>Wenxia Ma</dc:creator>
-      <dc:creator>Chenyun Qian</dc:creator>
-      <dc:creator>Jiao Hu</dc:creator>
-      <dc:creator>Xianbin Tian</dc:creator>
-      <dc:creator>Xueting Huang</dc:creator>
-      <dc:creator>Wenlong Lai</dc:creator>
-      <dc:creator>Li Wu</dc:creator>
-      <dc:creator>Wenwen Zeng</dc:creator>
-      <dc:creator>Haoran An</dc:creator>
-      <dc:creator>Jing-Ren Zhang</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Plasma bacterial receptors orchestrate potent pathogen clearance in the lungs</dc:title>
-      <dc:identifier>pmid:43262363</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118580</dc:identifier>
+      <title>Toll-like receptor 9 upregulation and a promoter variant contribute to monocyte hyperresponsiveness to bacterial DNA in cirrhosis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43264820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118566. doi: 10.1016/j.isci.2026.118566. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bacterial DNA translocating from the gut promotes systemic inflammation in advanced chronic liver disease. It is not known whether endosomal Toll-like receptor 9 (TLR9) in circulating monocytes is involved in this response. We isolated monocytes and peritoneal macrophages from patients with cirrhosis and healthy donors, transfected them with &lt;i&gt;Escherichia coli&lt;/i&gt; single-stranded DNA, and genotyped &lt;i&gt;TLR9&lt;/i&gt; variant rs5743836. Patient monocytes expressed more TLR9 and released more interleukin 6 and type I interferon after stimulation than healthy-donor monocytes, whereas peritoneal macrophages released less type I interferon and tumor necrosis factor (TNF). Methylation of the CpG motif in a synthetic oligodeoxynucleotide abolished interleukin 6 and reduced TNF release, whereas inhibition of cytosolic STING did not detectably change the response to bacterial DNA. Carriers of the rs5743836 C allele showed stronger TLR9 induction and cytokine release, and the variant increased promoter activity, whereas no consistent shift in circulating inflammatory markers was observed in a population cohort.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264820&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931167/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931167&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118566&gt;10.1016/j.isci.2026.118566&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43264820</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Eihab Al-Herwi</dc:creator>
+      <dc:creator>Carolin V Schneider</dc:creator>
+      <dc:creator>Frederic Haedge</dc:creator>
+      <dc:creator>Andreas Stallmach</dc:creator>
+      <dc:creator>Philipp A Reuken</dc:creator>
+      <dc:creator>Sven Stengel</dc:creator>
+      <dc:creator>Tony Bruns</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Toll-like receptor 9 upregulation and a promoter variant contribute to monocyte hyperresponsiveness to bacterial DNA in cirrhosis</dc:title>
+      <dc:identifier>pmid:43264820</dc:identifier>
+      <dc:identifier>pmc:PMC13931167</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118566</dc:identifier>
     </item>
     <item>
-      <title>Enhancing autophagy-dependent cholesterol efflux in lung macrophages restrains neutrophilic T2-low airway inflammation</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262362/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Cell Rep&lt;/b&gt;. 2026 Dec 31;46(1):118563. doi: 10.1016/j.celrep.2026.118563. Online ahead of print.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Asthma is classified into two endotypes: type 2-high (T2-high) and type 2-low (T2-low). T2-high asthma is steroid sensitive, whereas T2-low asthma is resistant to corticosteroids and lacks effective treatments. The endotypes might be switchable while the molecular mechanisms orchestrating those conversions remain largely unknown. Here, we found lower autophagy-associated marker levels in pulmonary macrophages from T2-low asthmatic mice. Myeloid-specific knockout of autophagy-related gene 5 (Atg5) switched the house dust mite-induced conventional T2-high inflammation to the steroid-resistant T2-low endotype. Mechanistically, autophagy deficiency impaired cholesterol efflux in macrophages, enhancing M1-like while attenuating M2-like features. Enhancing cholesterol efflux by activation of the liver X receptor (LXR) inhibited M1-like features and attenuated T2-low airway inflammation in vivo, with increased T2-high features, thereby preserving steroid sensitivity. Autophagy-dependent cholesterol efflux in pulmonary macrophages contributes to the regulation of asthma endotypes and supports further investigation of early LXR activation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262362/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262362&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.celrep.2026.118563&gt;10.1016/j.celrep.2026.118563&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262362</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:creator>Zhengyuan Liu</dc:creator>
-      <dc:creator>Dongyu Guo</dc:creator>
-      <dc:creator>Xuchen Xu</dc:creator>
-      <dc:creator>Fen Lan</dc:creator>
-      <dc:creator>Lingling Dong</dc:creator>
-      <dc:creator>Zhongnan Qin</dc:creator>
-      <dc:creator>Danruo Fang</dc:creator>
-      <dc:creator>Kaijun Chen</dc:creator>
-      <dc:creator>Jiaqi Huang</dc:creator>
-      <dc:creator>Jinkang Yu</dc:creator>
-      <dc:creator>Qingyu Weng</dc:creator>
-      <dc:creator>Yun Zhao</dc:creator>
-      <dc:creator>Yinling Han</dc:creator>
-      <dc:creator>Yuejue Wang</dc:creator>
-      <dc:creator>Jiesen Zhou</dc:creator>
-      <dc:creator>Ting Xu</dc:creator>
-      <dc:creator>Wen Hua</dc:creator>
-      <dc:creator>Zhouyang Li</dc:creator>
-      <dc:creator>Songmin Ying</dc:creator>
-      <dc:creator>Wen Li</dc:creator>
-      <dc:creator>Huaqiong Huang</dc:creator>
-      <dc:creator>Yinfang Wu</dc:creator>
-      <dc:creator>Zhihua Chen</dc:creator>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Cell reports</dc:source>
-      <dc:title>Enhancing autophagy-dependent cholesterol efflux in lung macrophages restrains neutrophilic T2-low airway inflammation</dc:title>
-      <dc:identifier>pmid:43262362</dc:identifier>
-      <dc:identifier>doi:10.1016/j.celrep.2026.118563</dc:identifier>
+      <title>Bacterial degradation of cholangiocyte glycocalyx promotes cholangiocyte damage in primary sclerosing cholangitis</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43264816/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118545. doi: 10.1016/j.isci.2026.118545. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Primary sclerosing cholangitis (PSC) is an inflammatory disease of the biliary tract leading to progressive bile duct destruction, liver failure, cholangiocellular adenocarcinoma, or death. PSC pathogenesis is not fully understood. Therefore, this study aims to investigate the role of the biliary microbiome as a potential disease-driving mechanism. Microbial communities in 209 bile samples from 115 PSC patients and in 253 samples from 158 patients with benign strictures of the biliary tract other than PSC as controls were analyzed using different sequencing techniques and prediction models. Results were confirmed using genomics of bacterial isolates, phylogenetic database screening, qPCR, and proteome analyses. Functional relevance was assessed by &lt;i&gt;in vitro&lt;/i&gt; and &lt;i&gt;ex vivo&lt;/i&gt; assays including patient-derived organoids. We identified functional dysbiosis with bacterial liberation of sialic acid and cholangiocyte glycocalyx destruction as an important mechanism, inducing cholangiocyte damage, thus opening new fields in diagnostic tools, modifying treatment strategies, and patient risk evaluation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264816/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264816&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931170/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931170&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118545&gt;10.1016/j.isci.2026.118545&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43264816</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Friederike Klein</dc:creator>
+      <dc:creator>Anika Freise-Rode</dc:creator>
+      <dc:creator>Hanna Aleth</dc:creator>
+      <dc:creator>Freya Deutschmann</dc:creator>
+      <dc:creator>Kristina M Niculovic</dc:creator>
+      <dc:creator>Howard Junca</dc:creator>
+      <dc:creator>Manuel M Vicente</dc:creator>
+      <dc:creator>Elina Kats</dc:creator>
+      <dc:creator>Christina M Berks</dc:creator>
+      <dc:creator>Luiz Gustavo Dos Anjos Borges</dc:creator>
+      <dc:creator>Leonard Knegendorf</dc:creator>
+      <dc:creator>Karsten Cirksena</dc:creator>
+      <dc:creator>Antonia M Triefenbach</dc:creator>
+      <dc:creator>Franziska Woelfl</dc:creator>
+      <dc:creator>Helin F Abdullah</dc:creator>
+      <dc:creator>Meike Schulz</dc:creator>
+      <dc:creator>Iris Plumeier</dc:creator>
+      <dc:creator>Silke Kahl</dc:creator>
+      <dc:creator>Iris Albers</dc:creator>
+      <dc:creator>Martijn Zoodsma</dc:creator>
+      <dc:creator>Marius Vital</dc:creator>
+      <dc:creator>Torsten Voigtländer</dc:creator>
+      <dc:creator>Henrike Lenzen</dc:creator>
+      <dc:creator>Jessica Schmitz</dc:creator>
+      <dc:creator>Anna Saborowski</dc:creator>
+      <dc:creator>Michael P Manns</dc:creator>
+      <dc:creator>Philipp Solbach</dc:creator>
+      <dc:creator>Jan H Bräsen</dc:creator>
+      <dc:creator>Gisa Gerold</dc:creator>
+      <dc:creator>Cheng-Jian Xu</dc:creator>
+      <dc:creator>Heiner Wedemeyer</dc:creator>
+      <dc:creator>Anja K Münster-Kühnel</dc:creator>
+      <dc:creator>Dietmar H Pieper</dc:creator>
+      <dc:creator>Benjamin Heidrich</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>Bacterial degradation of cholangiocyte glycocalyx promotes cholangiocyte damage in primary sclerosing cholangitis</dc:title>
+      <dc:identifier>pmid:43264816</dc:identifier>
+      <dc:identifier>pmc:PMC13931170</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118545</dc:identifier>
     </item>
     <item>
-      <title>Correction to 'BmILF and i-motif structure are involved in transcriptional regulation of BmPOUM2 in Bombyx mori'</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43262064/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Nucleic Acids Res&lt;/b&gt;. 2026 Nov 23;54(22):gkag1449. doi: 10.1093/nar/gkag1449.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43262064/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;43262064&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13930998/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101075314&amp;v=2.20.2"&gt;PMC13930998&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1093/nar/gkag1449&gt;10.1093/nar/gkag1449&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43262064</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
-      <dc:date>2026-12-31</dc:date>
-      <dc:source>Nucleic acids research</dc:source>
-      <dc:title>Correction to 'BmILF and i-motif structure are involved in transcriptional regulation of BmPOUM2 in Bombyx mori'</dc:title>
-      <dc:identifier>pmid:43262064</dc:identifier>
-      <dc:identifier>pmc:PMC13930998</dc:identifier>
-      <dc:identifier>doi:10.1093/nar/gkag1449</dc:identifier>
+      <title>A critical review of LTA zeolites as adsorbents for carbon capture</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43264782/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118558. doi: 10.1016/j.isci.2026.118558. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adsorption-based carbon capture requires adsorbents that combine high CO&lt;sub&gt;2&lt;/sub&gt; capacity and selectivity with efficient regeneration. This Review examines the effects of framework composition and extra-framework cations on pore accessibility and CO&lt;sub&gt;2&lt;/sub&gt; affinity. CO&lt;sub&gt;2&lt;/sub&gt; capture involves electrostatic interactions, diffusion-based kinetic separation, molecular sieving and molecular-trapdoor behavior in selected cation-exchanged forms. Stronger CO&lt;sub&gt;2&lt;/sub&gt; binding can improve CO&lt;sub&gt;2&lt;/sub&gt; uptake but also increase regeneration demands, while water competition can reduce CO&lt;sub&gt;2&lt;/sub&gt; capacity and cyclic working capacity. Hierarchical porosity can alleviate diffusion limitations, whereas membrane architectures combine molecular selectivity with gas transport. Low-cost synthesis and shaping offer routes toward scale-up but must preserve pore accessibility and cyclic stability. Potential applications include pre-combustion, post-combustion, oxy-fuel and direct air capture, with CO&lt;sub&gt;2&lt;/sub&gt;/N&lt;sub&gt;2&lt;/sub&gt; separation from conditioned flue gas representing a promising target. Practical viability requires matching material composition and architecture to capture conditions, supported by humid cyclic separation tests and integrated techno-economic and life cycle assessments (TEA/LCA).&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264782/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264782&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931147/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931147&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118558&gt;10.1016/j.isci.2026.118558&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43264782</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <dc:creator>Yifeng Liu</dc:creator>
+      <dc:creator>Haoran Zheng</dc:creator>
+      <dc:creator>Qingfeng Hou</dc:creator>
+      <dc:creator>Zhuoyan Zhu</dc:creator>
+      <dc:creator>Xiaoling Yi</dc:creator>
+      <dc:creator>Yuanyuan Wang</dc:creator>
+      <dc:creator>Weidong Chen</dc:creator>
+      <dc:creator>Yao Wang</dc:creator>
+      <dc:creator>Lei He</dc:creator>
+      <dc:creator>Weidong Liu</dc:creator>
+      <dc:creator>Bin Ding</dc:creator>
+      <dc:date>2027-01-01</dc:date>
+      <dc:source>iScience</dc:source>
+      <dc:title>A critical review of LTA zeolites as adsorbents for carbon capture</dc:title>
+      <dc:identifier>pmid:43264782</dc:identifier>
+      <dc:identifier>pmc:PMC13931147</dc:identifier>
+      <dc:identifier>doi:10.1016/j.isci.2026.118558</dc:identifier>
     </item>
   </channel>
 </rss>
