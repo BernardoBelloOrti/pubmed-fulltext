@@ -2,384 +2,296 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20270101171821&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_campaign=pubmed-2</link>
+    <link>https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;ff=20270102012918&amp;fc=20260827042103</link>
     <description>PLOS Biol[Journal] OR Nat Commun[Journal] OR Elife[Journal] OR EMBO Rep[Journal] OR Sci Adv[Journal] OR Commun Biol[Journal] OR BMC Biol[Journal] OR Cell Rep[Journal] OR iScience[Jo…: Latest results from PubMed</description>
-    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;ff=20270101171821&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;v=2.20.2&amp;fc=20260827042103&amp;utm_source=Other&amp;utm_campaign=pubmed-2" rel="self" />
+    <atom:link href="https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_medium=rss&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;utm_source=Other&amp;utm_campaign=pubmed-2&amp;v=2.20.2&amp;ff=20270102012918&amp;fc=20260827042103" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>PubMed RSS feeds (2.20.2)</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:18:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:29:18 +0000</lastBuildDate>
     <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
     <ttl>120</ttl>
     <item>
-      <title>Item status determines attractive and repulsive serial dependence</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265210/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118498. doi: 10.1016/j.isci.2026.118498. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The contents of working memory (WM) interact with each other, leading to inter-item biases such as repulsive and attractive serial dependence. To identify the determinants of these biases, we examined how they are affected by dynamic changes in item status in WM. In four experiments with 116 healthy participants, we manipulated the status of a preceding item using retro-cues. Still task-relevant items repelled subsequent items, and this repulsion increased with shorter temporal separation, suggesting contributions of memory-based individualization and sensory adaptation. Task-irrelevant items attracted subsequent items, either after enough time had passed or when they had previously served as action targets, indicating both bottom-up and top-down sources of attraction. Item status organizes seemingly contradictory serial biases. These results suggest a unified account of how WM balances differentiation and stability: relevance promotes repulsion to minimize interference, while loss of relevance and prior use promote attraction to maintain perceptual or decisional continuity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265210/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265210&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931839/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931839&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118498&gt;10.1016/j.isci.2026.118498&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265210</guid>
+      <title>Erratum for the Research Article "General ab initio framework for electronic-order-induced lattice-dynamics symmetry breaking"</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265499/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaeo9317. doi: 10.1126/sciadv.aeo9317. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265499/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265499&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeo9317&gt;10.1126/sciadv.aeo9317&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265499</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Saskia Fohs</dc:creator>
-      <dc:creator>Cora Fischer</dc:creator>
-      <dc:creator>Jochen Kaiser</dc:creator>
-      <dc:creator>Christoph Bledowski</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Item status determines attractive and repulsive serial dependence</dc:title>
-      <dc:identifier>pmid:43265210</dc:identifier>
-      <dc:identifier>pmc:PMC13931839</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118498</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Erratum for the Research Article "General ab initio framework for electronic-order-induced lattice-dynamics symmetry breaking"</dc:title>
+      <dc:identifier>pmid:43265499</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeo9317</dc:identifier>
     </item>
     <item>
-      <title>Identification of a region within the 5' UTR of interleukin-2 mRNA offers a promising strategy for drug development for autoimmune disorders</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265207/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118564. doi: 10.1016/j.isci.2026.118564. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Targeting mRNA offers novel therapeutic opportunities by indirect modulation of pathological proteins. RNAs adopt defined three-dimensional structures, which are essential for regulating the mRNA biological functions. Through integrated computational analyses, chemical probing, and pull-down approaches, we identified a three-way junction (3WJ) within the 5' untranslated region of interleukin-2 (IL-2) mRNA-a clinically validated target in oncology and inflammation. We confirmed that the 3WJ structure plays a regulatory role in IL-2 translation, harbors a cryptic splice site, and contains motifs specifically recognized by zinc finger Ran-binding domain-containing protein 2. These findings identify a previously uncharacterized, functional, and structurally stable region within the IL-2 mRNA and establish a foundation for rational design and development of small-molecule modulators of IL-2 protein expression, providing a novel therapeutic route for IL-2 dysregulation-related diseases.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265207/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265207&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931845/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931845&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118564&gt;10.1016/j.isci.2026.118564&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265207</guid>
+      <title>Erratum for the Research Article "Material-architecture-manufacture integrated strategy for piezoelectric metamaterials with mechanical protection and self-powered sensing"</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265498/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaeo9595. doi: 10.1126/sciadv.aeo9595. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265498/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265498&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeo9595&gt;10.1126/sciadv.aeo9595&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265498</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Martyna Nowacka</dc:creator>
-      <dc:creator>Julita Nowicka</dc:creator>
-      <dc:creator>Joanna Grochowska</dc:creator>
-      <dc:creator>Magdalena Kulma</dc:creator>
-      <dc:creator>Agnieszka Belczyk-Ciesielska</dc:creator>
-      <dc:creator>Katarzyna M Gluchowska</dc:creator>
-      <dc:creator>Krzysztofa Odrzywol</dc:creator>
-      <dc:creator>Agnieszka Zagozdzon</dc:creator>
-      <dc:creator>Tomasz K Wirecki</dc:creator>
-      <dc:creator>Chandran Nithin</dc:creator>
-      <dc:creator>Bartlomiej Surpeta</dc:creator>
-      <dc:creator>Xiaobing Zhang</dc:creator>
-      <dc:creator>Jiannan Zhao</dc:creator>
-      <dc:creator>Wojciech Czestkowski</dc:creator>
-      <dc:creator>Sylwia Olejniczak</dc:creator>
-      <dc:creator>Lukasz Joachimiak</dc:creator>
-      <dc:creator>Bartlomiej Hofman</dc:creator>
-      <dc:creator>Joanna Sztuba-Solinska</dc:creator>
-      <dc:creator>Katarzyna Drzewicka</dc:creator>
-      <dc:creator>Angelika Muchowicz</dc:creator>
-      <dc:creator>Michael T Wolfinger</dc:creator>
-      <dc:creator>Roman Blaszczyk</dc:creator>
-      <dc:creator>Irina Tuszynska</dc:creator>
-      <dc:creator>Janusz M Bujnicki</dc:creator>
-      <dc:creator>Zbigniew Zaslona</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Identification of a region within the 5' UTR of interleukin-2 mRNA offers a promising strategy for drug development for autoimmune disorders</dc:title>
-      <dc:identifier>pmid:43265207</dc:identifier>
-      <dc:identifier>pmc:PMC13931845</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118564</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Erratum for the Research Article "Material-architecture-manufacture integrated strategy for piezoelectric metamaterials with mechanical protection and self-powered sensing"</dc:title>
+      <dc:identifier>pmid:43265498</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeo9595</dc:identifier>
     </item>
     <item>
-      <title>Genetic regulators of neuronal survival across metabolic environments</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265195/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118532. doi: 10.1016/j.isci.2026.118532. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Cellular energy metabolism and oxygen availability shape neuronal function and vulnerability, yet the genetic regulators of these metabolic processes in human neurons remain incompletely understood. Here, we performed CRISPR interference (CRISPRi) screens in human induced pluripotent stem cell (iPSC)-derived neurons across four distinct metabolic conditions and at three physiologically relevant oxygen tensions. This combinatorial approach enabled systematic interrogation of gene-environment interactions that govern neuronal metabolic adaptation. We identified genes-including genes associated with Leigh syndrome and autism spectrum disorder-whose importance for cell survival is highly sensitive to environmental context, revealing potential mechanisms underlying metabolic specification and selective neuronal vulnerability in neurological disorders. Our screens also uncovered regulators of neuronal glycolysis, including &lt;i&gt;KIAA1429&lt;/i&gt; and &lt;i&gt;MAPT&lt;/i&gt;, among others, which are previously uncharacterized modulators of neuronal glucose utilization and metabolic flexibility. Our work nominates candidate metabolic interventions and gene targets for enhancing neuronal resilience under hypoxic or nutrient-limited conditions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265195/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265195&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931849/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931849&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118532&gt;10.1016/j.isci.2026.118532&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265195</guid>
+      <title>Erratum for the Research Article "Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects"</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265497/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaeo9603. doi: 10.1126/sciadv.aeo9603. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265497/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265497&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeo9603&gt;10.1126/sciadv.aeo9603&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265497</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Neal K Bennett</dc:creator>
-      <dc:creator>Yanilka Soto-Muniz</dc:creator>
-      <dc:creator>Jonathan X Meng</dc:creator>
-      <dc:creator>Megan Lee</dc:creator>
-      <dc:creator>Joyce Yang</dc:creator>
-      <dc:creator>Will R Flanigan</dc:creator>
-      <dc:creator>Alexander R Pico</dc:creator>
-      <dc:creator>Isha H Jain</dc:creator>
-      <dc:creator>Ken Nakamura</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Genetic regulators of neuronal survival across metabolic environments</dc:title>
-      <dc:identifier>pmid:43265195</dc:identifier>
-      <dc:identifier>pmc:PMC13931849</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118532</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Erratum for the Research Article "Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects"</dc:title>
+      <dc:identifier>pmid:43265497</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeo9603</dc:identifier>
     </item>
     <item>
-      <title>Targeting CBL ubiquitin ligase activation to downregulate tyrosine kinases</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265190/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118468. doi: 10.1016/j.isci.2026.118468. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The CBL E3 ubiquitin ligase is a critical regulator of tyrosine kinase (TK) signaling. CBL is activated by tyrosine phosphorylation, relieving autoinhibition, to facilitate substrate ubiquitination and degradation. Binding of the Src like adapter protein-2 (SLAP2) can also activate autoinhibited CBL. Using an engineered mutant, termed RE CBL, that mimics SLAP2-mediated activation, we investigated the signaling effects of promoting CBL activity. MiniTurboID interactomes of wild-type and RE CBL showed extensive and overlapping interaction networks, with a subset of proteins enriched with RE CBL, including the known substrate epidermal growth factor receptor (EGFR). Consistent with these observations, RE CBL more efficiently promoted EGFR internalization and downstream signaling attenuation compared to wild-type. In hematopoietic cells, RE CBL reduced Src-family kinase Lyn activation and decreased cytokine sensitivity. We subsequently employed a small-molecule screen and identified structurally related CBL-activating compounds. Together, these findings provide foundational support for targeting CBL activity to downregulate TKs.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265190/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265190&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931844/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931844&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118468&gt;10.1016/j.isci.2026.118468&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265190</guid>
+      <title>Erratum for the Research Article "Reversed functional gradient in primate prefrontal cortex: Posterior dominance and frontopolar task-related deactivation"</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265496/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaeo7940. doi: 10.1126/sciadv.aeo7940. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NO ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265496/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265496&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeo7940&gt;10.1126/sciadv.aeo7940&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265496</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Andrea J Tench</dc:creator>
-      <dc:creator>Claire E Martin</dc:creator>
-      <dc:creator>Craig D Simpson</dc:creator>
-      <dc:creator>Leanne E Wybenga-Groot</dc:creator>
-      <dc:creator>Diane Ly</dc:creator>
-      <dc:creator>Christopher Fladd</dc:creator>
-      <dc:creator>Melissa H Elgie</dc:creator>
-      <dc:creator>Syed F Ahmed</dc:creator>
-      <dc:creator>Roger Belizaire</dc:creator>
-      <dc:creator>Danny T Huang</dc:creator>
-      <dc:creator>Anne-Claude Gingras</dc:creator>
-      <dc:creator>C Jane McGlade</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Targeting CBL ubiquitin ligase activation to downregulate tyrosine kinases</dc:title>
-      <dc:identifier>pmid:43265190</dc:identifier>
-      <dc:identifier>pmc:PMC13931844</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118468</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Erratum for the Research Article "Reversed functional gradient in primate prefrontal cortex: Posterior dominance and frontopolar task-related deactivation"</dc:title>
+      <dc:identifier>pmid:43265496</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeo7940</dc:identifier>
     </item>
     <item>
-      <title>Ciliopathy interacts with neonatal anesthesia to cause caspase-dependent motor deficits without neuronal loss</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265189/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118574. doi: 10.1016/j.isci.2026.118574. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Children with congenital heart disease (CHD) frequently harbor mutations in cilia-related genes and undergo early anesthetic exposure, yet gene-environment interactions in this context remain unclear. Using a forebrain-specific &lt;i&gt;Ift88&lt;/i&gt; knockout mouse model, we show that a single neonatal dose of ketamine induces sublethal caspase-3 activation in deep-layer neurons of the motor cortex. This response is followed by long-term fine motor skill deficits and reduced apical dendritic spine density, without detectable neuronal loss. Transient pharmacological caspase inhibition during the neonatal period restores baseline spine density and motor performance, supporting a caspase-dependent contribution to these outcomes in this model. These findings in mice suggest that impaired neuronal ciliary function may increase vulnerability to developmental anesthetic exposure and may be relevant to ciliopathy-associated conditions, including those with CHD.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265189/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265189&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931847/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931847&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118574&gt;10.1016/j.isci.2026.118574&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265189</guid>
+      <title>Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265495/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaef0968. doi: 10.1126/sciadv.aef0968. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Opioid drugs suppress breathing by hijacking endogenous signaling systems, yet the physiological role of opioid signaling in brainstem respiratory networks remains unclear. Here, we investigated how neurons expressing &lt;i&gt;Penk&lt;/i&gt;, the gene encoding enkephalin, contribute to respiratory control. We find that Penk neurons are essential network components that participate in ongoing breathing. They are rhythmically active during eupnea, further recruited during behavioral and pain-evoked rapid breathing, bidirectionally regulate respiratory rhythm through distinct glutamatergic and GABAergic subpopulations, and modulate nociception. Unexpectedly, Penk neurons are a major site of mu opioid receptor (MOR) expression, with enriched Oprm1 transcript levels and positive Penk-Oprm1 covariation within individual neurons, consistent with potential autoregulatory signaling. Despite this organization, genetic disruption of enkephalin production or pharmacological opioid receptor blockade does not substantially alter Penk neuron respiratory functions. Thus, glutamatergic and GABAergic functions of Penk neurons are central to breathing, while coexpressed enkephalin and MOR suggest a latent signaling pathway whose engagement may be reserved for specific physiological contexts.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265495/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265495&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aef0968&gt;10.1126/sciadv.aef0968&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265495</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Nemanja Sarić</dc:creator>
-      <dc:creator>Zeynep Atak</dc:creator>
-      <dc:creator>Courtni Foster Sade</dc:creator>
-      <dc:creator>Iman Mansoor</dc:creator>
-      <dc:creator>Nikita Reddy</dc:creator>
-      <dc:creator>Gabrielle Bell</dc:creator>
-      <dc:creator>Christina Tolete</dc:creator>
-      <dc:creator>May T Rajtboriraks</dc:creator>
-      <dc:creator>Kazue Hashimoto-Torii</dc:creator>
-      <dc:creator>Vesna Jevtović-Todorović</dc:creator>
-      <dc:creator>Tarik F Haydar</dc:creator>
-      <dc:creator>Nobuyuki Ishibashi</dc:creator>
+      <dc:creator>Grigory Loginov</dc:creator>
+      <dc:creator>Jonathan R Sedano</dc:creator>
+      <dc:creator>Joseph W Arthurs</dc:creator>
+      <dc:creator>Elora K Reilly</dc:creator>
+      <dc:creator>Allison N Brezinski</dc:creator>
+      <dc:creator>William Atkinson</dc:creator>
+      <dc:creator>Nathan A Baertsch</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Ciliopathy interacts with neonatal anesthesia to cause caspase-dependent motor deficits without neuronal loss</dc:title>
-      <dc:identifier>pmid:43265189</dc:identifier>
-      <dc:identifier>pmc:PMC13931847</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118574</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control</dc:title>
+      <dc:identifier>pmid:43265495</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aef0968</dc:identifier>
     </item>
     <item>
-      <title>Reciprocal interaction enhances spontaneous gaze coordination, shared decisions, and confidence under uncertainty</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118500. doi: 10.1016/j.isci.2026.118500. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Human cognition emerges through social interaction, yet cognitive science has typically examined it in isolation, overlooking how reciprocity may catalyze fundamental processes such as decision-making and confidence. This raises a question: Is interaction necessary to shape individual cognition, or is the belief in it sufficient? To address this, we devised a two-person psychophysiology setup where pairs sat face-to-face, viewing identical stimuli and each other's gaze, allowing for the real-time, reciprocal exchange of gaze cues. Participants performed a perceptual decision-making task independently while gaze-based reciprocity was covertly manipulated by intermittently replacing live gaze with pre-recorded video clips. Reciprocal interaction increased the temporal cross-correlation between partners' gaze behavior, their likelihood of selecting the same stimulus, and their individual confidence ratings. Our findings suggest that behavioral reciprocity generates spontaneous interpersonal attunement across multiple levels, supporting the view that human cognition is not merely social by context but co-constituted in and through social interaction.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265166/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265166&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931793/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931793&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118500&gt;10.1016/j.isci.2026.118500&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265166</guid>
+      <title>Siglec-G on B cells restrains the germinal center response by controlling T cell help during positive selection</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265494/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaei9245. doi: 10.1126/sciadv.aei9245. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The germinal center (GC) reaction requires tight regulation of B cell and T follicular helper cell (T&lt;sub&gt;FH&lt;/sub&gt; cell) interactions to ensure B cell expansion and antibody affinity maturation. Here, we identify Siglec-G, the mouse ortholog of human Siglec-10, as an immune checkpoint that restrains the GC by dampening B-T cell interactions. Selective and temporal ablation of Siglec-G on B cells after immunization triggers GC hyperplasia and enhanced plasma cell and antibody output. Mechanistically, Siglec-G limits Myc and mTORC activation within positively selected GC B cells. Unmasking of Siglec-G on GC B cells and higher levels of Siglec-G ligands on T&lt;sub&gt;FH&lt;/sub&gt; cells promote trans interaction between Siglec-G and glycan ligands on T&lt;sub&gt;FH&lt;/sub&gt; cells, contributing to tuning bidirectional signaling. Proximity labeling and proteomics reveal proteins proximal to Siglec-10-Fc binding on T&lt;sub&gt;FH&lt;/sub&gt; cells, including positive and negative regulators of T cell signaling. Together, our findings identify Siglec-G as a GC checkpoint that restricts B cell proliferation by tuning T cell help.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265494/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265494&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei9245&gt;10.1126/sciadv.aei9245&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265494</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Dimitris Bolis</dc:creator>
-      <dc:creator>Takahiko Koike</dc:creator>
-      <dc:creator>Juha M Lahnakoski</dc:creator>
-      <dc:creator>Julia Folz</dc:creator>
-      <dc:creator>Michael V Lombardo</dc:creator>
-      <dc:creator>Norihiro Sadato</dc:creator>
-      <dc:creator>Leonhard Schilbach</dc:creator>
+      <dc:creator>Jhon R Enterina</dc:creator>
+      <dc:creator>Sung-Yao Lin</dc:creator>
+      <dc:creator>Liany Luna-Dulcey</dc:creator>
+      <dc:creator>Susmita Sarkar</dc:creator>
+      <dc:creator>Edward N Schmidt</dc:creator>
+      <dc:creator>Zeinab Jame-Chenarboo</dc:creator>
+      <dc:creator>Kennedy Chisholm</dc:creator>
+      <dc:creator>Fahima Mozaneh</dc:creator>
+      <dc:creator>Arbab Ul Haq</dc:creator>
+      <dc:creator>Shu Y Luo</dc:creator>
+      <dc:creator>Marcos I Petersen</dc:creator>
+      <dc:creator>Erik Gomez-Cardona</dc:creator>
+      <dc:creator>Chris D St Laurent</dc:creator>
+      <dc:creator>Theodore Ataei</dc:creator>
+      <dc:creator>Maju Joe</dc:creator>
+      <dc:creator>Colin C Anderson</dc:creator>
+      <dc:creator>Fabrizio Giuliani</dc:creator>
+      <dc:creator>Olivier Julien</dc:creator>
+      <dc:creator>Matthew S Macauley</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Reciprocal interaction enhances spontaneous gaze coordination, shared decisions, and confidence under uncertainty</dc:title>
-      <dc:identifier>pmid:43265166</dc:identifier>
-      <dc:identifier>pmc:PMC13931793</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118500</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Siglec-G on B cells restrains the germinal center response by controlling T cell help during positive selection</dc:title>
+      <dc:identifier>pmid:43265494</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei9245</dc:identifier>
     </item>
     <item>
-      <title>COVID-19 convalescent patient plasmas induce endothelial cell injury via the lectin complement pathway: &lt;em&gt;in vitro&lt;/em&gt; data and clinical correlations</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 22;30(1):118542. doi: 10.1016/j.isci.2026.118542. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The pathophysiology driving "long COVID"--SARS-CoV-2-infected individuals suffering multi-organ dysfunction and fatigue post-acute COVID-19--is unclear. We examined the impact of narsoplimab, a lectin complement pathway MASP-2 inhibitor, on COVID-19 convalescent patient plasma-driven microvascular endothelial cell (MVEC) injury &lt;i&gt;in vitro&lt;/i&gt;, assessing caspase 8, an activation/apoptosis enzyme associated with COVID-19 pathology &lt;i&gt;in vivo&lt;/i&gt;; patient plasma proteomics; and MASP-2 lung expression. Plasma MASP-2 was 12.5-fold higher and MASP-2 lung deposition greater in long COVID versus severe acute COVID-19. Narsoplimab suppression of caspase 8 correlated with modulation of MVEC survival, cytokine signaling, and oxidative phosphorylation pathways, assessed by RNAseq. Six of the top 20 transcripts upregulated by narsoplimab matched those modulated by narsoplimab in MVEC exposed to plasmas of patients with hematopoietic stem cell transplant-associated thrombotic microangiopathy, for which narsoplimab is FDA-approved. These data, in the context of a clinical trial of narsoplimab in acute COVID-19, recommend exploration of lectin pathway inhibition in long COVID.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265160/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265160&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931795/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931795&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118542&gt;10.1016/j.isci.2026.118542&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265160</guid>
+      <title>Quantum fluid wave patterns in soap-film flows</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265493/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaeh2657. doi: 10.1126/sciadv.aeh2657. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Wave propagation, prevalent in both classical and quantum realms, is not only a beautiful and fascinating phenomenon but also acts as a unique tool to probe the properties of diverse systems. Here, we show that everyday soap films can unexpectedly generate wave patterns very similar to those in Bose-Einstein condensates, a type of quantum fluid existing at ultracold temperatures. Under film thickness perturbations created by a recently developed laser-induced thermocapillary stimulation technique, soap films exhibit Bogoliubov-Čerenkov patterns resulting from the combined effects of surfactant-driven elasticity and surface tension that lead to wave dispersion identical to the linear responses of quantum fluids. Such resemblance across vastly different length scales also extends to the nonlinear regime, manifested as quantum-like features of oblique dark solitons observed in soap films and supported by nonlinear theoretical analysis. Not only providing an accessible, macroscale, classical fluid platform for the intriguing field of hydrodynamic quantum analogs, our study of soap-film flows offers further insight into a frontier yet to be explored in quantum fluids by displaying the interaction between the Bogoliubov-Čerenkov patterns and the oblique dark solitons, in which the resulting vortex streets downstream indicate a new avenue for the nucleation of quantum vortices.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265493/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265493&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aeh2657&gt;10.1126/sciadv.aeh2657&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265493</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Sonia Elhadad</dc:creator>
-      <dc:creator>David Price</dc:creator>
-      <dc:creator>David Redmond</dc:creator>
-      <dc:creator>Adrian Tan</dc:creator>
-      <dc:creator>Kumar Subramani</dc:creator>
-      <dc:creator>Steven Z Josefowicz</dc:creator>
-      <dc:creator>Chris Parkhurst</dc:creator>
-      <dc:creator>Jasimuddin Ahamed</dc:creator>
-      <dc:creator>Jeffrey Laurence</dc:creator>
+      <dc:creator>Yu Zhao</dc:creator>
+      <dc:creator>Haitao Xu</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>COVID-19 convalescent patient plasmas induce endothelial cell injury via the lectin complement pathway: &lt;em&gt;in vitro&lt;/em&gt; data and clinical correlations</dc:title>
-      <dc:identifier>pmid:43265160</dc:identifier>
-      <dc:identifier>pmc:PMC13931795</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118542</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Quantum fluid wave patterns in soap-film flows</dc:title>
+      <dc:identifier>pmid:43265493</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aeh2657</dc:identifier>
     </item>
     <item>
-      <title>Infertility burden in the Western Pacific region from 1990 to 2023</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265127/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118569. doi: 10.1016/j.isci.2026.118569. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;We described infertility prevalence and disability-adjusted life-years (DALYs) among individuals aged 15-49 years across 33 Western Pacific region locations using Global Burden of Disease Study 2023 estimates. In 2023, regional age-standardized prevalence and DALY rates were 5,537.10 and 29.76 per 100,000 population, corresponding to 57.99 million affected individuals and 0.31 million DALYs. Female rate point estimates exceeded male estimates regionally, and regional age-specific estimates were highest at 35-39 years. From 1990 to 2023, location-level prevalence changes ranged from -27.73% to 65.78% and DALY changes from -27.04% to 61.38%. Cross-sectional associations with the sociodemographic index were statistically inconclusive. These descriptive estimates show substantial burden and geographic variation. Uncertainty for changes was unavailable, limiting interpretation of their direction and magnitude; the analysis does not establish causal factors, priority countries, or effective interventions.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265127/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265127&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931792/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931792&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118569&gt;10.1016/j.isci.2026.118569&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265127</guid>
+      <title>Subaerial volcanism promoted ocean oxygenation 2.65 billion years ago by enhancing pyrite burial</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265492/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eael2317. doi: 10.1126/sciadv.ael2317. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The Great Oxidation Event (GOE) ∼2.4 billion years ago (Ga) marks Earth's first permanent rise of atmospheric oxygen. Extensive evidence supports transient ocean oxygenation events before the GOE, but their drivers remain poorly understood. Here, we report mercury (Hg) abundances and isotopic compositions in two ∼2.65 Ga drill cores from the Hamersley Basin, Western Australia. In both cores, intervals of enhanced pyrite burial exhibit strong Hg enrichments and positive Hg isotope mass-independent fractionation, indicating atmospheric processing of subaerial volcanic emissions. These signatures occur synchronously with thallium, molybdenum, and iron isotope evidence for ocean oxygenation. Mass balance modeling indicates that volcanically enhanced pyrite burial supplied an O&lt;sub&gt;2&lt;/sub&gt; flux equivalent to 24 to 29% of organic carbon burial. These findings provide direct geochemical evidence linking subaerial volcanism, pyrite burial, and ocean oxygenation within a single stratigraphic interval, establishing volcanism-driven pyrite burial as an important contributor to the transient oxygenation events that preceded the GOE.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265492/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265492&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.ael2317&gt;10.1126/sciadv.ael2317&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265492</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Jing-Yu Xu</dc:creator>
-      <dc:creator>Jian-Xuan Sun</dc:creator>
-      <dc:creator>Qing-Xu Yao</dc:creator>
-      <dc:creator>Jun-Jie Chen</dc:creator>
-      <dc:creator>Qi-Dong Xia</dc:creator>
-      <dc:creator>Shao-Gang Wang</dc:creator>
+      <dc:creator>Wang Zheng</dc:creator>
+      <dc:creator>Brandon J Hasty</dc:creator>
+      <dc:creator>Yaqiu Zhao</dc:creator>
+      <dc:creator>Theodore R Them</dc:creator>
+      <dc:creator>Chadlin M Ostrander</dc:creator>
+      <dc:creator>Xinming Chen</dc:creator>
+      <dc:creator>Jeremy D Owens</dc:creator>
+      <dc:creator>Corinne K Luksch</dc:creator>
+      <dc:creator>Marisa D Knight</dc:creator>
+      <dc:creator>Dan Sullivan</dc:creator>
+      <dc:creator>Kathryn I Rico</dc:creator>
+      <dc:creator>Ariel D Anbar</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Infertility burden in the Western Pacific region from 1990 to 2023</dc:title>
-      <dc:identifier>pmid:43265127</dc:identifier>
-      <dc:identifier>pmc:PMC13931792</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118569</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Subaerial volcanism promoted ocean oxygenation 2.65 billion years ago by enhancing pyrite burial</dc:title>
+      <dc:identifier>pmid:43265492</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.ael2317</dc:identifier>
     </item>
     <item>
-      <title>Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265112/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118538. doi: 10.1016/j.isci.2026.118538. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Profiling thousands of single-cell transcriptomes is routine, yet cell prioritization based on response to biological perturbations is challenging and confounded by clustering, normalization, and dimensionality reduction strategies. We developed a scoring approach independent of these obstacles that unbiasedly identifies distinct transcriptomes within a set based on gene co-expression patterns (GCP), allowing cell prioritization and feature selection for downstream analysis. Our method applied to &lt;i&gt;Dictyostelium discoideum&lt;/i&gt; reveals a metabolic shift that marks the transition between the amoeboid and aggregated states of this model organism.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265112/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265112&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931681/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931681&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118538&gt;10.1016/j.isci.2026.118538&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265112</guid>
+      <title>Finite-particle thermodynamics predicts molecular crystal polymorphism</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265491/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eael6952. doi: 10.1126/sciadv.ael6952. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The stability of molecular crystal polymorphs is conventionally predicted from lattice energies. At the nanoscale, however, surface contributions can rival bulk lattice energy differences and reverse polymorph stability. Although such size-dependent stability reversals are well recognized in inorganic materials, they remain largely unexplored in molecular crystals. Here, we establish finite-particle thermodynamics as a predictive framework for molecular crystal polymorphism. Combining lattice and surface energies with crystal morphology, we predict polymorph stability as a function of particle size across nine molecular systems. The framework reproduces established size-dependent polymorphic behavior, resolves previously unexplained stability relationships, and predicts previously unknown crystal-size-dependent polymorphic transitions. The latter two are experimentally validated through mechanochemistry. By extending thermodynamic prediction beyond the bulk limit, this work opens new avenues for understanding and controlling molecular crystal polymorphism, with implications for crystal structure prediction, mechanochemistry, pharmaceutical solid forms, and nanoconfined crystallization.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265491/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265491&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.ael6952&gt;10.1126/sciadv.ael6952&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265491</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Ruizhe Chen</dc:creator>
-      <dc:creator>Yu-Che Chung</dc:creator>
-      <dc:creator>Beth Kelly</dc:creator>
-      <dc:creator>Hannah Moore</dc:creator>
-      <dc:creator>Sanjib Basu</dc:creator>
-      <dc:creator>Dmitrijs Lvovs</dc:creator>
-      <dc:creator>Paul Gueguen</dc:creator>
-      <dc:creator>David E Sanin</dc:creator>
+      <dc:creator>Amrita Chattopadhyay</dc:creator>
+      <dc:creator>Louis O Jones</dc:creator>
+      <dc:creator>Marta Brocca</dc:creator>
+      <dc:creator>Fragkoulis Theodosiou</dc:creator>
+      <dc:creator>Pietro Sacchi</dc:creator>
+      <dc:creator>Aurora J Cruz-Cabeza</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts</dc:title>
-      <dc:identifier>pmid:43265112</dc:identifier>
-      <dc:identifier>pmc:PMC13931681</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118538</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Finite-particle thermodynamics predicts molecular crystal polymorphism</dc:title>
+      <dc:identifier>pmid:43265491</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.ael6952</dc:identifier>
     </item>
     <item>
-      <title>A novel syndromic inborn error of immunity associated with RasGTPase-activating protein RASAL3</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265070/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118485. doi: 10.1016/j.isci.2026.118485. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Small GTPase proteins and their associated regulatory factors are essential for immune development and function. We identified biallelic compound heterozygous &lt;i&gt;RASAL3&lt;/i&gt; variants in a sibling pair presenting with features of inborn errors of immunity (IEI) and neurological abnormalities. &lt;i&gt;RASAL3&lt;/i&gt; encodes RAS protein activator like 3, a member of the RasGTPase-activating protein family. Immunophenotyping revealed low T-cells, B-cells, and restricted T cell repertoire generation, while protein analysis demonstrated complete loss of RASAL3 expression. Initial &lt;i&gt;in vitro&lt;/i&gt; studies identified RASAL3 binding to DOCK2 and RAC2. Given their role in cell cytoskeletal dynamics, we evaluated T cell and neutrophil polarization, transmigration, and motility. RASAL3-deficient patient cells and RASAL3 knockdown cells demonstrated elevated constitutive cell polarization and spontaneous migration. Consistent with deregulated RAC2 activity, neutrophils exhibited an exaggerated oxidative burst response and increased sensitivity to the induction of NETosis. Together, we show that RASAL3 deficiency presents as a novel syndromic IEI, with innate and adaptive immune defects coupled to neurological abnormalities.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265070/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265070&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931570/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931570&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118485&gt;10.1016/j.isci.2026.118485&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265070</guid>
+      <title>The conundrum of Holocene East Asian summer monsoon evolution</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265490/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaei9645. doi: 10.1126/sciadv.aei9645. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The Holocene evolution of the East Asian summer monsoon (EASM) remains a long-standing conundrum, with geological archives revealing two conflicting patterns: Isotopic proxies (e.g., speleothem δ&lt;sup&gt;18&lt;/sup&gt;O) indicate an early Holocene maximum, whereas precipitation-sensitive records, including lake pollen-based reconstructions and paleosol sections, support a mid-Holocene maximum. Here, we argue that this contrast arises because the EASM variability involves coupled but asynchronous circulation and precipitation components, and different proxies preferentially record different aspects of monsoon dynamics. Synthesized paleo-isotope records reveal a coherent early Holocene depletion pattern across the Asian monsoon region, suggesting enhanced Asian monsoon circulation and broader hydroclimatic change. By contrast, precipitation-sensitive records reveal the spatially heterogeneous pattern of EASM rainfall change, characterized by an "increase-decrease-increase" ("decrease-increase-decrease") pattern across north China, Yangtze River Valley, and south China during the middle (early/late) Holocene, respectively. Instead of framing the debate as a contradiction between proxies, we suggest that "wind" and "rain" indicators capture different aspects of monsoon dynamics, thereby providing a process-based perspective on the conundrum of Holocene EASM evolution.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265490/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265490&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei9645&gt;10.1126/sciadv.aei9645&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265490</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Akira Shiraishi</dc:creator>
-      <dc:creator>Michelle Maxson</dc:creator>
-      <dc:creator>Nigel Sharfe</dc:creator>
-      <dc:creator>Abdulrahman Al Ghamdi</dc:creator>
-      <dc:creator>Azhar Al Shaqaq</dc:creator>
-      <dc:creator>Bhooma Thiruvahindrapuram</dc:creator>
-      <dc:creator>Zakia Dahi</dc:creator>
-      <dc:creator>Roumiana Alexandrova</dc:creator>
-      <dc:creator>Tehmina Masud</dc:creator>
-      <dc:creator>Tammy T Y Lau</dc:creator>
-      <dc:creator>Harjit Dadi</dc:creator>
-      <dc:creator>Linda Vong</dc:creator>
-      <dc:creator>Daniele Merico</dc:creator>
-      <dc:creator>Sergio Grinstein</dc:creator>
-      <dc:creator>Chaim M Roifman</dc:creator>
+      <dc:creator>Jianbao Liu</dc:creator>
+      <dc:creator>Xiaokang Liu</dc:creator>
+      <dc:creator>Shengqian Chen</dc:creator>
+      <dc:creator>Jianhui Chen</dc:creator>
+      <dc:creator>Jie Chen</dc:creator>
+      <dc:creator>Yanwu Duan</dc:creator>
+      <dc:creator>Hai Cheng</dc:creator>
+      <dc:creator>Fahu Chen</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>A novel syndromic inborn error of immunity associated with RasGTPase-activating protein RASAL3</dc:title>
-      <dc:identifier>pmid:43265070</dc:identifier>
-      <dc:identifier>pmc:PMC13931570</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118485</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>The conundrum of Holocene East Asian summer monsoon evolution</dc:title>
+      <dc:identifier>pmid:43265490</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei9645</dc:identifier>
     </item>
     <item>
-      <title>Multicenter validation of an AI MRI habitat model for identifying unfavorable regression before brachytherapy in bulky cervical cancer</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265062/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118503. doi: 10.1016/j.isci.2026.118503. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bulky locally advanced cervical cancers may regress incompletely or eccentrically during external beam radiotherapy, increasing brachytherapy complexity. We developed a pretreatment MRI habitat radiomics model in 464 patients from five institutions, including 101 for independent external validation. Voxel-wise local features were clustered into intratumoral habitats and compared with clinical, whole-tumor, peritumoral, and combined signatures. Unfavorable regression comprised stable or progressive disease, or eccentric partial response expected to require interstitial brachytherapy, assessed after 20-25 external beam radiotherapy fractions. The habitat signature achieved AUCs of 0.894, 0.891, and 0.855 in training, internal validation, and external validation, respectively, exceeding external AUCs of whole-tumor (0.570), peritumoral (0.626), and clinical (0.675) signatures. The combined signature added little discrimination (AUC, 0.858). Pretreatment habitat analysis may capture spatial heterogeneity relevant to residual tumor geometry and brachytherapy planning.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265062/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265062&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931580/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931580&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118503&gt;10.1016/j.isci.2026.118503&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265062</guid>
+      <title>Women in male-dominated fields experience greater "lived tightness"</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265489/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaei8598. doi: 10.1126/sciadv.aei8598. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Despite years of progress on gender equality at work, women remain starkly underrepresented in STEM and experience more stress and workplace withdrawal than their male counterparts. We identify a previously unmeasured mechanism that helps explain this pattern: lived tightness, defined as the chronic experience of being surveilled, judged harshly, and fearing excessive punishment that women face in occupations where they are underrepresented. Across four studies using surveys, experiments, and experience sampling (total &lt;i&gt;N&lt;/i&gt; = 4492), results indicate that women report greater lived tightness than men; this gender difference intensifies as male representation increases, and it partially accounts for women's elevated stress, self-censorship, risk avoidance, and intentions to withdraw. These findings suggest that norm strength is not uniformly experienced, such that individuals in the same work environment "live in tighter worlds" depending on their structural position.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265489/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265489&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei8598&gt;10.1126/sciadv.aei8598&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265489</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Xiaoxian Ye</dc:creator>
-      <dc:creator>Xuhao Dai</dc:creator>
-      <dc:creator>Ning Luo</dc:creator>
-      <dc:creator>Xiaofang Li</dc:creator>
-      <dc:creator>Pengrong Lou</dc:creator>
-      <dc:creator>Jiangping Ren</dc:creator>
-      <dc:creator>Jianliang Zhou</dc:creator>
-      <dc:creator>Jiming Yang</dc:creator>
-      <dc:creator>Yingying Zhou</dc:creator>
-      <dc:creator>Yang Zhou</dc:creator>
-      <dc:creator>Peng Xie</dc:creator>
-      <dc:creator>Qian Wu</dc:creator>
+      <dc:creator>Jing Lin</dc:creator>
+      <dc:creator>Morgan Weaving</dc:creator>
+      <dc:creator>Mo Wang</dc:creator>
+      <dc:creator>Michele J Gelfand</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Multicenter validation of an AI MRI habitat model for identifying unfavorable regression before brachytherapy in bulky cervical cancer</dc:title>
-      <dc:identifier>pmid:43265062</dc:identifier>
-      <dc:identifier>pmc:PMC13931580</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118503</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Women in male-dominated fields experience greater "lived tightness"</dc:title>
+      <dc:identifier>pmid:43265489</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei8598</dc:identifier>
     </item>
     <item>
-      <title>ratioPCR enables mechanistically corrected real-time ratio quantification in multi-template PCR</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43265057/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 21;30(1):118523. doi: 10.1016/j.isci.2026.118523. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Simultaneous amplification of multiple templates using shared primers and template-specific probes enables relative nucleic acid quantification across diverse applications, yet accurate ratio estimation remains challenging due to systematic amplification bias. Here, we introduce ratioPCR, a mechanistically grounded analytical framework for real-time, bias-corrected ratio estimation in multi-template PCR. ratioPCR quantitatively links fluorescence signal ratios to template proportions using a calibration model that accounts for amplification efficiency differences, signal imbalances, and probe cross-reactivity, and can be implemented directly on existing qPCR assays and instrumentation without modification. Using controlled input mixtures, we show that multi-template PCR exhibits systematic, ratio-dependent distortion that is resolved by ratioPCR. ratioPCR achieves accuracy approaching that of digital PCR with a fold-change resolution of 1.2, a quantification range spanning at least four orders of magnitude in template input, and a total assay time of under 3 h on standard qPCR instrumentation, without specialized chemistry or equipment.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265057/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43265057&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931599/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931599&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118523&gt;10.1016/j.isci.2026.118523&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43265057</guid>
+      <title>Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265488/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaei5806. doi: 10.1126/sciadv.aei5806. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Sphingomyelin, the most abundant mammalian sphingolipid, is synthesized by two isoenzymes, sphingomyelin synthase 1 and 2. Abnormal sphingomyelin synthesis is associated with infections and diseases such as diabetes and cancer. Measuring cellular sphingomyelin synthesis fosters our understanding of how these enzymes are involved in pathological processes. We have developed a fluorometric assay that enables microscopic detection of cellular sphingomyelin synthase activity. Furthermore, we show that sphingomyelin synthases use propargyl choline and α-NH&lt;sub&gt;2&lt;/sub&gt;-ω-N&lt;sub&gt;3&lt;/sub&gt;-C&lt;sub&gt;6&lt;/sub&gt;-ceramide to generate trifunctional sphingomyelin, a lipid derivative that is detectable with spatial resolution via Förster resonance energy transfer. By combining this assay with expansion microscopy, we measured the distribution of de novo-synthesized trifunctional sphingomyelin in cells at nanoscale resolution, thereby demonstrating sphingomyelin biosynthesis at the Golgi and the plasma membrane. We used this assay to dissect the complex sphingolipid metabolization during &lt;i&gt;Chlamydia trachomatis&lt;/i&gt; infection. By correlating spatial metabolic information with lipidomics, we provide a powerful tool for investigating cellular sphingomyelin metabolism.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265488/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265488&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aei5806&gt;10.1126/sciadv.aei5806&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265488</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Jochen Kinter</dc:creator>
-      <dc:creator>Adeline Stiefvater</dc:creator>
-      <dc:creator>Samira F Osterop</dc:creator>
-      <dc:creator>Michael Sinnreich</dc:creator>
+      <dc:creator>Fabienne Wagner</dc:creator>
+      <dc:creator>Arpita Mohanty</dc:creator>
+      <dc:creator>Fabian Schumacher</dc:creator>
+      <dc:creator>Julian Fink</dc:creator>
+      <dc:creator>Louise Kersting</dc:creator>
+      <dc:creator>Burkhard Kleuser</dc:creator>
+      <dc:creator>Jürgen Seibel</dc:creator>
+      <dc:creator>Vera Kozjak-Pavlovic</dc:creator>
+      <dc:creator>Thomas Rudel</dc:creator>
+      <dc:creator>Marcel Rühling</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>ratioPCR enables mechanistically corrected real-time ratio quantification in multi-template PCR</dc:title>
-      <dc:identifier>pmid:43265057</dc:identifier>
-      <dc:identifier>pmc:PMC13931599</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118523</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy</dc:title>
+      <dc:identifier>pmid:43265488</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aei5806</dc:identifier>
     </item>
     <item>
-      <title>Toll-like receptor 9 upregulation and a promoter variant contribute to monocyte hyperresponsiveness to bacterial DNA in cirrhosis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43264820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118566. doi: 10.1016/j.isci.2026.118566. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Bacterial DNA translocating from the gut promotes systemic inflammation in advanced chronic liver disease. It is not known whether endosomal Toll-like receptor 9 (TLR9) in circulating monocytes is involved in this response. We isolated monocytes and peritoneal macrophages from patients with cirrhosis and healthy donors, transfected them with &lt;i&gt;Escherichia coli&lt;/i&gt; single-stranded DNA, and genotyped &lt;i&gt;TLR9&lt;/i&gt; variant rs5743836. Patient monocytes expressed more TLR9 and released more interleukin 6 and type I interferon after stimulation than healthy-donor monocytes, whereas peritoneal macrophages released less type I interferon and tumor necrosis factor (TNF). Methylation of the CpG motif in a synthetic oligodeoxynucleotide abolished interleukin 6 and reduced TNF release, whereas inhibition of cytosolic STING did not detectably change the response to bacterial DNA. Carriers of the rs5743836 C allele showed stronger TLR9 induction and cytokine release, and the variant increased promoter activity, whereas no consistent shift in circulating inflammatory markers was observed in a population cohort.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264820/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264820&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931167/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931167&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118566&gt;10.1016/j.isci.2026.118566&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43264820</guid>
+      <title>Low-power nonlinear photopolymerization via triplet-triplet annihilation in aqueous solutions and deep biological tissues</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265487/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaej5035. doi: 10.1126/sciadv.aej5035. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Long-wavelength photochemical reactions enabled by conventional two-photon absorption typically require high-energy pulsed lasers, which greatly limits their practical applications. In this study, we use triplet-triplet annihilation upconversion (TTA-UC) to convert two 721-nm photons into a single high-energy 515-nm photon in aqueous solution, even after light attenuation by biological tissue. The resulting high-energy photons activate the eosin Y-mediated type II visible-light photoinitiation process, enabling nonlinear photopolymerization for hydrogel fabrication. Our photopolymerization strategy integrates the nonlinear excitation dependence of TTA-UC with long-wavelength excitation, achieving spatially confined hydrogel structures with an average filament diameter of 178 ± 12 μm. Furthermore, this photochemical approach permits in situ hydrogel formation after 721-nm excitation penetrates skin and an additional 6-mm-thick tissue layer. These findings demonstrate the capability of TTA-UC-mediated nonlinear photopolymerization under low-power continuous-wave irradiation (0.2 W/cm&lt;sup&gt;2&lt;/sup&gt;), laying a foundation for the further development of low-power, long-wavelength-driven nonlinear photochemistry for aqueous and biomaterial applications.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265487/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265487&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aej5035&gt;10.1126/sciadv.aej5035&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265487</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Eihab Al-Herwi</dc:creator>
-      <dc:creator>Carolin V Schneider</dc:creator>
-      <dc:creator>Frederic Haedge</dc:creator>
-      <dc:creator>Andreas Stallmach</dc:creator>
-      <dc:creator>Philipp A Reuken</dc:creator>
-      <dc:creator>Sven Stengel</dc:creator>
-      <dc:creator>Tony Bruns</dc:creator>
+      <dc:creator>Jia-Yao Li</dc:creator>
+      <dc:creator>Hong-Juan Feng</dc:creator>
+      <dc:creator>Juan-Mei Wang</dc:creator>
+      <dc:creator>Lin-Han Jiang</dc:creator>
+      <dc:creator>Ming-Yu Zhang</dc:creator>
+      <dc:creator>Ling Huang</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Toll-like receptor 9 upregulation and a promoter variant contribute to monocyte hyperresponsiveness to bacterial DNA in cirrhosis</dc:title>
-      <dc:identifier>pmid:43264820</dc:identifier>
-      <dc:identifier>pmc:PMC13931167</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118566</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>Low-power nonlinear photopolymerization via triplet-triplet annihilation in aqueous solutions and deep biological tissues</dc:title>
+      <dc:identifier>pmid:43265487</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aej5035</dc:identifier>
     </item>
     <item>
-      <title>Bacterial degradation of cholangiocyte glycocalyx promotes cholangiocyte damage in primary sclerosing cholangitis</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43264816/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118545. doi: 10.1016/j.isci.2026.118545. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Primary sclerosing cholangitis (PSC) is an inflammatory disease of the biliary tract leading to progressive bile duct destruction, liver failure, cholangiocellular adenocarcinoma, or death. PSC pathogenesis is not fully understood. Therefore, this study aims to investigate the role of the biliary microbiome as a potential disease-driving mechanism. Microbial communities in 209 bile samples from 115 PSC patients and in 253 samples from 158 patients with benign strictures of the biliary tract other than PSC as controls were analyzed using different sequencing techniques and prediction models. Results were confirmed using genomics of bacterial isolates, phylogenetic database screening, qPCR, and proteome analyses. Functional relevance was assessed by &lt;i&gt;in vitro&lt;/i&gt; and &lt;i&gt;ex vivo&lt;/i&gt; assays including patient-derived organoids. We identified functional dysbiosis with bacterial liberation of sialic acid and cholangiocyte glycocalyx destruction as an important mechanism, inducing cholangiocyte damage, thus opening new fields in diagnostic tools, modifying treatment strategies, and patient risk evaluation.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264816/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264816&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931170/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931170&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118545&gt;10.1016/j.isci.2026.118545&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43264816</guid>
+      <title>A mechanical theory for the formation of short association fibers in the brain</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265486/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaef8487. doi: 10.1126/sciadv.aef8487. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;The development of neural connections in the brain results from a complex interplay between biological processes and mechanical forces. A key question in neuroscience is how physical forces and the mechanical properties of brain tissue influence the formation of structural connections. Here, we demonstrate that mechanical forces play an essential role in shaping the emergence of short-range connections, particularly U-shaped fibers that link neighboring regions of the cortex. Guided by our "stress-dependent axon reorientation" hypothesis, we simulate how growing axons respond to the mechanical stress field generated by cortical folding. Our results suggest that axonal growth and reorientation may be strongly influenced by local mechanical cues, helping establish the organization of short-range pathways. Supported by in vivo diffusion tensor imaging and histological observations, our findings provide a physical explanation for U-shaped trajectories and the prevalence of connections between gyri over those between sulci or spanning gyri and sulci. These results highlight the importance of folding mechanics in brain connectivity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265486/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265486&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aef8487&gt;10.1126/sciadv.aef8487&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265486</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Friederike Klein</dc:creator>
-      <dc:creator>Anika Freise-Rode</dc:creator>
-      <dc:creator>Hanna Aleth</dc:creator>
-      <dc:creator>Freya Deutschmann</dc:creator>
-      <dc:creator>Kristina M Niculovic</dc:creator>
-      <dc:creator>Howard Junca</dc:creator>
-      <dc:creator>Manuel M Vicente</dc:creator>
-      <dc:creator>Elina Kats</dc:creator>
-      <dc:creator>Christina M Berks</dc:creator>
-      <dc:creator>Luiz Gustavo Dos Anjos Borges</dc:creator>
-      <dc:creator>Leonard Knegendorf</dc:creator>
-      <dc:creator>Karsten Cirksena</dc:creator>
-      <dc:creator>Antonia M Triefenbach</dc:creator>
-      <dc:creator>Franziska Woelfl</dc:creator>
-      <dc:creator>Helin F Abdullah</dc:creator>
-      <dc:creator>Meike Schulz</dc:creator>
-      <dc:creator>Iris Plumeier</dc:creator>
-      <dc:creator>Silke Kahl</dc:creator>
-      <dc:creator>Iris Albers</dc:creator>
-      <dc:creator>Martijn Zoodsma</dc:creator>
-      <dc:creator>Marius Vital</dc:creator>
-      <dc:creator>Torsten Voigtländer</dc:creator>
-      <dc:creator>Henrike Lenzen</dc:creator>
-      <dc:creator>Jessica Schmitz</dc:creator>
-      <dc:creator>Anna Saborowski</dc:creator>
-      <dc:creator>Michael P Manns</dc:creator>
-      <dc:creator>Philipp Solbach</dc:creator>
-      <dc:creator>Jan H Bräsen</dc:creator>
-      <dc:creator>Gisa Gerold</dc:creator>
-      <dc:creator>Cheng-Jian Xu</dc:creator>
-      <dc:creator>Heiner Wedemeyer</dc:creator>
-      <dc:creator>Anja K Münster-Kühnel</dc:creator>
-      <dc:creator>Dietmar H Pieper</dc:creator>
-      <dc:creator>Benjamin Heidrich</dc:creator>
+      <dc:creator>Akbar Solhtalab</dc:creator>
+      <dc:creator>Jixin Hou</dc:creator>
+      <dc:creator>Lana Pierotich</dc:creator>
+      <dc:creator>Kara E Garcia</dc:creator>
+      <dc:creator>Xianqiao Wang</dc:creator>
+      <dc:creator>Mir Jalil Razavi</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>Bacterial degradation of cholangiocyte glycocalyx promotes cholangiocyte damage in primary sclerosing cholangitis</dc:title>
-      <dc:identifier>pmid:43264816</dc:identifier>
-      <dc:identifier>pmc:PMC13931170</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118545</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>A mechanical theory for the formation of short association fibers in the brain</dc:title>
+      <dc:identifier>pmid:43265486</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aef8487</dc:identifier>
     </item>
     <item>
-      <title>A critical review of LTA zeolites as adsorbents for carbon capture</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43264782/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2</link>
-      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;iScience&lt;/b&gt;. 2026 Dec 19;30(1):118558. doi: 10.1016/j.isci.2026.118558. eCollection 2027 Jan 18.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Adsorption-based carbon capture requires adsorbents that combine high CO&lt;sub&gt;2&lt;/sub&gt; capacity and selectivity with efficient regeneration. This Review examines the effects of framework composition and extra-framework cations on pore accessibility and CO&lt;sub&gt;2&lt;/sub&gt; affinity. CO&lt;sub&gt;2&lt;/sub&gt; capture involves electrostatic interactions, diffusion-based kinetic separation, molecular sieving and molecular-trapdoor behavior in selected cation-exchanged forms. Stronger CO&lt;sub&gt;2&lt;/sub&gt; binding can improve CO&lt;sub&gt;2&lt;/sub&gt; uptake but also increase regeneration demands, while water competition can reduce CO&lt;sub&gt;2&lt;/sub&gt; capacity and cyclic working capacity. Hierarchical porosity can alleviate diffusion limitations, whereas membrane architectures combine molecular selectivity with gas transport. Low-cost synthesis and shaping offer routes toward scale-up but must preserve pore accessibility and cyclic stability. Potential applications include pre-combustion, post-combustion, oxy-fuel and direct air capture, with CO&lt;sub&gt;2&lt;/sub&gt;/N&lt;sub&gt;2&lt;/sub&gt; separation from conditioned flue gas representing a promising target. Practical viability requires matching material composition and architecture to capture conditions, supported by humid cyclic separation tests and integrated techno-economic and life cycle assessments (TEA/LCA).&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43264782/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;43264782&lt;/a&gt; | PMC:&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/PMC13931147/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270101171821&amp;v=2.20.2"&gt;PMC13931147&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1016/j.isci.2026.118558&gt;10.1016/j.isci.2026.118558&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">pubmed:43264782</guid>
+      <title>A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca&lt;sup&gt;2+&lt;/sup&gt; channel Ca&lt;sub&gt;V&lt;/sub&gt;1.2 by amyloid β</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43265485/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2</link>
+      <description>&lt;div&gt;&lt;p style="color: #4aa564;"&gt;&lt;b&gt;Sci Adv&lt;/b&gt;. 2027 Jan;13(1):eaee6269. doi: 10.1126/sciadv.aee6269. Epub 2027 Jan 1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;ABSTRACT&lt;/b&gt;&lt;/p&gt;&lt;p xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:p1="http://pubmed.gov/pub-one"&gt;Amyloid-β (Aβ) peptides trigger Alzheimer's disease (AD), but how has remained elusive. Aβ stimulates the β&lt;sub&gt;2&lt;/sub&gt; adrenergic receptor (β&lt;sub&gt;2&lt;/sub&gt;AR), which forms a unique signaling complex with the L-type Ca&lt;sup&gt;2+&lt;/sup&gt; channel (LTCC) Ca&lt;sub&gt;V&lt;/sub&gt;1.2. LTCCs have been implicated in the etiology of dementia and AD. We show that Aβ acutely potentiates Ca&lt;sub&gt;V&lt;/sub&gt;1.2 via the β&lt;sub&gt;2&lt;/sub&gt;AR, which triggers postsynaptic recruitment of Ca&lt;sup&gt;2+&lt;/sup&gt;-permeable AMPARs in hippocampal cultures within minutes, which impairs long-term potentiation in hippocampal slices. The long-term consequence is a loss of postsynaptic structure of glutamatergic synapses and neurotoxicity. Disrupting this signaling cascade with highly specific tools prevented all those effects, unifying several currently divergent findings on Aβ synaptotoxicity including dysregulation of AMPARs and synaptic plasticity.&lt;/p&gt;&lt;p style="color: lightgray"&gt;PMID:&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43265485/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1xohA8CjI3Mcd0GrMKKmCpZ7kuLpYzbyIOCS_7MBQJPRhgmE6l&amp;fc=20260827042103&amp;ff=20270102012918&amp;v=2.20.2"&gt;43265485&lt;/a&gt; | DOI:&lt;a href=https://doi.org/10.1126/sciadv.aee6269&gt;10.1126/sciadv.aee6269&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">pubmed:43265485</guid>
       <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
-      <dc:creator>Yifeng Liu</dc:creator>
-      <dc:creator>Haoran Zheng</dc:creator>
-      <dc:creator>Qingfeng Hou</dc:creator>
-      <dc:creator>Zhuoyan Zhu</dc:creator>
-      <dc:creator>Xiaoling Yi</dc:creator>
-      <dc:creator>Yuanyuan Wang</dc:creator>
-      <dc:creator>Weidong Chen</dc:creator>
-      <dc:creator>Yao Wang</dc:creator>
-      <dc:creator>Lei He</dc:creator>
-      <dc:creator>Weidong Liu</dc:creator>
-      <dc:creator>Bin Ding</dc:creator>
+      <dc:creator>Peter Bartels</dc:creator>
+      <dc:creator>Sarah L S Rougé</dc:creator>
+      <dc:creator>James D Scripter</dc:creator>
+      <dc:creator>Zhuoer Zeng</dc:creator>
+      <dc:creator>Mayra I Torres-Flores</dc:creator>
+      <dc:creator>Zoila Maribel Estrada-Tobar</dc:creator>
+      <dc:creator>Jennifer Price</dc:creator>
+      <dc:creator>Ariel A Jacobi</dc:creator>
+      <dc:creator>Ruben A Berumen</dc:creator>
+      <dc:creator>Justin C Weiner</dc:creator>
+      <dc:creator>Atheer F Nisan</dc:creator>
+      <dc:creator>Aritra Bej</dc:creator>
+      <dc:creator>Sheng-Yang Ho</dc:creator>
+      <dc:creator>Andranik Avedisyan</dc:creator>
+      <dc:creator>Yang K Xiang</dc:creator>
+      <dc:creator>Chao-Yin Chen</dc:creator>
+      <dc:creator>Madeline Nieves-Cintron</dc:creator>
+      <dc:creator>Manuel F Navedo</dc:creator>
+      <dc:creator>John A Gray</dc:creator>
+      <dc:creator>Mary C Horne</dc:creator>
+      <dc:creator>Martin Hruska</dc:creator>
+      <dc:creator>Johannes W Hell</dc:creator>
       <dc:date>2027-01-01</dc:date>
-      <dc:source>iScience</dc:source>
-      <dc:title>A critical review of LTA zeolites as adsorbents for carbon capture</dc:title>
-      <dc:identifier>pmid:43264782</dc:identifier>
-      <dc:identifier>pmc:PMC13931147</dc:identifier>
-      <dc:identifier>doi:10.1016/j.isci.2026.118558</dc:identifier>
+      <dc:source>Science advances</dc:source>
+      <dc:title>A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca&lt;sup&gt;2+&lt;/sup&gt; channel Ca&lt;sub&gt;V&lt;/sub&gt;1.2 by amyloid β</dc:title>
+      <dc:identifier>pmid:43265485</dc:identifier>
+      <dc:identifier>doi:10.1126/sciadv.aee6269</dc:identifier>
     </item>
   </channel>
 </rss>
